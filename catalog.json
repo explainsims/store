@@ -48,6 +48,66 @@
       "tagline" : "NASA's picture of the day, Live Earth or the night sky, as your wallpaper."
     },
     {
+      "added" : "2026-11-29T15:39:05Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.boxroom",
+      "icon" : "https://store.explainsims.com/icons/boxroom.png",
+      "id" : "boxroom",
+      "internet" : "The TV boxes on your Wi-Fi, Google for its Android tools (once, the first time), kodi.tv for Kodi and its look if you choose them, and update checks",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Boxroom",
+      "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
+      "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
+      "release" : {
+        "build" : "18",
+        "chips" : [
+          "x86_64",
+          "arm64"
+        ],
+        "date" : "2026-11-29T15:39:31Z",
+        "minimumSystemVersion" : "14.0",
+        "notes" : [
+          "First release on the store"
+        ],
+        "update" : {
+          "edSignature" : "eAMUKZgR38ZZeAp96c5i354ciy488pMbe+0/2mw4fYNmaHw0V6x14bluplpYumI93uv4FIzus0lIDYwk/Vx4AA==",
+          "length" : 17766907,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.2.1/Boxroom-1.2.1-update.zip"
+        },
+        "version" : "1.2.1",
+        "zip" : {
+          "edSignature" : "ZIZU47SU9+4ex1ZCdlqPb+ApRWglG4mACYNcWI4zNfHRG86jnGqwIaCo8uhLf/5Wg3YoxMRcJW4h6KTm5sy9AQ==",
+          "length" : 17772998,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.2.1/Boxroom-1.2.1.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom/4-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom/5-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom/5-light.jpg"
+        }
+      ],
+      "summary" : "Boxroom finds the TV boxes on your Wi-Fi and walks you through cleaning one up: it turns off the adverts and tracking, keeps the apps you use, and puts in a clean Home screen with your dock, NASA's picture of the day and a clock screensaver. It can add Kodi, ready to use, and Faraway for free live TV from around the world. Afterwards each box has its own page to change it, and with two boxes Keep in Sync copies apps, the dock and saved Kodi shows either way. Everything it changes can be put back as it was.",
+      "tagline" : "Set up a Mi Box or Android TV box from your Mac: no adverts, your apps, a clean Home screen."
+    },
+    {
       "added" : "2026-11-08T01:39:44Z",
       "audience" : "everyone",
       "bundleID" : "com.lennoxmeldrum.chao",
@@ -1344,5 +1404,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-11-27T04:50:28Z"
+  "updated" : "2026-11-29T15:39:31Z"
 }
