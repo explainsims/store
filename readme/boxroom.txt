@@ -1,0 +1,88 @@
+Boxroom 1.2.1
+Boxroom sets up an Android TV box (a Xiaomi Mi Box, a Google TV box, an Android
+TV) from your Mac: it turns off the ads and tracking, keeps the apps you use, and
+gives the box a clean Home screen, with Kodi and free world TV if you want them.
+
+
+WHAT'S IN THIS FOLDER
+
+  • Boxroom.app: the app
+  • Install Boxroom.command: installs it (run this)
+  • Read Me.txt: this file
+
+
+BEFORE YOU START
+
+  • Any Mac (Apple Silicon or Intel) running macOS 14 or later.
+  • The TV box on the same Wi-Fi as your Mac, and its remote.
+
+
+INSTALL
+
+  1. Double-click "Install Boxroom.command".
+
+     If macOS says it can't be opened ("Apple could not verify…"): click
+     Done, open System Settings → Privacy & Security, scroll down and click
+     "Open Anyway", then double-click the installer again.
+
+     Or open Terminal, type  bash  followed by a space, drag
+     "Install Boxroom.command" into the Terminal window, and press Return.
+
+  2. The installer moves Boxroom into Applications and opens it.
+
+  Prefer to do it by hand? Drag Boxroom into Applications and open it. The
+  first time, macOS blocks it: go to System Settings → Privacy & Security
+  and click "Open Anyway".
+
+
+USING Boxroom
+
+  The first time, Boxroom downloads Google's Android tools (about 15 MB),
+  which is how a Mac talks to a TV box. macOS also asks to let it find
+  devices on your network: click Allow.
+
+  Click Set Up a Box. It walks you through four steps:
+
+  1. Find. Turn the TV on; your box shows up in the list.
+  2. Connect. With the remote, turn on debugging on the box (the app shows
+     each screen to look for), then choose Allow on the TV.
+  3. Choose. A summary of everything, with the recommended clean-up (ads and
+     tracking) already ticked. Tabs for Clean-up, Apps (keep or remove each
+     one, and the dock), Home Screen (a look, NASA's picture of the day, a
+     clock screensaver) and Extras (Kodi, ready to use, and Faraway: free
+     live TV and radio from around the world).
+  4. Set Up. Leave the remote alone until it's done; you can watch on the TV.
+
+  Nothing on the box changes until step 4, and Boxroom saves how the box was
+  first.
+
+  Afterwards each box has its own page in the sidebar: what its TV shows,
+  updates, and tabs to change its apps, Home screen, clean-up and extras.
+  Change anything there and press Apply; only that part is done. Each page
+  can also put the box back as it was and turn debugging off.
+
+  With two boxes, Keep in Sync lists everything that's different between
+  them and copies each thing whichever way you choose.
+
+
+GOOD TO KNOW
+
+  • While debugging is on, a Mi Box S gives no power to its USB port. Turn
+    debugging off on the box's page when you're done (you can turn it on again
+    with the remote any time).
+
+  • TV boxes answer slowly over Wi-Fi. Reading one can take a minute;
+    nothing on screen means Boxroom is still working.
+
+  • Things are turned off, not deleted, so they can always come back. Apps
+    you installed yourself and choose to remove are uninstalled, with a copy
+    kept on this Mac.
+
+  • To update: unzip a newer copy and run its installer. It replaces the
+    old one and keeps your boxes.
+
+  • To uninstall: quit Boxroom and drag it from Applications to the Trash.
+
+  • Boxroom is free and open source. It isn't from the App Store and isn't
+    notarized by Apple, which is why macOS asks you to confirm it the
+    first time.
