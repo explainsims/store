@@ -3,13 +3,13 @@
   <channel>
     <title>Throw</title>
     <item>
-      <title>Throw 1.1.2</title>
-      <pubDate>Tue, 17 Nov 2026 16:28:24 +0000</pubDate>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <title>Throw 1.1.3</title>
+      <pubDate>Mon, 30 Nov 2026 12:11:56 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A throw://open link opens Throw's menu, so Shunt can offer a TV when you send a window to the other screen and there isn't one yet.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.1.2/Throw-1.1.2-update.zip" length="3252296" type="application/octet-stream" sparkle:edSignature="fUsv5HQSd2pCmhGjxdCOQ6DWJOPXp/i2Sje04D/Yv5O1xVPzaYgCiGVU4Z+8vxrc0K8MluolhSr71FzTkOexAw=="/>
+      <description><![CDATA[<ul><li>Your Mac always stays the main screen. A TV you had once mirrored with Screen Mirroring came back with the TV as the main screen and your Mac mirroring it, so Throw said Extending and Mirror failed with “macOS refused the display change (… 1007)”. Throw now puts the menu bar back on your Mac, then mirrors or extends as you chose.</li><li>Disconnect makes sure the TV has really gone, and presses again when Control Center's tick is out of step, instead of saying it ended while the TV still showed your screen.</li><li>Optimise for the TV now applies as soon as you switch to Mirror.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.1.3/Throw-1.1.3-update.zip" length="3281465" type="application/octet-stream" sparkle:edSignature="emcAgALoosmGIaQq8YtTO9RkStt5m0IWtAr8XDApNPa4aWDArMuoCYzjo9Dv09m4U0fpF3dADAmiIu8yYni+BQ=="/>
     </item>
   </channel>
 </rss>
