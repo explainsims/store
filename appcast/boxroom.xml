@@ -3,13 +3,13 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.2.1</title>
-      <pubDate>Sun, 29 Nov 2026 15:39:31 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Boxroom 1.3.1</title>
+      <pubDate>Mon, 30 Nov 2026 03:00:04 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>First release on the store</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.2.1/Boxroom-1.2.1-update.zip" length="17766907" type="application/octet-stream" sparkle:edSignature="eAMUKZgR38ZZeAp96c5i354ciy488pMbe+0/2mw4fYNmaHw0V6x14bluplpYumI93uv4FIzus0lIDYwk/Vx4AA=="/>
+      <description><![CDATA[<ul><li>Kodi setup now preselects the recommended add-ons and repositories, including Play Ball and its sports providers.</li><li>Kodi Home includes Elementum, LookMovie and Play Ball. AutoWidget starts with no saved shows.</li><li>Use the new Guide button to download the Kodi PDF, which covers Elementum and Trakt, AutoWidget, Copacetic widgets, Play Ball and LookMovie.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.1/Boxroom-1.3.1-update.zip" length="17976790" type="application/octet-stream" sparkle:edSignature="PJ1xiJJLGgHOkhKwXCxVkZMocTgcYM3HEHTQkMLmO+EVRRcrA+EIvOuiy9pqr6B9BCundHfA1k6f162f0gMABw=="/>
     </item>
   </channel>
 </rss>
