@@ -1267,26 +1267,28 @@
       "name" : "Throw",
       "readmeURL" : "https://store.explainsims.com/readme/throw.txt",
       "release" : {
-        "build" : "23",
+        "build" : "24",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-17T16:28:24Z",
+        "date" : "2026-11-30T12:11:56Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "A throw://open link opens Throw's menu, so Shunt can offer a TV when you send a window to the other screen and there isn't one yet."
+          "Your Mac always stays the main screen. A TV you had once mirrored with Screen Mirroring came back with the TV as the main screen and your Mac mirroring it, so Throw said Extending and Mirror failed with “macOS refused the display change (… 1007)”. Throw now puts the menu bar back on your Mac, then mirrors or extends as you chose.",
+          "Disconnect makes sure the TV has really gone, and presses again when Control Center's tick is out of step, instead of saying it ended while the TV still showed your screen.",
+          "Optimise for the TV now applies as soon as you switch to Mirror."
         ],
         "update" : {
-          "edSignature" : "fUsv5HQSd2pCmhGjxdCOQ6DWJOPXp/i2Sje04D/Yv5O1xVPzaYgCiGVU4Z+8vxrc0K8MluolhSr71FzTkOexAw==",
-          "length" : 3252296,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.2/Throw-1.1.2-update.zip"
+          "edSignature" : "emcAgALoosmGIaQq8YtTO9RkStt5m0IWtAr8XDApNPa4aWDArMuoCYzjo9Dv09m4U0fpF3dADAmiIu8yYni+BQ==",
+          "length" : 3281465,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.3/Throw-1.1.3-update.zip"
         },
-        "version" : "1.1.2",
+        "version" : "1.1.3",
         "zip" : {
-          "edSignature" : "78JM/YJ5MiLhS4A9Nt2VY1nnwHdf5GGumCHf9zq9Qe22sWdsbxRzxihukBKb+Z1AcwugmEQbxXss/kpIZjeVDg==",
-          "length" : 3257572,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.2/Throw-1.1.2.zip"
+          "edSignature" : "YBVRBQ8BKwOCLyGpQJBvhrngyCMl6hzdHxyiojPat0XcJVWHfpauAk6l4BU7ufd9cT18h3h9yCu1mTdc99dTAg==",
+          "length" : 3286741,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.3/Throw-1.1.3.zip"
         }
       },
       "screenshots" : [
@@ -1406,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-11-30T03:00:04Z"
+  "updated" : "2026-11-30T12:11:56Z"
 }
