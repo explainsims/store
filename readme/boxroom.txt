@@ -1,4 +1,4 @@
-Boxroom 1.3.1
+Boxroom 1.3.2
 Boxroom sets up an Android TV box (a Xiaomi Mi Box, a Google TV box, an Android
 TV) from your Mac: it turns off the ads and tracking, keeps the apps you use, and
 gives the box a clean Home screen, with Kodi and free world TV if you want them.
