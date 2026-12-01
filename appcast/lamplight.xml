@@ -3,13 +3,13 @@
   <channel>
     <title>Lamplight</title>
     <item>
-      <title>Lamplight 1.1.0</title>
-      <pubDate>Wed, 25 Nov 2026 14:51:17 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>Lamplight 1.1.1</title>
+      <pubDate>Tue, 01 Dec 2026 06:11:53 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Simpler words is taken out, on the advice of our EAL teachers. Reading aloud, the word card, translation, the reader, the word bank and talk and type work as before.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/lamplight-1.1.0/Lamplight-1.1.0-update.zip" length="8493401" type="application/octet-stream" sparkle:edSignature="gQt/9J32eSbVwMMFWTcNm/9jMiY3Bofig2GhyLpQAwAjfDcxoJtAO3GQgN9BTb9qXk1jnRQhAWHltqFf8h51BQ=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1-update.zip" length="8503324" type="application/octet-stream" sparkle:edSignature="4KbgxZLjWZW82Jw4xmx+ngB8+BvqoE8jRy/bqcLPkeRjtf/Q8m+NoDTJOIFHsSIdgOGruiLATo1ADGTxN7/fCg=="/>
     </item>
   </channel>
 </rss>

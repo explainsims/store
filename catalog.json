@@ -617,26 +617,26 @@
       "needs" : "Google Chrome 138 or Microsoft Edge 148 or newer. Add its extension once with Load unpacked: the app shows how",
       "readmeURL" : "https://store.explainsims.com/readme/lamplight.txt",
       "release" : {
-        "build" : "16",
+        "build" : "18",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-25T14:51:17Z",
+        "date" : "2026-12-01T06:11:53Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Simpler words is taken out, on the advice of our EAL teachers. Reading aloud, the word card, translation, the reader, the word bank and talk and type work as before."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "gQt/9J32eSbVwMMFWTcNm/9jMiY3Bofig2GhyLpQAwAjfDcxoJtAO3GQgN9BTb9qXk1jnRQhAWHltqFf8h51BQ==",
-          "length" : 8493401,
-          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.0/Lamplight-1.1.0-update.zip"
+          "edSignature" : "4KbgxZLjWZW82Jw4xmx+ngB8+BvqoE8jRy/bqcLPkeRjtf/Q8m+NoDTJOIFHsSIdgOGruiLATo1ADGTxN7/fCg==",
+          "length" : 8503324,
+          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "yidLvVm0CSGKBzdXyDOlbX/B4Yai+TRFiwJ3LzSTuk+AM8OjwciTzoA7P7HYw1CEFZiTcR+o86TSMoZ+A8s0AA==",
-          "length" : 8541730,
-          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.0/Lamplight-1.1.0.zip"
+          "edSignature" : "KjG8Hg/CelfZVOaNJ2hgEddJPcStkfgZemgT/+KzezgdIlE7N8XpTGtKg0bMwjC6qLo7lqWcjTbwkLSYsgrlCA==",
+          "length" : 8551652,
+          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1406,5 +1406,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:09:20Z"
+  "updated" : "2026-12-01T06:11:53Z"
 }
