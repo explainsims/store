@@ -564,26 +564,26 @@
       "name" : "Hem",
       "readmeURL" : "https://store.explainsims.com/readme/hem.txt",
       "release" : {
-        "build" : "11",
+        "build" : "13",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-25T11:41:52Z",
+        "date" : "2026-12-01T06:07:58Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Brightness can now turn the screen off: it still stops at 0%, and sliding on past the stop turns the screen off. Slide back or press a brightness key to turn it on again."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "A0SC5ZG1rI9LG/JOqt+i5NiDDwWEtSfNDKOAWK+BYmto4ch4RZGRp+t5wtvQATHJDiMYWwhhWA5D0OttZpa4Cw==",
-          "length" : 2366259,
-          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.0/Hem-1.1.0-update.zip"
+          "edSignature" : "eaqbdofAlxVvfmP3+yX8xhaGnnry5+vN465pgB994ruBlKp7rLMpoRi9qpp5GHfU5qSNJYo0s4wVjEiP2elrBQ==",
+          "length" : 2379875,
+          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.1/Hem-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "1IRER3T1TnedVMrqxtKmRXQhP9OqWfxoV0P+ZPEVs/SIXd0kraeZOyneS0I+mTQPVjCe/Ms+H1oozjRJrd24Cw==",
-          "length" : 2371138,
-          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.0/Hem-1.1.0.zip"
+          "edSignature" : "mGrV0xSygarBVUQ74t2e6X0UVYik7x+Ueau+8PXhOAgHb+SgrtclAqCsc64VBysqPm4EUj17SCu9x4BUtRbuCg==",
+          "length" : 2384752,
+          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.1/Hem-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:07:43Z"
+  "updated" : "2026-12-01T06:07:58Z"
 }

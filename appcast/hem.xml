@@ -3,13 +3,13 @@
   <channel>
     <title>Hem</title>
     <item>
-      <title>Hem 1.1.0</title>
-      <pubDate>Wed, 25 Nov 2026 11:41:52 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>Hem 1.1.1</title>
+      <pubDate>Tue, 01 Dec 2026 06:07:58 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Brightness can now turn the screen off: it still stops at 0%, and sliding on past the stop turns the screen off. Slide back or press a brightness key to turn it on again.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.1.0/Hem-1.1.0-update.zip" length="2366259" type="application/octet-stream" sparkle:edSignature="A0SC5ZG1rI9LG/JOqt+i5NiDDwWEtSfNDKOAWK+BYmto4ch4RZGRp+t5wtvQATHJDiMYWwhhWA5D0OttZpa4Cw=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.1.1/Hem-1.1.1-update.zip" length="2379875" type="application/octet-stream" sparkle:edSignature="eaqbdofAlxVvfmP3+yX8xhaGnnry5+vN465pgB994ruBlKp7rLMpoRi9qpp5GHfU5qSNJYo0s4wVjEiP2elrBQ=="/>
     </item>
   </channel>
 </rss>
