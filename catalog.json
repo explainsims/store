@@ -174,25 +174,25 @@
       "needs" : "Some conversions need tools its installer adds: run Install Citrus.command from the Download zip once",
       "readmeURL" : "https://store.explainsims.com/readme/citrus.txt",
       "release" : {
-        "build" : "4",
+        "build" : "5",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-11-09T00:38:41Z",
+        "date" : "2026-12-01T06:04:50Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Check for Updates… in Citrus's menu. From now on Citrus updates itself, checking once a day."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "PvIO9e3uUahc6T0xGhM3nBO50t1YYKwC3NN6W2rtNZAuxT3eichVPXU5wcSDZyPWEht/V12LiD/7EekYkGRmDw==",
-          "length" : 24394049,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.2.1/Citrus-1.2.1-update.zip"
+          "edSignature" : "ALoSolNKoE0vIEGdZBHYiEkRoMSqFSZSG8oCxZ7ZcmBKapusa/QGelxMsnTeTX7Ab6amrNT1nW9JERmYHv6ZCA==",
+          "length" : 24433599,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.2.2/Citrus-1.2.2-update.zip"
         },
-        "version" : "1.2.1",
+        "version" : "1.2.2",
         "zip" : {
-          "edSignature" : "GHk1lE34b/1fpUv/vuYyVh4IhgTqLcAitgOUpFj4UZNFVnihHA16+hFAawaqg5obxQmRPjM0WjWLLyv0LWVGDA==",
-          "length" : 24401030,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.2.1/Citrus-1.2.1.zip"
+          "edSignature" : "m5Dva/hfipzWmJ/YgV8vlpEdDS0cIGKmykvUdi1o1dnJ1wenv/pbz3NgrxK+SdhZX3JIx/1M1KuWmSBJbgCnAg==",
+          "length" : 24440580,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.2.2/Citrus-1.2.2.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:04:38Z"
+  "updated" : "2026-12-01T06:04:50Z"
 }
