@@ -3,13 +3,13 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.3</title>
-      <pubDate>Tue, 01 Dec 2026 13:06:16 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
+      <title>Boxroom 1.3.4</title>
+      <pubDate>Tue, 01 Dec 2026 13:29:48 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.3.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Fixed a Kodi setup error when downloading The Loop add-on.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.3/Boxroom-1.3.3-update.zip" length="18036565" type="application/octet-stream" sparkle:edSignature="gtPuYnH93A1rk5nFJwyPhflYPR4BosYEY+rb1Ppf9eYEDb36yiLnxE08aX0lHnNQlAAQV6x8ebwhr73xTXGDAg=="/>
+      <description><![CDATA[<ul><li>Added Reconnect to saved Google TV boxes so you can enter the current wireless debugging address without repeating setup.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.4/Boxroom-1.3.4-update.zip" length="18113576" type="application/octet-stream" sparkle:edSignature="o8u4S8SzclDpffBPYCCsbAK7NWO3/d43F7zigh8Cx6kpQeDieYDybi5VtBQVZVEed0WW1eSNCjtwo4FSILWqDw=="/>
     </item>
   </channel>
 </rss>

@@ -60,26 +60,26 @@
       "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
       "release" : {
-        "build" : "22",
+        "build" : "23",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T13:06:16Z",
+        "date" : "2026-12-01T13:29:48Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Fixed a Kodi setup error when downloading The Loop add-on."
+          "Added Reconnect to saved Google TV boxes so you can enter the current wireless debugging address without repeating setup."
         ],
         "update" : {
-          "edSignature" : "gtPuYnH93A1rk5nFJwyPhflYPR4BosYEY+rb1Ppf9eYEDb36yiLnxE08aX0lHnNQlAAQV6x8ebwhr73xTXGDAg==",
-          "length" : 18036565,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.3/Boxroom-1.3.3-update.zip"
+          "edSignature" : "o8u4S8SzclDpffBPYCCsbAK7NWO3/d43F7zigh8Cx6kpQeDieYDybi5VtBQVZVEed0WW1eSNCjtwo4FSILWqDw==",
+          "length" : 18113576,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.4/Boxroom-1.3.4-update.zip"
         },
-        "version" : "1.3.3",
+        "version" : "1.3.4",
         "zip" : {
-          "edSignature" : "uC0G4ejhC//Ef3nPYTs3bQvMKi3a2qoSy/HVAQPt+n7ztv0NOB504wn4d8nRz8N4afyLo8RsuYj5VjRunYMjDg==",
-          "length" : 18109378,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.3/Boxroom-1.3.3.zip"
+          "edSignature" : "RmOyRBEyL/nRBL2F4Ejil5L207CP8dXvLdIBAQs/l6LxSEKQi05/C6yoqEuY4GASo4CB09N8tZjbs9K4IjwDDA==",
+          "length" : 18186389,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.4/Boxroom-1.3.4.zip"
         }
       },
       "screenshots" : [
@@ -1404,5 +1404,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T13:06:16Z"
+  "updated" : "2026-12-01T13:29:48Z"
 }
