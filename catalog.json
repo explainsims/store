@@ -803,25 +803,25 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "12",
+        "build" : "14",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-11-25T01:15:29Z",
+        "date" : "2026-12-01T06:08:21Z",
         "minimumSystemVersion" : "27.0",
         "notes" : [
-          "Scrolling capture: take a whole long page or list as one tall picture (⇧⌘7). Scroll as usual, or click Scroll for me. Updating from 1.1: turn Scrawl off and on once in Privacy & Security › Screen & System Audio Recording."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "lmIFjJ+LeJamJ6aZ21iRWkIo3PeAURUYqMQQKzxaL6HnblqXcz9v2zbwEj588blwoksX10yQyxsZVZMz3OlkAQ==",
-          "length" : 2390426,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.0/Scrawl-1.2.0-update.zip"
+          "edSignature" : "0LSdWxGwJ/Iu6tInD+yFb8V90uFa/bb1ApBR5zyZOjFtIsKcKj+1CABpFjH3xID8giNhuOZu86PmJ/WPozALBw==",
+          "length" : 2392885,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.1/Scrawl-1.2.1-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.2.1",
         "zip" : {
-          "edSignature" : "o2dB/ilmImu+QQ6arCienrxGQG5AL29IuJR+lV52wExvKTiZnpcZsCtXdFJSAYALud7/A75W2IPEj2+Pv7XQAQ==",
-          "length" : 2396186,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.0/Scrawl-1.2.0.zip"
+          "edSignature" : "MlPCepVefC3DBE/kVY0M4DZR/Apvdmhb7srvYwdiT+LNAjP2B2utXWF6qPGmDEmd+4swvkLCN8VxGqHFBAn9CQ==",
+          "length" : 2398645,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.1/Scrawl-1.2.1.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:08:09Z"
+  "updated" : "2026-12-01T06:08:21Z"
 }
