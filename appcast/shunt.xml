@@ -3,13 +3,13 @@
   <channel>
     <title>Shunt</title>
     <item>
-      <title>Shunt 1.2.2</title>
-      <pubDate>Wed, 18 Nov 2026 04:44:24 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <title>Shunt 1.2.3</title>
+      <pubDate>Tue, 01 Dec 2026 06:12:09 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Incognito windows: moving a tab now always takes it from the window you're in, as a new incognito window. Shunt only hands tab moves to Pigeonhole 1.7.2 or later, which never guesses which window you meant.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/shunt-1.2.2/Shunt-1.2.2-update.zip" length="3970694" type="application/octet-stream" sparkle:edSignature="6iOEXh+QmoGPhwZMM4jCh8g+Uin6EQ9VATTwJ4lRVM5IBmGb6QeA+sfF3u2vUnFaCLwWVtt4W/DhUOhpiiNbCA=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/shunt-1.2.3/Shunt-1.2.3-update.zip" length="3977337" type="application/octet-stream" sparkle:edSignature="94Ix4UBom2+G/3FmvPT5yiKS8D6xd32WQYVvcsFBFT+wGDSgaOEKiVyk8ZAX/G0nd6lJD28CSL5wJMzJQGGYBg=="/>
     </item>
   </channel>
 </rss>
