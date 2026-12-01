@@ -3,13 +3,13 @@
   <channel>
     <title>Rummage</title>
     <item>
-      <title>Rummage 1.0.3</title>
-      <pubDate>Tue, 01 Dec 2026 06:03:48 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <title>Rummage 1.0.4</title>
+      <pubDate>Tue, 01 Dec 2026 07:12:24 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-1.0.3/Rummage-1.0.3-update.zip" length="22621735" type="application/octet-stream" sparkle:edSignature="bL7k2UrdrmYGHj/uZ2T5CVlwCFqbmDUPQwbXeDxzRJQslg8SpgN0iGZh6Ilxg4W9oZX6mFh5gcH5PwUmv7WzDw=="/>
+      <description><![CDATA[<ul><li>Search as root keeps working after updates now. Set it up once in Settings › Search › Search as root with your Mac's password (also if you'd switched it on before); later updates leave it alone. Clicking Find with ⌥ held now searches as root, and Stop stops a root search.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4-update.zip" length="22693511" type="application/octet-stream" sparkle:edSignature="j7WY+hvDV7wbeaVLLNBb7ghjmmQrWkln40VP6sUm0A1MeQigc3IbjF9RO6aa0eoI9eJ3ch7FTg5rmLvdX777Bg=="/>
     </item>
   </channel>
 </rss>

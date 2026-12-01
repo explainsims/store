@@ -745,26 +745,26 @@
       "needs" : "Searching by meaning needs macOS 15 and an Apple Silicon Mac, and a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "14",
+        "build" : "16",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:03:48Z",
+        "date" : "2026-12-01T07:12:24Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "Search as root keeps working after updates now. Set it up once in Settings › Search › Search as root with your Mac's password (also if you'd switched it on before); later updates leave it alone. Clicking Find with ⌥ held now searches as root, and Stop stops a root search."
         ],
         "update" : {
-          "edSignature" : "bL7k2UrdrmYGHj/uZ2T5CVlwCFqbmDUPQwbXeDxzRJQslg8SpgN0iGZh6Ilxg4W9oZX6mFh5gcH5PwUmv7WzDw==",
-          "length" : 22621735,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.3/Rummage-1.0.3-update.zip"
+          "edSignature" : "j7WY+hvDV7wbeaVLLNBb7ghjmmQrWkln40VP6sUm0A1MeQigc3IbjF9RO6aa0eoI9eJ3ch7FTg5rmLvdX777Bg==",
+          "length" : 22693511,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4-update.zip"
         },
-        "version" : "1.0.3",
+        "version" : "1.0.4",
         "zip" : {
-          "edSignature" : "yyQXuPUStxdB4v4VYvGnNSbrFSrtULmtMkZVrJSl0t053md2h9w1N3Uuu79KPH+sJ/LqI3TEYK1we0B4N5YLBQ==",
-          "length" : 22628769,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.3/Rummage-1.0.3.zip"
+          "edSignature" : "6/LPYIZbN7TGXVWDtDZwWzwXT59yMJrtTKfs8PFhNHAx+vRf2ED/wi7LYVcwacpt5RiqcjPDb67Enu1he/FjCA==",
+          "length" : 22700552,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4.zip"
         }
       },
       "screenshots" : [
@@ -1406,5 +1406,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:12:57Z"
+  "updated" : "2026-12-01T07:12:24Z"
 }
