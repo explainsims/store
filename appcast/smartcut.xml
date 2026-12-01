@@ -3,13 +3,13 @@
   <channel>
     <title>SmartCut</title>
     <item>
-      <title>SmartCut 1.1.0</title>
-      <pubDate>Tue, 24 Nov 2026 14:49:41 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>SmartCut 1.1.1</title>
+      <pubDate>Tue, 01 Dec 2026 06:08:44 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Tap ⌘ twice for a command bar: besides the app's commands it opens apps, switches to windows and browser tabs, finds files (and hands bigger searches to Rummage), runs your Shortcuts and System Settings pages, and works out sums, unit conversions, physics constants, time zones and currency. ⌘V and ⌘C now work in the search field.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.1.0/SmartCut-1.1.0-update.zip" length="2857284" type="application/octet-stream" sparkle:edSignature="O9BIdG9qI/inBqGlwPAvTRnLKrnY5pvDNKKK17zJT1NnOzd4rOAqChl6KnWWFQYrJyA3zz1PIi4JismtrGC3Dg=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.1.1/SmartCut-1.1.1-update.zip" length="2867569" type="application/octet-stream" sparkle:edSignature="P6HIJdV6paDZptPCb0192G2VVupBeUnP4GsRSjBCSHM9oWx/FguOwbP0AKjPziYmS6gwCw3ptqqfwqyrTreFBw=="/>
     </item>
   </channel>
 </rss>

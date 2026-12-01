@@ -963,26 +963,26 @@
       "name" : "SmartCut",
       "readmeURL" : "https://store.explainsims.com/readme/smartcut.txt",
       "release" : {
-        "build" : "9",
+        "build" : "11",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-24T14:49:41Z",
+        "date" : "2026-12-01T06:08:44Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Tap ⌘ twice for a command bar: besides the app's commands it opens apps, switches to windows and browser tabs, finds files (and hands bigger searches to Rummage), runs your Shortcuts and System Settings pages, and works out sums, unit conversions, physics constants, time zones and currency. ⌘V and ⌘C now work in the search field."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "O9BIdG9qI/inBqGlwPAvTRnLKrnY5pvDNKKK17zJT1NnOzd4rOAqChl6KnWWFQYrJyA3zz1PIi4JismtrGC3Dg==",
-          "length" : 2857284,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.0/SmartCut-1.1.0-update.zip"
+          "edSignature" : "P6HIJdV6paDZptPCb0192G2VVupBeUnP4GsRSjBCSHM9oWx/FguOwbP0AKjPziYmS6gwCw3ptqqfwqyrTreFBw==",
+          "length" : 2867569,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.1/SmartCut-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "t/Cm5S3m7/RLFkxz+A0YxBV76/AYIw47IDcPebkktI8YiOIQTa2BinA95E2YViEtWIglHvQv0rYm7ttWpuJiBg==",
-          "length" : 2863585,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.0/SmartCut-1.1.0.zip"
+          "edSignature" : "MuaUQjRg8sfb6k37Jxh/GKY4WXBuwyiOTSzyLi9oqVpYZ/l+nobIz6SQefDcBgVraKYaj3qujAXpD6gZKKKiBA==",
+          "length" : 2873868,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.1/SmartCut-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:08:33Z"
+  "updated" : "2026-12-01T06:08:44Z"
 }
