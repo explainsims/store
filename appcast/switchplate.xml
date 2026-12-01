@@ -3,13 +3,13 @@
   <channel>
     <title>Switchplate</title>
     <item>
-      <title>Switchplate 1.0.7</title>
-      <pubDate>Fri, 27 Nov 2026 04:50:28 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>1.0.7</sparkle:shortVersionString>
+      <title>Switchplate 1.0.8</title>
+      <pubDate>Tue, 01 Dec 2026 06:12:22 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The app lists in Settings › Quit on close now show every app. “Never quit these this way” holds 17 apps but only showed about seven, so apps like Discord looked as if they weren't on it.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.0.7/Switchplate-1.0.7-update.zip" length="3757460" type="application/octet-stream" sparkle:edSignature="leGm5D6zXOhGtTH9C8rjFbGKB05LxFyUJOzqQXuhfv1c1bA2DfO2+s6ldyB2lAHUJl87IW6RpLaaMLRjjOKrAw=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.0.8/Switchplate-1.0.8-update.zip" length="3763823" type="application/octet-stream" sparkle:edSignature="SHkctp0r8LFKbTG/h1GEM86iq9gxfSNNQGVPJtt8GYi8gKEi/j+kZh5WjRSCSt4Q/eL4+/Qu2O5tXCtqXAf6Bg=="/>
     </item>
   </channel>
 </rss>
