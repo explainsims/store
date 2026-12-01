@@ -60,28 +60,28 @@
       "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
       "release" : {
-        "build" : "19",
+        "build" : "21",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-30T03:00:04Z",
+        "date" : "2026-12-01T03:05:35Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Kodi setup now preselects the recommended add-ons and repositories, including Play Ball and its sports providers.",
-          "Kodi Home includes Elementum, LookMovie and Play Ball. AutoWidget starts with no saved shows.",
-          "Use the new Guide button to download the Kodi PDF, which covers Elementum and Trakt, AutoWidget, Copacetic widgets, Play Ball and LookMovie."
+          "Fixed a connection failure after six-digit Wireless debugging pairing on newer Google TV and Android TV boxes.",
+          "Added Connect manually for the pairing and connection addresses shown on the TV.",
+          "Boxroom reports a Kodi backup only when it saved a copy to the Mac."
         ],
         "update" : {
-          "edSignature" : "PJ1xiJJLGgHOkhKwXCxVkZMocTgcYM3HEHTQkMLmO+EVRRcrA+EIvOuiy9pqr6B9BCundHfA1k6f162f0gMABw==",
-          "length" : 17976790,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.1/Boxroom-1.3.1-update.zip"
+          "edSignature" : "kkNg3H12vbvXOiPDtw3ETZL91BhIoHgmDisUnHr5Kf//4EPlrmgFbkapM2yAVJCG9YNefnKaZFMizrDu2T4aDQ==",
+          "length" : 18034741,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.2/Boxroom-1.3.2-update.zip"
         },
-        "version" : "1.3.1",
+        "version" : "1.3.2",
         "zip" : {
-          "edSignature" : "/ieNgcir3+SslAuWHnin0/xMbQ1f8OKwQA0t3Fl//lEN42vWHIhwD16EpDo/n6ARr8CYbvsvK+Wt6vJv6EaFCA==",
-          "length" : 18049587,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.1/Boxroom-1.3.1.zip"
+          "edSignature" : "nOZf3fdg4SCGi48qJUSPwUpMfAiJlBmbzhmGr4pIW1OuhGJf9zHHykJymwuYS22ftj7DOl8jwHatKwmhjyR2AQ==",
+          "length" : 18107554,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.2/Boxroom-1.3.2.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-11-30T12:11:56Z"
+  "updated" : "2026-12-01T03:05:35Z"
 }
