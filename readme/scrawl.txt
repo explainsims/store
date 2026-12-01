@@ -1,4 +1,4 @@
-Scrawl 1.2.0
+Scrawl 1.2.1
 Take a snapshot of any part of your screen, or a whole long page as one
 tall picture, mark it up with arrows, text, shapes and highlights, then
 copy or save it. Everything you take is kept in a library, so you can
