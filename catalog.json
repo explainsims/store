@@ -119,26 +119,26 @@
       "name" : "Chào",
       "readmeURL" : "https://store.explainsims.com/readme/chao.txt",
       "release" : {
-        "build" : "13",
+        "build" : "16",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-09T10:42:03Z",
+        "date" : "2026-12-01T06:04:38Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens this copy in Applications. Before, a Mac could keep opening an old copy at login."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "BxVzJ+jVAQDTE3q+4Beqysls3yiCq1U44ks87qXTONW3yw4zSndx/Xn1wRQ1XRpwPSi2S0h17scK8TK+vmQ5Bw==",
-          "length" : 2734619,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.2/Chao-1.0.2-update.zip"
+          "edSignature" : "s721S4tlrRd4Wz6rrmKG3LRWKWEn2JRmmmDea1kSoonrVI2Tkeutm9fN+ddZe1H10+z/PPcfSwXWdmSLR8QVDg==",
+          "length" : 2769088,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.3/Chao-1.0.3-update.zip"
         },
-        "version" : "1.0.2",
+        "version" : "1.0.3",
         "zip" : {
-          "edSignature" : "gZR8DWYeehPq9BjvZYEQQzxBXeXyORreZbEYNzerMuObwcqcZjAQsdN++b1Bx2khMwm3WUDcV7VI4DA0E0xsDA==",
-          "length" : 2739860,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.2/Chao-1.0.2.zip"
+          "edSignature" : "uT5UBVbmqwOMIierF0bOrhzEANgECyksH5TPyxBU4+8pwDSwx+c131Uo3E+vJVYU30BGnrn8OSZ7qjJVuMvPAA==",
+          "length" : 2774328,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.3/Chao-1.0.3.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:04:26Z"
+  "updated" : "2026-12-01T06:04:38Z"
 }
