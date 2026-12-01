@@ -3,13 +3,13 @@
   <channel>
     <title>Chào</title>
     <item>
-      <title>Chào 1.0.2</title>
-      <pubDate>Mon, 09 Nov 2026 10:42:03 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Chào 1.0.3</title>
+      <pubDate>Tue, 01 Dec 2026 06:04:38 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens this copy in Applications. Before, a Mac could keep opening an old copy at login.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/chao-1.0.2/Chao-1.0.2-update.zip" length="2734619" type="application/octet-stream" sparkle:edSignature="BxVzJ+jVAQDTE3q+4Beqysls3yiCq1U44ks87qXTONW3yw4zSndx/Xn1wRQ1XRpwPSi2S0h17scK8TK+vmQ5Bw=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/chao-1.0.3/Chao-1.0.3-update.zip" length="2769088" type="application/octet-stream" sparkle:edSignature="s721S4tlrRd4Wz6rrmKG3LRWKWEn2JRmmmDea1kSoonrVI2Tkeutm9fN+ddZe1H10+z/PPcfSwXWdmSLR8QVDg=="/>
     </item>
   </channel>
 </rss>
