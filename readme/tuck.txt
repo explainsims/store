@@ -1,4 +1,4 @@
-Tuck 1.1.4
+Tuck 1.2.0
 Keep your menu bar to the icons you use. Tuck hides the others until you
 click its arrow.
 
@@ -68,9 +68,14 @@ USING Tuck
   • Icon spacing (Settings): narrower gaps fit more icons. Each app picks
     it up when it next opens; "Restart Menu-Bar Apps…" does that for you.
 
+  • Click the clock as usual: Notification Center opens even while icons
+    are tucked (macOS would otherwise ignore the clock). Tucked icons show
+    while it's open and tuck away again when it closes. (This needs
+    Accessibility access.)
+
   • Accessibility access (optional, asked for in the welcome window) lets
-    Tuck see where icons sit, show everything on hover, and open menus for
-    you. Hiding works without it.
+    Tuck see where icons sit, show everything on hover, open menus for you,
+    and keep the clock opening Notification Center. Hiding works without it.
     On macOS 27 the list is called Device Control and Data Access, in
     System Settings → Privacy & Security.
 
@@ -85,6 +90,9 @@ GOOD TO KNOW
     stay, and an app with several icons tucks them all.
 
   • Quit Tuck and every icon comes straight back.
+
+  • Icons stay tucked after sleep, a restart, a new screen or switching
+    users: if macOS forgets, Tuck tucks them away again within seconds.
 
   • Lost the arrow? Open Tuck again from Applications to get the list of
     apps, or press ⌃⌥B.
