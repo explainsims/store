@@ -3,13 +3,13 @@
   <channel>
     <title>Tuck</title>
     <item>
-      <title>Tuck 1.1.4</title>
-      <pubDate>Tue, 01 Dec 2026 06:09:08 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+      <title>Tuck 1.2.0</title>
+      <pubDate>Tue, 01 Dec 2026 16:02:37 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/tuck-1.1.4/Tuck-1.1.4-update.zip" length="1805351" type="application/octet-stream" sparkle:edSignature="nemFYVc3XjRd/pMfF9+llWKn1W9RPMBErAlfDFSPA049a1z8J0z9J5M+m94f60RA4bi9WNrsIR9KEfOK9f99CQ=="/>
+      <description><![CDATA[<ul><li>Clicking the clock opens Notification Center again while apps are tucked. macOS ignores the clock while icons are hidden, so Tuck lets the click through for you; tucked icons show while Notification Center is open and tuck away when it closes. This needs Accessibility access.</li><li>Tucked icons stay tucked: if macOS forgets after a restart of the menu bar, waking from sleep, switching users, plugging in a screen or logging in, Tuck tucks them away again within seconds.</li><li>Menu-bar apps you open after Tuck now show their icon straight away. Before, one could stay hidden until another app opened or quit.</li><li>Apps whose icons are squeezed behind macOS's » arrow now appear in the list of apps and in search, and search opens faster.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/tuck-1.2.0/Tuck-1.2.0-update.zip" length="2009305" type="application/octet-stream" sparkle:edSignature="vYepZQJHh20SxAfO/5ursTbJRZ/5XrdzJMuTRoxu19btPyGTIe8PfTWRG6pHlvsjorwqgvexsCkZ4JkOKhFQDA=="/>
     </item>
   </channel>
 </rss>
