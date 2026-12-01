@@ -3,13 +3,13 @@
   <channel>
     <title>Equate</title>
     <item>
-      <title>Equate 1.0.1</title>
-      <pubDate>Sat, 14 Nov 2026 12:12:34 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Equate 1.0.2</title>
+      <pubDate>Tue, 01 Dec 2026 06:09:20 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Snips now freeze the screen first, so what's inside your box is exactly what gets read (snips in some browsers were cut short on the right). The result panel has the usual close and minimise buttons.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.0.1/Equate-1.0.1-update.zip" length="273854500" type="application/octet-stream" sparkle:edSignature="gxZ4b5GOwhk6Xvcr+NGzr/X7d5yoICh6d+0LcrCscLP2JsuXcrZmZp0ZeqASBcF+KzeL7sE/G29OzLCAOC5nAg=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2-update.zip" length="273897160" type="application/octet-stream" sparkle:edSignature="536FuaBipqFnuZydfOGkRdJ5rfVuiS3LygrIzhf/wEZJCoWXA6myUwmILBaJQx1MlgTrOThfUeNg15D8A0NJCw=="/>
     </item>
   </channel>
 </rss>
