@@ -1,4 +1,4 @@
-Lamplight 1.1.0
+Lamplight 1.1.1
 Reading help for students learning English, in Chrome and Edge. Lamplight
 reads any page aloud and lights up each word, explains a word with a
 picture, and translates into Vietnamese, Korean, Chinese or Japanese.
