@@ -280,26 +280,26 @@
       "name" : "Figure It",
       "readmeURL" : "https://store.explainsims.com/readme/figureit.txt",
       "release" : {
-        "build" : "26",
+        "build" : "29",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-25T09:12:07Z",
+        "date" : "2026-12-01T06:07:43Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "22 new figures: VSEPR shapes, electrochemical cells, rate law and equilibrium graphs, phase diagrams, bond energy curves, chromatography, electric and magnetic fields, circular motion, torque, levers, pendulums, springs, roller coasters, cladograms, tree diagrams, scatter and dot plots, normal curves, tables of values, nets and segment addition. Type a cladogram's own tree and a tree diagram's probabilities."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "KOxsX62MiQCSj6jGWwqw3de16yZ1+M6T86C6rzxpc177B1XtABEBsGZe9u6BG8LTsStkUani5hwM7CVmS/2lDQ==",
-          "length" : 5726709,
-          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.0/Figure-It-1.0.0-update.zip"
+          "edSignature" : "fIn3fM9q9Hnf+Wzwry1AOMygdX5KkiUjnE1IO4gSW9P1c4M3/7XN1Kl8kvc1ENax9vvdG9Bmg6HMP5lmSNg2BA==",
+          "length" : 5736887,
+          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1-update.zip"
         },
-        "version" : "1.0.0",
+        "version" : "1.0.1",
         "zip" : {
-          "edSignature" : "Xw/a82171W1uverup+JHBU/bppvmnJT6az2z7tsdRfYfyybPPAvo/xiKbM/YzjXhwy8pIWu9JOjF6FPtyGEpAA==",
-          "length" : 5736189,
-          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.0/Figure-It-1.0.0.zip"
+          "edSignature" : "MfG8ReT/w6oQVglVePNkNd4KViFQQcxMb5OjQCRo8zjfGmERe9LH3OVpKiDPoMHrV3rI0eiS5AbgCuGSoNDNCA==",
+          "length" : 5746367,
+          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:04:50Z"
+  "updated" : "2026-12-01T06:07:43Z"
 }

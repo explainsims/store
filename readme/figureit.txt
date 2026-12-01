@@ -1,4 +1,4 @@
-Figure It 1.0.0
+Figure It 1.0.1
 Figures for tests and worksheets: 95 of them, for Physics, Chemistry, Biology, Maths
 and Economics. Change the numbers and labels, make a student copy and an answer key,
 then drag the figure into Pages, Keynote or Google Docs.

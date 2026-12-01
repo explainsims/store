@@ -3,13 +3,13 @@
   <channel>
     <title>Figure It</title>
     <item>
-      <title>Figure It 1.0.0</title>
-      <pubDate>Wed, 25 Nov 2026 09:12:07 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>Figure It 1.0.1</title>
+      <pubDate>Tue, 01 Dec 2026 06:07:43 +0000</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>22 new figures: VSEPR shapes, electrochemical cells, rate law and equilibrium graphs, phase diagrams, bond energy curves, chromatography, electric and magnetic fields, circular motion, torque, levers, pendulums, springs, roller coasters, cladograms, tree diagrams, scatter and dot plots, normal curves, tables of values, nets and segment addition. Type a cladogram's own tree and a tree diagram's probabilities.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.0.0/Figure-It-1.0.0-update.zip" length="5726709" type="application/octet-stream" sparkle:edSignature="KOxsX62MiQCSj6jGWwqw3de16yZ1+M6T86C6rzxpc177B1XtABEBsGZe9u6BG8LTsStkUani5hwM7CVmS/2lDQ=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1-update.zip" length="5736887" type="application/octet-stream" sparkle:edSignature="fIn3fM9q9Hnf+Wzwry1AOMygdX5KkiUjnE1IO4gSW9P1c4M3/7XN1Kl8kvc1ENax9vvdG9Bmg6HMP5lmSNg2BA=="/>
     </item>
   </channel>
 </rss>
