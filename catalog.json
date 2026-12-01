@@ -222,26 +222,26 @@
       "needs" : "Screen Recording for snipping. Apple's second opinion needs macOS 27 with Apple Intelligence on; Equate works without it",
       "readmeURL" : "https://store.explainsims.com/readme/equate.txt",
       "release" : {
-        "build" : "7",
+        "build" : "11",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-14T12:12:34Z",
+        "date" : "2026-12-01T06:09:20Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Snips now freeze the screen first, so what's inside your box is exactly what gets read (snips in some browsers were cut short on the right). The result panel has the usual close and minimise buttons."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "gxZ4b5GOwhk6Xvcr+NGzr/X7d5yoICh6d+0LcrCscLP2JsuXcrZmZp0ZeqASBcF+KzeL7sE/G29OzLCAOC5nAg==",
-          "length" : 273854500,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.1/Equate-1.0.1-update.zip"
+          "edSignature" : "536FuaBipqFnuZydfOGkRdJ5rfVuiS3LygrIzhf/wEZJCoWXA6myUwmILBaJQx1MlgTrOThfUeNg15D8A0NJCw==",
+          "length" : 273897160,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2-update.zip"
         },
-        "version" : "1.0.1",
+        "version" : "1.0.2",
         "zip" : {
-          "edSignature" : "ZQQWXPdKei8zxUh9oaRE33h2nOJtJuOphK75mKgMU1KGYghdctxSbraQCT12lDBnAb4KbpH+fgaEHwIvhJMTBg==",
-          "length" : 273861414,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.1/Equate-1.0.1.zip"
+          "edSignature" : "9E4v27SdJHRM30VAe7YaQ1/XG/qRwmIRHh+W4sSdTRe+SiWjgxKb4hwyL22ZH0cXZCoFP9myIk2T0IlfHzsBDA==",
+          "length" : 273904075,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2.zip"
         }
       },
       "screenshots" : [
@@ -1406,5 +1406,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:09:08Z"
+  "updated" : "2026-12-01T06:09:20Z"
 }
