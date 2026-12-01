@@ -3,13 +3,13 @@
   <channel>
     <title>Storefront</title>
     <item>
-      <title>Storefront 1.3.5</title>
-      <pubDate>Sun, 22 Nov 2026 11:48:53 +0000</pubDate>
-      <sparkle:version>68</sparkle:version>
-      <sparkle:shortVersionString>1.3.5</sparkle:shortVersionString>
+      <title>Storefront 1.3.6</title>
+      <pubDate>Tue, 01 Dec 2026 06:04:13 +0000</pubDate>
+      <sparkle:version>79</sparkle:version>
+      <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Right after login or a wake, Storefront now waits for Wi-Fi before checking for updates, and checks again as soon as the connection is back. Before, a check in those first seconds said you were offline, and the next one was hours away.</li><li>Opens at login only from the copy in Applications, never from a spare copy elsewhere on the Mac.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.3.5/Storefront-1.3.5-update.zip" length="4185537" type="application/octet-stream" sparkle:edSignature="zuhp7SDPDnxV1AHM/b2yZMaPdsa2PINIgehur94YU0ANgGcD2VwJ901C0ApLLcqdWJh7smhLDzDlESse3qW+Ag=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.3.6/Storefront-1.3.6-update.zip" length="4191215" type="application/octet-stream" sparkle:edSignature="kukAaNdsdI5DpRCV3hz5K8m2TN9I5mZbzw5ZYi5zOOKz4q6AQ1YszzvLZGpo1tv7HWZWcwMtx1Mi1pzYX2FWBQ=="/>
     </item>
   </channel>
 </rss>
