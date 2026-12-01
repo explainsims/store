@@ -1316,26 +1316,26 @@
       "name" : "Tuck",
       "readmeURL" : "https://store.explainsims.com/readme/tuck.txt",
       "release" : {
-        "build" : "8",
+        "build" : "11",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-09T10:41:37Z",
+        "date" : "2026-12-01T06:09:08Z",
         "minimumSystemVersion" : "27.0",
         "notes" : [
-          "Launch at Login now always opens this copy in Applications. Before, a Mac could keep opening an old copy at login."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "ARwg1aq/OMGPlMt75DMg3aWJF3YtLODQ2NxnLnu7BlAJhh09GxcW89Cnpf5vDSvUetK6UsnyCqQLMYEPWAV0BQ==",
-          "length" : 1775808,
-          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.1.3/Tuck-1.1.3-update.zip"
+          "edSignature" : "nemFYVc3XjRd/pMfF9+llWKn1W9RPMBErAlfDFSPA049a1z8J0z9J5M+m94f60RA4bi9WNrsIR9KEfOK9f99CQ==",
+          "length" : 1805351,
+          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.1.4/Tuck-1.1.4-update.zip"
         },
-        "version" : "1.1.3",
+        "version" : "1.1.4",
         "zip" : {
-          "edSignature" : "cZ2C/ur8kCb4/Zpa76ORgzjoaJDghF/+gZ6u/UvdNPk9Jdjz2hv3VIuiwO9X5EyvD1D2dqjqD8TIrIE6oepKBg==",
-          "length" : 1780760,
-          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.1.3/Tuck-1.1.3.zip"
+          "edSignature" : "QoxImswosuC3KlghBfW8QB+zc85gsBgsZpSambH47rxcxtqm9dY3Bv7sNBSHnee7mB++dACBd+MsypzH/Md4CQ==",
+          "length" : 1810303,
+          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.1.4/Tuck-1.1.4.zip"
         }
       },
       "screenshots" : [
@@ -1406,5 +1406,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:08:56Z"
+  "updated" : "2026-12-01T06:09:08Z"
 }
