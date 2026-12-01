@@ -1363,25 +1363,26 @@
       "kind" : "tools",
       "name" : "WordCell",
       "release" : {
-        "build" : "0.4.0",
+        "build" : "1.0.0",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-11-08T01:41:26Z",
+        "date" : "2026-12-01T03:46:32Z",
         "minimumSystemVersion" : "11.0",
         "notes" : [
-
+          "Word, Grid and Deck tabs run the latest WordCraft, GridCraft and DeckCraft, with their new ribbons and dialogs.",
+          "Each app keeps its options the way it does on its own, and your settings carry over."
         ],
         "update" : {
-          "edSignature" : "JjKFU7WLGARyaTxmjaJsCAHwbewQv4S6pIBME2ogQuJUOJ7qqmKH3nI8M95uSeYdMjPOl7L6oqQf/vQXOnFwCQ==",
-          "length" : 140201819,
-          "url" : "https://github.com/explainsims/store/releases/download/wordcell-0.4.0/WordCell-0.4.0-update.zip"
+          "edSignature" : "LICW3JxIKPT+4EL0kTNdoF0Tn0pvlOXbJfPBejJXA94/xTz+FsRuJ5uJA77b2MUUVkmjSVoHn6iSRxGl/CzQAg==",
+          "length" : 193741711,
+          "url" : "https://github.com/explainsims/store/releases/download/wordcell-1.0.0/WordCell-1.0.0-update.zip"
         },
-        "version" : "0.4.0",
+        "version" : "1.0.0",
         "zip" : {
-          "edSignature" : "zKG9T4qv8EOXRsK6lYZ2g3XJYJul68cz6UheIPtO0/Wakrrenj5bhZuhNUREPfKcZWbsxHVYraxo0I0WkkO4AQ==",
-          "length" : 140205707,
-          "url" : "https://github.com/explainsims/store/releases/download/wordcell-0.4.0/WordCell-0.4.0.zip"
+          "edSignature" : "/LLxb7/QVeWy3Rj4wuXmOQEkklWYBuFsg9YzJbinLdI0c3vdTuqgEsVyUi3gWHULI8OQagesyBkEjZfukF/PAQ==",
+          "length" : 193745598,
+          "url" : "https://github.com/explainsims/store/releases/download/wordcell-1.0.0/WordCell-1.0.0.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1409,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T03:05:35Z"
+  "updated" : "2026-12-01T03:46:32Z"
 }
