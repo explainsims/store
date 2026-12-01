@@ -3,13 +3,13 @@
   <channel>
     <title>Pigeonhole</title>
     <item>
-      <title>Pigeonhole 1.7.4</title>
-      <pubDate>Sun, 22 Nov 2026 12:27:45 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.7.4</sparkle:shortVersionString>
+      <title>Pigeonhole 1.7.5</title>
+      <pubDate>Tue, 01 Dec 2026 06:08:09 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>If a space changed on your other Mac while it was open here and you leave it without answering &quot;Use theirs&quot; or &quot;Keep this window's&quot;, the tabs you changed in this window now stay, and the other Mac's copy is kept in the space's History. The question also goes away by itself once the window has the same tabs as the other copy.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.7.4/Pigeonhole-1.7.4-update.zip" length="2582216" type="application/octet-stream" sparkle:edSignature="KX0gu/sb8LK3QN2PPlRypB6NKE0vefJMN4m84kuk7wiw1JFwqrJojFGQfEQu23qco6BMXF5HlHyCAoF/njcfAw=="/>
+      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5-update.zip" length="2590269" type="application/octet-stream" sparkle:edSignature="OEZQAs62GVebturFFnlcQ8/gss1EeFMx8M5mccmg1688vDLKM8sD/6hqlBRur5Asb862FoA8LjHYOzZ8PYWSDA=="/>
     </item>
   </channel>
 </rss>

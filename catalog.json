@@ -681,26 +681,26 @@
       "needs" : "Google Chrome or Microsoft Edge. Add its extension once with Load unpacked: Settings › Browsers shows how",
       "readmeURL" : "https://store.explainsims.com/readme/pigeonhole.txt",
       "release" : {
-        "build" : "28",
+        "build" : "30",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-22T12:27:45Z",
+        "date" : "2026-12-01T06:08:09Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "If a space changed on your other Mac while it was open here and you leave it without answering \"Use theirs\" or \"Keep this window's\", the tabs you changed in this window now stay, and the other Mac's copy is kept in the space's History. The question also goes away by itself once the window has the same tabs as the other copy."
+          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
         ],
         "update" : {
-          "edSignature" : "KX0gu/sb8LK3QN2PPlRypB6NKE0vefJMN4m84kuk7wiw1JFwqrJojFGQfEQu23qco6BMXF5HlHyCAoF/njcfAw==",
-          "length" : 2582216,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.4/Pigeonhole-1.7.4-update.zip"
+          "edSignature" : "OEZQAs62GVebturFFnlcQ8/gss1EeFMx8M5mccmg1688vDLKM8sD/6hqlBRur5Asb862FoA8LjHYOzZ8PYWSDA==",
+          "length" : 2590269,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5-update.zip"
         },
-        "version" : "1.7.4",
+        "version" : "1.7.5",
         "zip" : {
-          "edSignature" : "ILRb+AicEYLfjySy5BquxpO3dvOUUkUvbHw5Ln9R+tazE/enqG/I5hjbCVoTX7JN4O3N8lkD4BOM1HuJBjD+Dw==",
-          "length" : 2592029,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.4/Pigeonhole-1.7.4.zip"
+          "edSignature" : "3uDpM2msTpt5zXP+ydQ8J6hJRXOEPzxOPSpx9mT7cj9QO6avapV66gkQSkpwX2HhYrJ/EIK/ZWeQnQEIqAAJBA==",
+          "length" : 2600082,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5.zip"
         }
       },
       "screenshots" : [
@@ -1408,5 +1408,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T06:07:58Z"
+  "updated" : "2026-12-01T06:08:09Z"
 }
