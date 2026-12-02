@@ -1,4 +1,4 @@
-Rummage 2.0.0
+Rummage 2.0.1
 Find any file on your Mac by its name, dates, size, kind or anything else, straight
 from the disk. Find files by what's in them: Rummage reads your documents and
 pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
@@ -40,8 +40,13 @@ INSTALL
 USING Rummage AS A FINDER
 
   • A new window opens at Home: your disks, recent folders and files. Click a
-    folder in the sidebar, or press ⌘P to go to any folder you've been to.
-    ⌘[ and ⌘] go back and forward, ⌘↑ goes up, ⌘L lets you type a path.
+    folder in the sidebar, or press ⇧⌘G (Go to Folder) and type a path like
+    ~/Documents (Tab finishes names) or part of any folder's name; folders
+    you've been to show first. ⌘[ and ⌘] go back and forward, ⌘↑ goes up.
+
+  • Favourites in the sidebar: right-click a folder → Add to Sidebar (⌃⌘T),
+    drag one onto another to change the order, right-click → Remove from
+    Sidebar. Settings → Browsing has the same list with + and −.
 
   • Views: List (⌘1), Tree (⌘2), Icons (⌘3) and Columns (⌘4). ⇧⌘P shows the
     preview beside the list, ⌥⌘2 shows two folders side by side (Tab switches
@@ -76,9 +81,10 @@ USING Rummage AS A FINDER
 
 USING Rummage TO SEARCH
 
-  • Press ⌥⌘F (Find → Rules…) for the full search. It starts in the folder
-    you're in; next to "Find items in", click + to add more places (your
-    disk, a network share, another folder).
+  • Click Search in the sidebar (⇧⌘F) for the full search, or press ⌥⌘F to
+    search the folder you're in. Search brings back your last search and
+    its results; right-click it for a new one. Next to "Find items in",
+    click + to add more places (your disk, a network share, a folder).
 
   • Set the rules at the top: File name contains…, Date modified within the
     last…, Size, Kind, Tags, Contains text, and many more. Click + for another
@@ -92,7 +98,8 @@ USING Rummage TO SEARCH
     filter field narrows the list.
 
   • Recent and saved searches are in the sidebar. Save a search with ⌘S.
-    Find Any File's saved searches (.faf) open too.
+    Find Any File's saved searches (.faf) open too. To clear recent
+    searches, right-click one (or Settings → General → Searches).
 
   • Rummage (find by meaning): switch it on in Settings → Rummage and choose
     the folders it may read. The first time it downloads its reading model
