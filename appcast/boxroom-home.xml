@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
-    <title>Boxroom Home</title>
+    <title>KViewer</title>
     <item>
-      <title>Boxroom Home 1.0.0</title>
-      <pubDate>Wed, 02 Dec 2026 04:39:33 +0000</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>KViewer 2.0.0</title>
+      <pubDate>Wed, 02 Dec 2026 06:34:24 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>First release for Apple Silicon. Create a separate media profile with Copacetic, empty AutoWidget groups and an optional full Boxroom Home menu.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-1.0.0/Boxroom-Home-1.0.0-update.zip" length="8644007" type="application/octet-stream" sparkle:edSignature="ILNFLuPKF9I58UntU0J8TRJCgkk7t+irHq6fGEZkH+nAHrvu5UqemQ78RqVKT4O3QlAgRmGD6t3Dn0QS7RRpAA=="/>
+      <description><![CDATA[<ul><li>Renamed to KViewer. Install the official Kodi app or update an existing setup, choose individual items to keep, and review changes before applying them.</li><li>Clean installation uses the selected extras and backs up the previous app and settings.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0-update.zip" length="8800238" type="application/octet-stream" sparkle:edSignature="EC81jkTvjLOrHaPufBUDPKKlcK5fYsb5xe7yq/i5f9xKc+z81mfY3cbgn6NVp+ZxcYsrWHoWASWpyllKlWg2CQ=="/>
     </item>
   </channel>
 </rss>
