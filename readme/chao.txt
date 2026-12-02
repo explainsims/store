@@ -1,4 +1,4 @@
-Chào 1.0.3
+Chào 1.1.0
 A Vietnamese word or phrase a day, Saigon-style, from your Mac's menu bar.
 Say it aloud and Chào draws your tones over the right shapes, so you can
 hear and see what to fix.
@@ -53,9 +53,14 @@ USING Chào
     said no by mistake: System Settings → Privacy & Security → Microphone,
     and turn on Chào.
 
-  • Practice: words come back after 1, 2, 4, 8 and 16 days (the next day if
-    you missed them). Say them from the English, recall their meaning, and
-    try tone drills: hear ma, mà, má, mả or mạ and pick the tone.
+  • Practice: each word comes back just before you'd forget it: soon while
+    it's new or hard, weeks or months later once you know it, and the next
+    day if you missed it (FSRS, the scheduler Anki uses). Say words from the
+    English, recall their meaning, and try tone drills: hear ma, mà, má, mả
+    or mạ and pick the tone.
+
+  • Pictures: words you can picture (food, places, people) have a small
+    illustration, from Word Atlas (CC BY 4.0).
 
   • Week: this week's words, and the ones to go over again.
 

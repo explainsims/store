@@ -118,26 +118,26 @@
       "name" : "Chào",
       "readmeURL" : "https://store.explainsims.com/readme/chao.txt",
       "release" : {
-        "build" : "16",
+        "build" : "17",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:04:38Z",
+        "date" : "2026-12-02T15:44:13Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "Pictures for about half the words (from Word Atlas), on Today and the practice cards. Practice now uses FSRS: each word comes back just before you'd forget it, so words you know come back less often; a missed word still comes back tomorrow, and your progress carries over."
         ],
         "update" : {
-          "edSignature" : "s721S4tlrRd4Wz6rrmKG3LRWKWEn2JRmmmDea1kSoonrVI2Tkeutm9fN+ddZe1H10+z/PPcfSwXWdmSLR8QVDg==",
-          "length" : 2769088,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.3/Chao-1.0.3-update.zip"
+          "edSignature" : "mE3KdxCVXdf4iYiuCtVJ7/BKg0C+nEU9xOOpLHWSAdtO9wsILUZ9V55uwHE/TDuhE/BwD742WMtj4Bt7GjL9Cg==",
+          "length" : 3715419,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.0/Chao-1.1.0-update.zip"
         },
-        "version" : "1.0.3",
+        "version" : "1.1.0",
         "zip" : {
-          "edSignature" : "uT5UBVbmqwOMIierF0bOrhzEANgECyksH5TPyxBU4+8pwDSwx+c131Uo3E+vJVYU30BGnrn8OSZ7qjJVuMvPAA==",
-          "length" : 2774328,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.0.3/Chao-1.0.3.zip"
+          "edSignature" : "g4cPSBvwl31bXuc9MYCTVjbXgKs3eJvRMqcbMN/1x3jZeasn21hgmzPzlykOX+OAHRD4hrktGsIbrb0cvbf9Dw==",
+          "length" : 3722016,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.0/Chao-1.1.0.zip"
         }
       },
       "screenshots" : [
@@ -1487,5 +1487,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-02T14:44:26Z"
+  "updated" : "2026-12-02T15:44:13Z"
 }
