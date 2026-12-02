@@ -1,7 +1,9 @@
-Rummage 1.0.4
-Find any file on your Mac by its name, dates, size, kind or anything else, fast and
-without an index. And find files by what's in them: Rummage reads your documents
-and pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
+Rummage 2.0.0
+Find any file on your Mac by its name, dates, size, kind or anything else, straight
+from the disk. Find files by what's in them: Rummage reads your documents and
+pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
+And since 2.0 it's a Finder too: browse folders and archives, two panes, Columns,
+rename many files at once, a Shelf, Undo, and folder rules that tidy up for you.
 
 
 WHAT'S IN THIS FOLDER
@@ -35,20 +37,59 @@ INSTALL
   and click "Open Anyway".
 
 
-USING Rummage
+USING Rummage AS A FINDER
 
-  • Choose where to look in the sidebar (Home, your disk, a network share, a
-    folder). Shift-click to add more than one place.
+  • A new window opens at Home: your disks, recent folders and files. Click a
+    folder in the sidebar, or press ⌘P to go to any folder you've been to.
+    ⌘[ and ⌘] go back and forward, ⌘↑ goes up, ⌘L lets you type a path.
+
+  • Views: List (⌘1), Tree (⌘2), Icons (⌘3) and Columns (⌘4). ⇧⌘P shows the
+    preview beside the list, ⌥⌘2 shows two folders side by side (Tab switches
+    between them), ⇧⌘. shows hidden files. In a Git project a Git column shows
+    what's changed.
+
+  • Zips, 7-Zip, RAR, tar and disk images (ISO) open like folders: look
+    inside, Quick Look a file, drag it out, or right-click → Extract Here.
+
+  • Drag files to copy or move them (⌘ moves, ⌥ copies). The
+    queue at the bottom shows progress, can pause, and asks what to do when a
+    name is already there. ⌘Z undoes copies, moves, renames and the Trash.
+
+  • Select several files and press ⌘E (or right-click → Rename) to rename
+    them all at once, with a preview of every new name.
+
+  • The Shelf (in the sidebar) holds files from anywhere until you move, copy
+    or zip them together.
+
+  • Folder rules (Window → Folder Rules, ⌥⌘K): for example "move invoices
+    in Downloads into Documents/Receipts/{year}". Each run shows what it will
+    do first, and can be undone.
+
+  • The search field: type to filter the folder and see matching names from
+    your whole Mac at once (the name index). Return searches this folder and
+    every folder inside, ⌥Return searches the whole Mac with every rule.
+
+  • From the Finder: select files, then right-click → Services (or Quick
+    Actions) → Show in Rummage, or press ⌃⌥R. Settings → Finder can also add a
+    Rummage button to the Finder's toolbar.
+
+
+USING Rummage TO SEARCH
+
+  • Press ⌥⌘F (Find → Rules…) for the full search. It starts in the folder
+    you're in; next to "Find items in", click + to add more places (your
+    disk, a network share, another folder).
 
   • Set the rules at the top: File name contains…, Date modified within the
     last…, Size, Kind, Tags, Contains text, and many more. Click + for another
     rule, or hold + for a group (Any of these / All / None). Expert rules are
     in the Expert submenu. Press Find (⌘Return).
 
-  • Results show as a List (⌘1), a Tree of folders (⌘2) or Preview pictures
-    (⌘3). Space shows Quick Look, ⌘R shows a file in the Finder, ⌘O opens it,
-    ⌘⌫ moves it to the Trash. Right-click for everything else (Open With,
-    Copy Path, Get Info, Rename, Label…). The filter field narrows the list.
+  • Results show as a List (⌘1), a Tree of folders (⌘2) or Icons (⌘3). Set "Inside
+    archives" under the rules to look in zips too. Space shows Quick Look, ⌘R
+    shows a file in the Finder, ⌘O opens it, ⌘⌫ moves it to the Trash. Right-click
+    for everything else (Open With, Copy Path, Get Info, Rename, Label…). The
+    filter field narrows the list.
 
   • Recent and saved searches are in the sidebar. Save a search with ⌘S.
     Find Any File's saved searches (.faf) open too.
@@ -60,6 +101,10 @@ USING Rummage
     "Means" and type a sentence. Everything stays on your Mac.
 
   • Quick Find: set a hotkey in Settings → General to search from any app.
+
+  • The name index (Settings → Name Index) keeps the names of everything on
+    your startup disk, so names show the moment you type. It skips caches and
+    developer folders, so searches with every rule still read the disk.
 
   • Full Disk Access: so Rummage can see every folder, turn it on in System
     Settings → Privacy & Security → Full Disk Access (use + to add Rummage).
@@ -75,7 +120,7 @@ GOOD TO KNOW
     run its installer. Your settings stay.
 
   • To uninstall: quit Rummage and drag it from Applications to the Trash.
-    Rummage's index and model are in your Library → Application Support →
+    Rummage's indexes and model are in your Library → Application Support →
     Rummage folder; delete that folder too to free the space.
 
   • Rummage is free and open source. It isn't from the App Store and isn't
