@@ -1,4 +1,4 @@
-Throw 1.1.4
+Throw 1.2.0
 Show your Mac on a TV, an Apple TV or a projector, then put the screen
 where you want it and pick its resolution, all from one menu-bar icon.
 
@@ -84,6 +84,11 @@ USING Throw
 
 
 GOOD TO KNOW
+
+  • From your phone: Switchplate's Deck (Switchplate 1.1 or later) can
+    connect the TV, switch Mirror and Extend, and turn Presenting on and
+    off from your iPhone or iPad. When Presenting is on with no TV, the
+    menu shows it with a Turn Off button.
 
   • To update: unzip a newer copy and run its installer. It replaces the
     old one and keeps your settings and rooms. You may need to turn Throw
