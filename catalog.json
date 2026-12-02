@@ -60,26 +60,27 @@
       "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
       "release" : {
-        "build" : "23",
+        "build" : "24",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T13:29:48Z",
+        "date" : "2026-12-02T04:28:46Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Added Reconnect to saved Google TV boxes so you can enter the current wireless debugging address without repeating setup."
+          "Closing Boxroom now stops its Android debugging helper on the Mac.",
+          "Reconnect shows more specific connection and pairing errors."
         ],
         "update" : {
-          "edSignature" : "o8u4S8SzclDpffBPYCCsbAK7NWO3/d43F7zigh8Cx6kpQeDieYDybi5VtBQVZVEed0WW1eSNCjtwo4FSILWqDw==",
-          "length" : 18113576,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.4/Boxroom-1.3.4-update.zip"
+          "edSignature" : "6/RofHUjeOFKtx65ihDj1JLWeYAuzrKfF/tt2FEKezH9B8afjBvfgJZcO8MhXyRauQrViY1EhVIhPIkANsYkBQ==",
+          "length" : 18136556,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.5/Boxroom-1.3.5-update.zip"
         },
-        "version" : "1.3.4",
+        "version" : "1.3.5",
         "zip" : {
-          "edSignature" : "RmOyRBEyL/nRBL2F4Ejil5L207CP8dXvLdIBAQs/l6LxSEKQi05/C6yoqEuY4GASo4CB09N8tZjbs9K4IjwDDA==",
-          "length" : 18186389,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.4/Boxroom-1.3.4.zip"
+          "edSignature" : "oXt8Xuxj8WCr2uKXM26mZotyapO8v3paKj0ug6Hk8UFjN1VhXAIPI6J6l0BdJTVOa0EZig7UHeTSJFvJYrKRCw==",
+          "length" : 18209369,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.5/Boxroom-1.3.5.zip"
         }
       },
       "screenshots" : [
@@ -1419,5 +1420,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-02T01:33:03Z"
+  "updated" : "2026-12-02T04:28:46Z"
 }
