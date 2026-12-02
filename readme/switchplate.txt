@@ -1,8 +1,8 @@
-Switchplate 1.0.8
-A menu-bar app with four handy jobs: keep the Mac awake (even with the lid
+Switchplate 1.1.0
+A menu-bar app with five handy jobs: keep the Mac awake (even with the lid
 closed, on battery too), one-click switches like dark mode and Empty Trash,
-quit apps when you close their last window, and lock the keyboard while
-you clean it.
+quit apps when you close their last window, lock the keyboard while you
+clean it, and use your iPhone or iPad as big buttons for the Mac (Deck).
 
 
 WHAT'S IN THIS FOLDER
@@ -89,12 +89,31 @@ USING Switchplate
     early, type  done . The power button and closing the lid always stop
     it too.
 
+  DECK (YOUR IPHONE OR IPAD AS BIG BUTTONS)
+    In Settings → Deck, switch on "Use a phone or iPad as a deck" and
+    click Pair a Device…. On the iPhone or iPad (on the same Wi-Fi),
+    scan the code with the Camera or open the address in Safari, and type
+    the 6-digit code the Mac shows. Then tap Share → Add to Home Screen:
+    from then on it opens like an app.
+    The deck shows the class you're in and the next one (from Rollbook,
+    when its "Share my classes" is on), the TV (connect, Mirror or
+    Extend, Blank TV, Freeze, Presenting, with Throw 1.2 or later), Back
+    and Next for slides, play/pause and volume, Keep awake, your quick
+    toggles and buttons of your own (a Shortcut, an app, a folder or a
+    link). Choose the cards and their order in Settings → Deck.
+    It's off until you switch it on, only devices you pair can use it,
+    and Forget removes one. Empty Trash and Clean keyboard are never on
+    the deck.
+
   PERMISSIONS
     Switchplate asks the first time a feature needs it:
-    • Accessibility (Quit on close, Clean keyboard, Do Not Disturb):
+    • Accessibility (Quit on close, Clean keyboard, Do Not Disturb, and
+      the deck's Slides buttons):
       System Settings → Privacy & Security → Accessibility → Switchplate.
     • Control Finder (Empty Trash) and System Events (Hide Dock): macOS
       asks with a button; say OK.
+    • Screen Recording (only for the deck's Freeze the TV): System
+      Settings → Privacy & Security → Screen & System Audio Recording.
 
 
 GOOD TO KNOW
