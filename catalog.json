@@ -1344,26 +1344,26 @@
       "name" : "Throw",
       "readmeURL" : "https://store.explainsims.com/readme/throw.txt",
       "release" : {
-        "build" : "27",
+        "build" : "29",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:08:56Z",
+        "date" : "2026-12-02T14:44:26Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "Control from your phone: Switchplate 1.1's Deck can connect the TV, switch Mirror and Extend, and turn Presenting on and off. When Presenting is on with no TV, the menu shows it with a Turn Off button."
         ],
         "update" : {
-          "edSignature" : "8gsCKLj5RWsjQN3VsV3iBHWvcNgn0AnNc2fpgo+agHo3DFF9mXP25+CVsZyqUf1xodZb5/nCiFZkFnH/niR0AA==",
-          "length" : 3297167,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.4/Throw-1.1.4-update.zip"
+          "edSignature" : "LBpDPOF4RKFpy02/IFtlRf51ESrl9OzIZEl1R+9e2q8iQ2lHXwiRmaSL31b/ViQmkDuXyZwg8yCrUjJY8pRpCw==",
+          "length" : 3421166,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.0/Throw-1.2.0-update.zip"
         },
-        "version" : "1.1.4",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "MHwABDceUZd9ZZdnJ9k57AgGRmhF0+V83Cfzinkna7jCd92s0QEK2QjbWaQUqJaeyp2I8Jozs+XzKNviURzrAg==",
-          "length" : 3302443,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.1.4/Throw-1.1.4.zip"
+          "edSignature" : "K1U4PF73pVWZ86nRpjq/kNvfo28CgeRx6e/DIUNX7HQ47SAoWVO8YT1Z8IBdkF9ZFUU3WUwratM/qVJTY+4rBg==",
+          "length" : 3426544,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.0/Throw-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1380,7 +1380,7 @@
           "light" : "https://store.explainsims.com/shots/throw/3-light.jpg"
         }
       ],
-      "summary" : "Connect to nearby TVs, and to Apple TVs over direct Wi-Fi where the network keeps them apart, as a mirror, an extra screen or a window. Drag the TV around an arrangement map, pick a resolution, and remember each room.",
+      "summary" : "Connect to nearby TVs, and to Apple TVs over direct Wi-Fi where the network keeps them apart, as a mirror, an extra screen or a window. Drag the TV around an arrangement map, pick a resolution, and remember each room. Since 1.2, Switchplate's Deck can connect the TV and switch Mirror, Extend and Presenting from your phone.",
       "tagline" : "AirPlay to TVs from the menu bar, then arrange them."
     },
     {
@@ -1487,5 +1487,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-02T14:43:21Z"
+  "updated" : "2026-12-02T14:44:26Z"
 }
