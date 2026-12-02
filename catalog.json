@@ -109,56 +109,6 @@
       "tagline" : "Set up a Mi Box or Android TV box from your Mac: no adverts, your apps, a clean Home screen."
     },
     {
-      "added" : "2026-12-02T04:39:33Z",
-      "audience" : "everyone",
-      "bundleID" : "com.lennoxmeldrum.boxroom-home",
-      "icon" : "https://store.explainsims.com/icons/boxroom-home.png",
-      "id" : "boxroom-home",
-      "internet" : "To download the Copacetic skin, optional community add-ons and app updates.",
-      "kind" : "tools",
-      "licence" : "MIT",
-      "name" : "Boxroom Home",
-      "needs" : "An Apple Silicon Mac, the official Kodi 21 app for Apple Silicon, and an internet connection for first setup.",
-      "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
-      "release" : {
-        "build" : "2",
-        "chips" : [
-          "arm64"
-        ],
-        "date" : "2026-12-02T04:39:33Z",
-        "minimumSystemVersion" : "14.0",
-        "notes" : [
-          "First release for Apple Silicon. Create a separate media profile with Copacetic, empty AutoWidget groups and an optional full Boxroom Home menu."
-        ],
-        "update" : {
-          "edSignature" : "ILNFLuPKF9I58UntU0J8TRJCgkk7t+irHq6fGEZkH+nAHrvu5UqemQ78RqVKT4O3QlAgRmGD6t3Dn0QS7RRpAA==",
-          "length" : 8644007,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-1.0.0/Boxroom-Home-1.0.0-update.zip"
-        },
-        "version" : "1.0.0",
-        "zip" : {
-          "edSignature" : "abw4OSUInsHV/KxA1BBoR4W+qya/jVfECQ+MrRwr5Oq0Yv+6S0xFvVpR3cH8PgsaIE+bDgMAz1iOt99e53toAQ==",
-          "length" : 8650579,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-1.0.0/Boxroom-Home-1.0.0.zip"
-        }
-      },
-      "screenshots" : [
-        {
-          "dark" : "https://store.explainsims.com/shots/boxroom-home/1-dark.jpg",
-          "light" : "https://store.explainsims.com/shots/boxroom-home/1-light.jpg"
-        },
-        {
-          "dark" : "https://store.explainsims.com/shots/boxroom-home/2-dark.jpg",
-          "light" : "https://store.explainsims.com/shots/boxroom-home/2-light.jpg"
-        },
-        {
-          "light" : "https://store.explainsims.com/shots/boxroom-home/3-light.jpg"
-        }
-      ],
-      "summary" : "Make a fresh media profile with the Boxroom layout on your Mac. Copacetic provides the look, and AutoWidget starts with empty groups. Choose the community add-ons during setup to get the Elementum, LookMovie and Play Ball Home shortcuts and their repositories. Open the separate profile with your own official Kodi 21 installation.",
-      "tagline" : "The Boxroom media layout on your Mac, with empty AutoWidget groups."
-    },
-    {
       "added" : "2026-11-08T01:39:44Z",
       "audience" : "everyone",
       "bundleID" : "com.lennoxmeldrum.chao",
@@ -651,6 +601,65 @@
       ],
       "summary" : "Slide along an edge of the trackpad to change the volume, the screen or keyboard brightness, or scrub what's playing. Tap then slide for a second action.",
       "tagline" : "Volume and brightness sliders on your trackpad's edges."
+    },
+    {
+      "added" : "2026-12-02T04:39:33Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.boxroom-home",
+      "icon" : "https://store.explainsims.com/icons/boxroom-home.png",
+      "id" : "boxroom-home",
+      "internet" : "To download the official Kodi app, add-ons you choose and KViewer updates.",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "KViewer",
+      "needs" : "An Apple Silicon Mac on macOS 14 or later, write access to Applications, and an internet connection for downloads.",
+      "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
+      "release" : {
+        "build" : "3",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-02T06:34:24Z",
+        "minimumSystemVersion" : "14.0",
+        "notes" : [
+          "Renamed to KViewer. Install the official Kodi app or update an existing setup, choose individual items to keep, and review changes before applying them.",
+          "Clean installation uses the selected extras and backs up the previous app and settings."
+        ],
+        "update" : {
+          "edSignature" : "EC81jkTvjLOrHaPufBUDPKKlcK5fYsb5xe7yq/i5f9xKc+z81mfY3cbgn6NVp+ZxcYsrWHoWASWpyllKlWg2CQ==",
+          "length" : 8800238,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0-update.zip"
+        },
+        "version" : "2.0.0",
+        "zip" : {
+          "edSignature" : "8Bu4qeqtqV7TyO9UvcsjOVlHjRxpP5m6W7t28FdeUZ3e5z93ZJcYzjgxcYk7YYvZW4W0ddnv5U3A1LC66pMqAA==",
+          "length" : 8805280,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom-home/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom-home/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom-home/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom-home/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom-home/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom-home/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/boxroom-home/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/boxroom-home/4-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/boxroom-home/5-light.jpg"
+        }
+      ],
+      "summary" : "Install the official Kodi app in Applications with Copacetic, AutoWidget and optional community add-ons. KViewer finds existing copies and lets you update them or start with a clean installation. Choose which AutoWidget items, add-ons, repositories and library data to carry forward, then review every planned change before applying it. KViewer makes a rollback backup when it replaces existing files.",
+      "tagline" : "Install or update Kodi on your Apple Silicon Mac."
     },
     {
       "added" : "2026-11-16T23:27:32Z",
@@ -1470,5 +1479,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-02T04:39:33Z"
+  "updated" : "2026-12-02T06:34:24Z"
 }
