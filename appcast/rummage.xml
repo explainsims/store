@@ -3,13 +3,13 @@
   <channel>
     <title>Rummage</title>
     <item>
-      <title>Rummage 1.0.4</title>
-      <pubDate>Tue, 01 Dec 2026 07:12:24 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Rummage 2.0.0</title>
+      <pubDate>Wed, 02 Dec 2026 00:25:09 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Search as root keeps working after updates now. Set it up once in Settings › Search › Search as root with your Mac's password (also if you'd switched it on before); later updates leave it alone. Clicking Find with ⌥ held now searches as root, and Stop stops a root search.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4-update.zip" length="22693511" type="application/octet-stream" sparkle:edSignature="j7WY+hvDV7wbeaVLLNBb7ghjmmQrWkln40VP6sUm0A1MeQigc3IbjF9RO6aa0eoI9eJ3ch7FTg5rmLvdX777Bg=="/>
+      <description><![CDATA[<ul><li>Rummage is now a Finder too. Browse folders, and zips, 7-Zip, RAR, tar and ISO files as if they were folders, in one window with back and forward, Columns, two panes, a preview and a Git column. The search field shows names from your whole Mac as you type. Rename many files at once with a preview, keep files on the Shelf, copy and move with a queue that asks about name clashes, and undo it all with ⌘Z. Folder rules tidy Downloads and the Desktop for you, and Show in Rummage works from the Finder (⌃⌥R or Services).</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.0.0/Rummage-2.0.0-update.zip" length="27617534" type="application/octet-stream" sparkle:edSignature="RWwZBDCgvnulRkAQHFYfl3xSu5oTjwI5CbjtBB+NNfDRIJRnAf6uN+eljiKKiwv60KT8JokEJ+G+oRhUzl8xAg=="/>
     </item>
   </channel>
 </rss>

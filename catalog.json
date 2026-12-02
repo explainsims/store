@@ -743,26 +743,26 @@
       "needs" : "Searching by meaning needs macOS 15 and an Apple Silicon Mac, and a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "16",
+        "build" : "27",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T07:12:24Z",
+        "date" : "2026-12-02T00:25:09Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Search as root keeps working after updates now. Set it up once in Settings › Search › Search as root with your Mac's password (also if you'd switched it on before); later updates leave it alone. Clicking Find with ⌥ held now searches as root, and Stop stops a root search."
+          "Rummage is now a Finder too. Browse folders, and zips, 7-Zip, RAR, tar and ISO files as if they were folders, in one window with back and forward, Columns, two panes, a preview and a Git column. The search field shows names from your whole Mac as you type. Rename many files at once with a preview, keep files on the Shelf, copy and move with a queue that asks about name clashes, and undo it all with ⌘Z. Folder rules tidy Downloads and the Desktop for you, and Show in Rummage works from the Finder (⌃⌥R or Services)."
         ],
         "update" : {
-          "edSignature" : "j7WY+hvDV7wbeaVLLNBb7ghjmmQrWkln40VP6sUm0A1MeQigc3IbjF9RO6aa0eoI9eJ3ch7FTg5rmLvdX777Bg==",
-          "length" : 22693511,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4-update.zip"
+          "edSignature" : "RWwZBDCgvnulRkAQHFYfl3xSu5oTjwI5CbjtBB+NNfDRIJRnAf6uN+eljiKKiwv60KT8JokEJ+G+oRhUzl8xAg==",
+          "length" : 27617534,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.0/Rummage-2.0.0-update.zip"
         },
-        "version" : "1.0.4",
+        "version" : "2.0.0",
         "zip" : {
-          "edSignature" : "6/LPYIZbN7TGXVWDtDZwWzwXT59yMJrtTKfs8PFhNHAx+vRf2ED/wi7LYVcwacpt5RiqcjPDb67Enu1he/FjCA==",
-          "length" : 22700552,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-1.0.4/Rummage-1.0.4.zip"
+          "edSignature" : "gtjQXLyziGOFgztfWvgIp3z7oWFuzmH4MNs1iOlCIjjXdGP23ZrhIUQLPFM3eyDta8dH5Idhz95Fu+ISqz3QAg==",
+          "length" : 27625787,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.0/Rummage-2.0.0.zip"
         }
       },
       "screenshots" : [
@@ -785,10 +785,22 @@
         {
           "dark" : "https://store.explainsims.com/shots/rummage/5-dark.jpg",
           "light" : "https://store.explainsims.com/shots/rummage/5-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/rummage/6-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/rummage/6-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/rummage/7-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/rummage/7-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/rummage/8-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/rummage/8-light.jpg"
         }
       ],
-      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk with no index, and several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Opens Find Any File's saved searches.",
-      "tagline" : "Find any file, even by what's in it."
+      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Opens Find Any File's saved searches.",
+      "tagline" : "Find any file, even by what's in it. Now a Finder too."
     },
     {
       "added" : "2026-11-08T01:40:46Z",
@@ -1407,5 +1419,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-01T16:02:37Z"
+  "updated" : "2026-12-02T00:25:09Z"
 }
