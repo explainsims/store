@@ -3,13 +3,13 @@
   <channel>
     <title>Switchplate</title>
     <item>
-      <title>Switchplate 1.0.8</title>
-      <pubDate>Tue, 01 Dec 2026 06:12:22 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>1.0.8</sparkle:shortVersionString>
+      <title>Switchplate 1.1.0</title>
+      <pubDate>Wed, 02 Dec 2026 14:43:21 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.0.8/Switchplate-1.0.8-update.zip" length="3763823" type="application/octet-stream" sparkle:edSignature="SHkctp0r8LFKbTG/h1GEM86iq9gxfSNNQGVPJtt8GYi8gKEi/j+kZh5WjRSCSt4Q/eL4+/Qu2O5tXCtqXAf6Bg=="/>
+      <description><![CDATA[<ul><li>Deck: your iPhone or iPad as big buttons for the Mac, on the same Wi-Fi. Pair it with a code in Settings › Deck, then add it to your Home Screen. Keep awake, quick toggles, Back and Next for slides, sound, the TV through Throw (connect, Mirror or Extend, Blank, Freeze, Presenting), your class now and next from Rollbook, and buttons of your own.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.1.0/Switchplate-1.1.0-update.zip" length="6202314" type="application/octet-stream" sparkle:edSignature="v8DYtMolH54z5bjkS+DmBG0Lk9BoFmlUb8qUj9EVspHqz37dCbu26+cVPKR6UdXBaawZtpCD+U4Yrw0iqsu2Ag=="/>
     </item>
   </channel>
 </rss>
