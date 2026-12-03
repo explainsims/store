@@ -3,13 +3,13 @@
   <channel>
     <title>KViewer</title>
     <item>
-      <title>KViewer 2.0.0</title>
-      <pubDate>Wed, 02 Dec 2026 06:34:24 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <title>KViewer 2.0.1</title>
+      <pubDate>Thu, 03 Dec 2026 16:38:50 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Renamed to KViewer. Install the official Kodi app or update an existing setup, choose individual items to keep, and review changes before applying them.</li><li>Clean installation uses the selected extras and backs up the previous app and settings.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0-update.zip" length="8800238" type="application/octet-stream" sparkle:edSignature="EC81jkTvjLOrHaPufBUDPKKlcK5fYsb5xe7yq/i5f9xKc+z81mfY3cbgn6NVp+ZxcYsrWHoWASWpyllKlWg2CQ=="/>
+      <description><![CDATA[<ul><li>Fresh Kodi setups omit the standalone Trakt add-on.</li><li>New community add-on setups skip The Crew’s startup announcements.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1-update.zip" length="6568525" type="application/octet-stream" sparkle:edSignature="/tHWz0RHM0kZOa2RkBoF/OZrJRxLEjnJ4avC+zrIit9nYl0nxVDaZVtJG/Hw8PSTzxxbRAYQByttWCC4r9hNBw=="/>
     </item>
   </channel>
 </rss>
