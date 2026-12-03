@@ -615,26 +615,26 @@
       "needs" : "An Apple Silicon Mac on macOS 14 or later, write access to Applications, and an internet connection for downloads.",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
       "release" : {
-        "build" : "3",
+        "build" : "4",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-02T06:34:24Z",
+        "date" : "2026-12-03T16:38:50Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Renamed to KViewer. Install the official Kodi app or update an existing setup, choose individual items to keep, and review changes before applying them.",
-          "Clean installation uses the selected extras and backs up the previous app and settings."
+          "Fresh Kodi setups omit the standalone Trakt add-on.",
+          "New community add-on setups skip The Crew’s startup announcements."
         ],
         "update" : {
-          "edSignature" : "EC81jkTvjLOrHaPufBUDPKKlcK5fYsb5xe7yq/i5f9xKc+z81mfY3cbgn6NVp+ZxcYsrWHoWASWpyllKlWg2CQ==",
-          "length" : 8800238,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0-update.zip"
+          "edSignature" : "/tHWz0RHM0kZOa2RkBoF/OZrJRxLEjnJ4avC+zrIit9nYl0nxVDaZVtJG/Hw8PSTzxxbRAYQByttWCC4r9hNBw==",
+          "length" : 6568525,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1-update.zip"
         },
-        "version" : "2.0.0",
+        "version" : "2.0.1",
         "zip" : {
-          "edSignature" : "8Bu4qeqtqV7TyO9UvcsjOVlHjRxpP5m6W7t28FdeUZ3e5z93ZJcYzjgxcYk7YYvZW4W0ddnv5U3A1LC66pMqAA==",
-          "length" : 8805280,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.0/KViewer-2.0.0.zip"
+          "edSignature" : "ImQMhqjQfa9RghWHX5Wtea0p7CEdR3dBZv8iqth6nUVtHGSoHgLvBNCtYekVp5c/nFQgXtSC2WDNitryQGvlBQ==",
+          "length" : 6573566,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1.zip"
         }
       },
       "screenshots" : [
@@ -1559,5 +1559,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-03T07:57:53Z"
+  "updated" : "2026-12-03T16:38:50Z"
 }

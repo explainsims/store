@@ -1,4 +1,4 @@
-KViewer 2.0.0
+KViewer 2.0.1
 Install and update Kodi on your Mac. Both options put Kodi in Applications so you can open it directly.
 
 
