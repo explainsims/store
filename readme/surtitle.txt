@@ -1,4 +1,4 @@
-Surtitle 1.2.0
+Surtitle 1.2.1
 Live captions with translation, made on your Mac. Surtitle puts what you say
 (or what a video or meeting says) on screen as you speak, with up to three
 translated lines under each sentence, and lets people read along on their
@@ -55,7 +55,8 @@ USING Surtitle
   • Subject words: Physics comes built in, with Chemistry and Maths. Words
     like joules and Hooke's law are spelt right, the translated line uses
     the school word, and key words show under the captions. Add your own
-    in Settings → Subject Words, or import a list from a Sheet (CSV):
+    in Settings → Subject Words (+ makes a list: type its name, or click
+    a list's name later to rename it), or import a list from a Sheet (CSV):
     "Save a Template…" there makes a sheet with the right headings to fill
     in. Key words are the words from your ticked lists that were heard.
 

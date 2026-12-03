@@ -3,13 +3,13 @@
   <channel>
     <title>Surtitle</title>
     <item>
-      <title>Surtitle 1.2.0</title>
-      <pubDate>Thu, 03 Dec 2026 07:17:23 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>Surtitle 1.2.1</title>
+      <pubDate>Thu, 03 Dec 2026 07:57:53 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Meeting: in a meeting in two languages (English and Tiếng Việt, say), Surtitle hears both and translates the other language into yours, just for you. A captions window to scroll back through, which you can pin on top of every window. Imported word lists fix the translated line, and Korean particles suit the fixed word.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.0/Surtitle-1.2.0-update.zip" length="5557128" type="application/octet-stream" sparkle:edSignature="ax6jXT5NatQh/IeiPXG5G6BnBpT9/E1TFiOIz06He3MH9A9ZpZ7xbiwqGqJhER8N/+fUtT3GlnFbQgd0GWC7BQ=="/>
+      <description><![CDATA[<ul><li>Rename your own subject-word lists: click a list's name (or right-click it › Rename…). A new list starts with its name ready to type over.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1-update.zip" length="5616919" type="application/octet-stream" sparkle:edSignature="NPrxo2yV8MWYNPELC50xO99zjcyADIXTcXKUt3J9s95polq1j7ppI5vgkVKm3DxxfXdIOSmCGqaYi5MtHr2dBw=="/>
     </item>
   </channel>
 </rss>
