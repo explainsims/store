@@ -1279,26 +1279,26 @@
       "needs" : "The microphone, or permission to hear the sound other apps play (macOS asks the first time). Optional: a TV or projector set to Extend, for captions on the TV",
       "readmeURL" : "https://store.explainsims.com/readme/surtitle.txt",
       "release" : {
-        "build" : "14",
+        "build" : "16",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-03T07:17:23Z",
+        "date" : "2026-12-03T07:57:53Z",
         "minimumSystemVersion" : "26.0",
         "notes" : [
-          "Meeting: in a meeting in two languages (English and Tiếng Việt, say), Surtitle hears both and translates the other language into yours, just for you. A captions window to scroll back through, which you can pin on top of every window. Imported word lists fix the translated line, and Korean particles suit the fixed word."
+          "Rename your own subject-word lists: click a list's name (or right-click it › Rename…). A new list starts with its name ready to type over."
         ],
         "update" : {
-          "edSignature" : "ax6jXT5NatQh/IeiPXG5G6BnBpT9/E1TFiOIz06He3MH9A9ZpZ7xbiwqGqJhER8N/+fUtT3GlnFbQgd0GWC7BQ==",
-          "length" : 5557128,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.0/Surtitle-1.2.0-update.zip"
+          "edSignature" : "NPrxo2yV8MWYNPELC50xO99zjcyADIXTcXKUt3J9s95polq1j7ppI5vgkVKm3DxxfXdIOSmCGqaYi5MtHr2dBw==",
+          "length" : 5616919,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.2.1",
         "zip" : {
-          "edSignature" : "wdc2XF7UWQGL1Gl6DlypOL/qsHGM5DNBcnyZuxWFzTCYdFzSQ3EuVbER0ZLxV+x2Q9pLqytF6zLf5oXWa5/2Dg==",
-          "length" : 5564786,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.0/Surtitle-1.2.0.zip"
+          "edSignature" : "V/oz1UhHhz1ZnLWcY28zChIWM0p021SFky1o3gfO2ION8utY6JGj/Aj1cA09854O1wxKTbQ2qJF+ZSm9yaOfCQ==",
+          "length" : 5624613,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1.zip"
         }
       },
       "screenshots" : [
@@ -1559,5 +1559,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-03T07:17:23Z"
+  "updated" : "2026-12-03T07:57:53Z"
 }
