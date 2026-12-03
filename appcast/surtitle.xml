@@ -3,13 +3,13 @@
   <channel>
     <title>Surtitle</title>
     <item>
-      <title>Surtitle 1.1.1</title>
-      <pubDate>Thu, 03 Dec 2026 05:32:53 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Surtitle 1.2.0</title>
+      <pubDate>Thu, 03 Dec 2026 07:17:23 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Live captions with up to three translations: over anything on your Mac, on the TV over what's playing, and on phones on the same Wi-Fi. Transcripts appear as they're spoken, with one Export menu and a key-words catch-up sheet.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.1.1/Surtitle-1.1.1-update.zip" length="5222753" type="application/octet-stream" sparkle:edSignature="Ljt5GHyoSPWSUth6roWAz1/LJ5iIhGsV6fRM0BaTsw52Bjh31oakHMfRDCr/Dl0YcLMPaFR01e0p2Xz29pMNDA=="/>
+      <description><![CDATA[<ul><li>Meeting: in a meeting in two languages (English and Tiếng Việt, say), Surtitle hears both and translates the other language into yours, just for you. A captions window to scroll back through, which you can pin on top of every window. Imported word lists fix the translated line, and Korean particles suit the fixed word.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.0/Surtitle-1.2.0-update.zip" length="5557128" type="application/octet-stream" sparkle:edSignature="ax6jXT5NatQh/IeiPXG5G6BnBpT9/E1TFiOIz06He3MH9A9ZpZ7xbiwqGqJhER8N/+fUtT3GlnFbQgd0GWC7BQ=="/>
     </item>
   </channel>
 </rss>

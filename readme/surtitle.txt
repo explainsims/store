@@ -1,8 +1,9 @@
-Surtitle 1.1.1
+Surtitle 1.2.0
 Live captions with translation, made on your Mac. Surtitle puts what you say
 (or what a video or meeting says) on screen as you speak, with up to three
 translated lines under each sentence, and lets people read along on their
-own phones in their own language.
+own phones in their own language. In a meeting in two languages, it hears
+both and translates for you alone.
 
 
 WHAT'S IN THIS FOLDER
@@ -69,6 +70,23 @@ USING Surtitle
     happens by itself. The TV has to be a second screen (Extend in Throw);
     in Mirror, the caption bar on your Mac is on the TV already.
 
+  • Meeting: the Class | Meeting switch at the top of the menu. In a
+    meeting with two languages (English and Tiếng Việt, say), Surtitle
+    hears both. Each sentence shows in the language it was spoken in, and
+    sentences in the other language are translated into the one you pick
+    under "I read". Tick "Also translate…" to translate your language the
+    other way too, for someone reading your screen beside you. Meeting
+    captions are just for you: never on the TV or phones, and left out
+    when you share your screen.
+
+  • The captions window: every sentence so far, to scroll back through.
+    A meeting's captions show there (or on the caption bar, if you pick
+    it). Click the pin to keep it on top of every other window, on every
+    Desktop and over full-screen apps such as Zoom or Meet; click it again
+    to let other windows cover it. Its buttons change the text size,
+    pause, and copy everything. Pop Out on the caption bar opens it in
+    class too.
+
   • Captions on phones: turn it on and a QR code appears (also on the TV).
     People scan it, pick their language and read along: students in class,
     or parents at a coffee morning. Phones need to be on the same Wi-Fi
@@ -76,12 +94,14 @@ USING Surtitle
     apart; there, phones can't reach your Mac.
 
   • Transcripts (⌘T): one for each lesson (named from Rollbook's class
-    if you use Rollbook), with every translation under each sentence.
+    if you use Rollbook) or meeting, with every translation under each
+    sentence.
     Sentences appear in the window as they're spoken. Search them and Export
     them (PDF, Word, text, subtitles). "Start with the Key Words" in the
     Export menu makes a catch-up sheet for students who were away.
 
-  • ⌃⌥C turns captions on, or shows and hides the caption bar.
+  • ⌃⌥C turns captions on, or shows and hides the caption bar (in a
+    meeting, the captions window).
 
   Everything is heard and translated on this Mac by Apple's own models.
   Nothing is recorded. Only the caption text goes to phones that join.
