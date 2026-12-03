@@ -1267,6 +1267,70 @@
       "tagline" : "Track motion in video or collect Vernier sensor data, then graph and fit it."
     },
     {
+      "added" : "2026-12-03T05:32:53Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.surtitle",
+      "icon" : "https://store.explainsims.com/icons/surtitle.png",
+      "id" : "surtitle",
+      "internet" : "Only update checks, and macOS downloading its speech and translation languages the first time. Phones reach this Mac over your Wi-Fi, never through a server",
+      "kind" : "menubar",
+      "licence" : "MIT",
+      "name" : "Surtitle",
+      "needs" : "The microphone, or permission to hear the sound other apps play (macOS asks the first time). Optional: a TV or projector set to Extend, for captions on the TV",
+      "readmeURL" : "https://store.explainsims.com/readme/surtitle.txt",
+      "release" : {
+        "build" : "11",
+        "chips" : [
+          "x86_64",
+          "arm64"
+        ],
+        "date" : "2026-12-03T05:32:53Z",
+        "minimumSystemVersion" : "26.0",
+        "notes" : [
+          "Live captions with up to three translations: over anything on your Mac, on the TV over what's playing, and on phones on the same Wi-Fi. Transcripts appear as they're spoken, with one Export menu and a key-words catch-up sheet."
+        ],
+        "update" : {
+          "edSignature" : "Ljt5GHyoSPWSUth6roWAz1/LJ5iIhGsV6fRM0BaTsw52Bjh31oakHMfRDCr/Dl0YcLMPaFR01e0p2Xz29pMNDA==",
+          "length" : 5222753,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.1.1/Surtitle-1.1.1-update.zip"
+        },
+        "version" : "1.1.1",
+        "zip" : {
+          "edSignature" : "QFwTBWrMlS+imSH21nZTIPRgk0nsMeckvdUbPPP/Hy3GF0StY9JRu/fs0Hugqt3rPSGNaANfsgb+rvRmCSd1Dg==",
+          "length" : 5229997,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.1.1/Surtitle-1.1.1.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/4-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/5-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/5-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/surtitle/6-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/surtitle/6-light.jpg"
+        }
+      ],
+      "summary" : "Live captions made on your Mac, with up to three translated lines under each sentence: the teacher's voice in class through the microphone, or any video or meeting the Mac plays. The captions float in a bar over everything, or move to the TV over whatever is playing there, or fill the TV with big captions. Subject words for Physics, Chemistry and Maths (or lists of your own, from a sheet) keep terms spelt right, use the school's term in each translation and show the key words. People on the same Wi-Fi scan a QR code and read along on their phones in their own language, in class or at a parents' meeting. Every lesson keeps a transcript with all its translations, appearing as it's spoken, to search or export as PDF, Word, text or subtitles, starting with the key words for students who were away. Heard and translated on this Mac, and nothing is recorded.",
+      "tagline" : "Live captions with translations, over anything on your Mac, on the TV and on phones."
+    },
+    {
       "added" : "2026-11-24T15:26:51Z",
       "audience" : "everyone",
       "bundleID" : "com.lennoxmeldrum.switchplate",
@@ -1487,5 +1551,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-02T15:44:13Z"
+  "updated" : "2026-12-03T05:32:53Z"
 }
