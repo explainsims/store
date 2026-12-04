@@ -1,4 +1,4 @@
-Storefront 1.3.7
+Storefront 1.3.8
 Storefront puts all of Lennox's free Mac apps in one place. Install any of them in a click, and keep them all up
 to date from the menu bar.
 
@@ -12,7 +12,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later.
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later.
 
 
 INSTALL
