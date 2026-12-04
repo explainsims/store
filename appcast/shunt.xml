@@ -3,13 +3,14 @@
   <channel>
     <title>Shunt</title>
     <item>
-      <title>Shunt 1.2.3</title>
-      <pubDate>Tue, 01 Dec 2026 06:12:09 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <title>Shunt 1.2.4</title>
+      <pubDate>Fri, 04 Dec 2026 15:33:23 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/shunt-1.2.3/Shunt-1.2.3-update.zip" length="3977337" type="application/octet-stream" sparkle:edSignature="94Ix4UBom2+G/3FmvPT5yiKS8D6xd32WQYVvcsFBFT+wGDSgaOEKiVyk8ZAX/G0nd6lJD28CSL5wJMzJQGGYBg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/shunt-1.2.4/Shunt-1.2.4-update.zip" length="2652614" type="application/octet-stream" sparkle:edSignature="wduKyQNOIjAcqwdMMXoBlHz8kSIndNyBujJePmhvMP4DRMAAEZ9iDpG5dqk9x44bsyx6fyRi98uvns1IBuOiCA=="/>
     </item>
   </channel>
 </rss>

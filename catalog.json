@@ -980,26 +980,25 @@
       "needs" : "Accessibility, and Mission Control’s “Move left/right a space” shortcuts left on (they are unless you changed them). Throw for AirPlay TVs; Pigeonhole for a tab to join a Chrome or Edge window already there",
       "readmeURL" : "https://store.explainsims.com/readme/shunt.txt",
       "release" : {
-        "build" : "13",
+        "build" : "16",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:12:09Z",
+        "date" : "2026-12-04T15:33:23Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "94Ix4UBom2+G/3FmvPT5yiKS8D6xd32WQYVvcsFBFT+wGDSgaOEKiVyk8ZAX/G0nd6lJD28CSL5wJMzJQGGYBg==",
-          "length" : 3977337,
-          "url" : "https://github.com/explainsims/store/releases/download/shunt-1.2.3/Shunt-1.2.3-update.zip"
+          "edSignature" : "wduKyQNOIjAcqwdMMXoBlHz8kSIndNyBujJePmhvMP4DRMAAEZ9iDpG5dqk9x44bsyx6fyRi98uvns1IBuOiCA==",
+          "length" : 2652614,
+          "url" : "https://github.com/explainsims/store/releases/download/shunt-1.2.4/Shunt-1.2.4-update.zip"
         },
-        "version" : "1.2.3",
+        "version" : "1.2.4",
         "zip" : {
-          "edSignature" : "fGkvlkM9goOUZ5PKDKl0VBl9pp9XZFtaJl0tuzwBjLBoBrp1jHjp96IBf6cPph8ADA3ncnuR3FmDKtOBtH2pCA==",
-          "length" : 3982764,
-          "url" : "https://github.com/explainsims/store/releases/download/shunt-1.2.3/Shunt-1.2.3.zip"
+          "edSignature" : "3SqMLk9pwgTwfli01XGQTLMyecYZrM0cSkBVbFPSlyy4fZFsIqnYLu0axUFCx6wtKdm8iY4xSTu3NtwaDLqlCg==",
+          "length" : 2658040,
+          "url" : "https://github.com/explainsims/store/releases/download/shunt-1.2.4/Shunt-1.2.4.zip"
         }
       },
       "screenshots" : [
@@ -1618,5 +1617,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:33:08Z"
+  "updated" : "2026-12-04T15:33:23Z"
 }
