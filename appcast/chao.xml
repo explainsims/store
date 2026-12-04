@@ -3,13 +3,14 @@
   <channel>
     <title>Chào</title>
     <item>
-      <title>Chào 1.1.0</title>
-      <pubDate>Wed, 02 Dec 2026 15:44:13 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>Chào 1.1.1</title>
+      <pubDate>Fri, 04 Dec 2026 15:30:43 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Pictures for about half the words (from Word Atlas), on Today and the practice cards. Practice now uses FSRS: each word comes back just before you'd forget it, so words you know come back less often; a missed word still comes back tomorrow, and your progress carries over.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/chao-1.1.0/Chao-1.1.0-update.zip" length="3715419" type="application/octet-stream" sparkle:edSignature="mE3KdxCVXdf4iYiuCtVJ7/BKg0C+nEU9xOOpLHWSAdtO9wsILUZ9V55uwHE/TDuhE/BwD742WMtj4Bt7GjL9Cg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/chao-1.1.1/Chao-1.1.1-update.zip" length="2467081" type="application/octet-stream" sparkle:edSignature="hXpeLu1G4Aecl2ppGM/gBGLNs8tj7nQf6PDkG/MGX6wG5zAsA42WELuHfheQ+6bAPIi8A+bi78L2R8wqyJVmDw=="/>
     </item>
   </channel>
 </rss>

@@ -115,26 +115,25 @@
       "name" : "Chào",
       "readmeURL" : "https://store.explainsims.com/readme/chao.txt",
       "release" : {
-        "build" : "17",
+        "build" : "24",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-02T15:44:13Z",
+        "date" : "2026-12-04T15:30:43Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Pictures for about half the words (from Word Atlas), on Today and the practice cards. Practice now uses FSRS: each word comes back just before you'd forget it, so words you know come back less often; a missed word still comes back tomorrow, and your progress carries over."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "mE3KdxCVXdf4iYiuCtVJ7/BKg0C+nEU9xOOpLHWSAdtO9wsILUZ9V55uwHE/TDuhE/BwD742WMtj4Bt7GjL9Cg==",
-          "length" : 3715419,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.0/Chao-1.1.0-update.zip"
+          "edSignature" : "hXpeLu1G4Aecl2ppGM/gBGLNs8tj7nQf6PDkG/MGX6wG5zAsA42WELuHfheQ+6bAPIi8A+bi78L2R8wqyJVmDw==",
+          "length" : 2467081,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.1/Chao-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "g4cPSBvwl31bXuc9MYCTVjbXgKs3eJvRMqcbMN/1x3jZeasn21hgmzPzlykOX+OAHRD4hrktGsIbrb0cvbf9Dw==",
-          "length" : 3722016,
-          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.0/Chao-1.1.0.zip"
+          "edSignature" : "CzaREYNKegisJ6zUwl3unM8i2qnUu7zAp/P6QDWND/0K4YurtTecLTviZwBCuRTV8vRmxd1dJGFW9cWmbOOHCQ==",
+          "length" : 2473676,
+          "url" : "https://github.com/explainsims/store/releases/download/chao-1.1.1/Chao-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1625,5 +1624,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:30:27Z"
+  "updated" : "2026-12-04T15:30:43Z"
 }

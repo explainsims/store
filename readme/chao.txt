@@ -1,4 +1,4 @@
-Chào 1.1.0
+Chào 1.1.1
 A Vietnamese word or phrase a day, Saigon-style, from your Mac's menu bar.
 Say it aloud and Chào draws your tones over the right shapes, so you can
 hear and see what to fix.
@@ -13,7 +13,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later.
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later.
   • A microphone (the Mac's own is fine) to practise saying the words.
 
 
