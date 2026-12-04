@@ -508,26 +508,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "17",
+        "build" : "20",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-04T01:48:03Z",
+        "date" : "2026-12-04T14:05:01Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "For Class, for teachers: get a video ready for a lesson. Trim it to the part you need, add pauses that stop it with a question and a think timer, a question before it starts and a task at the end, and big captions with a second line in another language. Play for Class shows it full screen on the TV, and Copy for Slides puts a picture with a link on your slide that opens it ready to play."
+          "Haul now uses FFmpeg 9.1, the newest version, for joining, converting and cutting videos.",
+          "Half the size it was: Haul is now made for Macs with Apple silicon only."
         ],
         "update" : {
-          "edSignature" : "JPBUg1VupZiEUjp4caECMhsI5ltTjosubMHPH/t1D+aJ4fLp5mfWwTcEhC95ot5+Vw063jAgRiWOaOkozqDsDQ==",
-          "length" : 54515842,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.0/Haul-1.1.0-update.zip"
+          "edSignature" : "6VXA1GLMUhhdTYpEmjkYv8Ndbc3o8R9BDzyzlxnpsnJOVmbaxscjyQyo0ZApbWb7Dy1U3tP0WVzQBf4+w9iBCA==",
+          "length" : 26825475,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.1/Haul-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "lXbomb3ZeTmbLYRZsb0DGLuZyKK4243Ovu1sr8S+0N3K7G+xSkx6FIX9LsTQZgHK7vmRLlNxZt5YHUYG6fl7Aw==",
-          "length" : 54521976,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.0/Haul-1.1.0.zip"
+          "edSignature" : "k76t3nH41hE/9uyeKkZYIWe2GLhzkqxexpoLxXe/8hc0GOm42kQjjuVlfDz504iaeGeS7/Z9+LYQ3LO/laSWAg==",
+          "length" : 26831608,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.1/Haul-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1629,5 +1629,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T14:04:30Z"
+  "updated" : "2026-12-04T14:05:01Z"
 }
