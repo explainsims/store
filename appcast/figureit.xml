@@ -3,13 +3,14 @@
   <channel>
     <title>Figure It</title>
     <item>
-      <title>Figure It 1.0.1</title>
-      <pubDate>Tue, 01 Dec 2026 06:07:43 +0000</pubDate>
-      <sparkle:version>29</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Figure It 1.0.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:31:50 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1-update.zip" length="5736887" type="application/octet-stream" sparkle:edSignature="fIn3fM9q9Hnf+Wzwry1AOMygdX5KkiUjnE1IO4gSW9P1c4M3/7XN1Kl8kvc1ENax9vvdG9Bmg6HMP5lmSNg2BA=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.0.2/Figure-It-1.0.2-update.zip" length="3605458" type="application/octet-stream" sparkle:edSignature="cAyZpKGoh/XwKf980Re5mxx3ctusUgGHvlDV5xu3PF2avLu6BCWETJCgOzqLEVt8q8pyPMstgwMTIpF8qpOGBg=="/>
     </item>
   </channel>
 </rss>
