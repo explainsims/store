@@ -8,6 +8,7 @@
       <sparkle:version>5</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
       <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.2.2/Citrus-1.2.2-update.zip" length="24433599" type="application/octet-stream" sparkle:edSignature="ALoSolNKoE0vIEGdZBHYiEkRoMSqFSZSG8oCxZ7ZcmBKapusa/QGelxMsnTeTX7Ab6amrNT1nW9JERmYHv6ZCA=="/>
     </item>

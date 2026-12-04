@@ -8,6 +8,7 @@
       <sparkle:version>15</sparkle:version>
       <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<ul><li>Paste Image is now in the menu-bar menu, under Scrolling Snapshot: copy a picture anywhere, then click the Scrawl icon → Paste Image to mark it up.</li><li>The buttons in the start window now have their picture and name centred, instead of the picture sitting at the top.</li></ul>]]></description>
       <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2-update.zip" length="2396057" type="application/octet-stream" sparkle:edSignature="Ss1WONJLQ5djoUTanh9aBweXi4wtZZ5ILlFk1nBq4F10NglDmtxQoVPAio4a6nRkkaRzsBvcyPufRHzZB4+ACA=="/>
     </item>

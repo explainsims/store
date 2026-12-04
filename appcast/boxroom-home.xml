@@ -8,6 +8,7 @@
       <sparkle:version>4</sparkle:version>
       <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<ul><li>Fresh Kodi setups omit the standalone Trakt add-on.</li><li>New community add-on setups skip The Crew’s startup announcements.</li></ul>]]></description>
       <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1-update.zip" length="6568525" type="application/octet-stream" sparkle:edSignature="/tHWz0RHM0kZOa2RkBoF/OZrJRxLEjnJ4avC+zrIit9nYl0nxVDaZVtJG/Hw8PSTzxxbRAYQByttWCC4r9hNBw=="/>
     </item>
