@@ -3,13 +3,14 @@
   <channel>
     <title>Switchplate</title>
     <item>
-      <title>Switchplate 1.1.1</title>
-      <pubDate>Fri, 04 Dec 2026 02:25:49 +0000</pubDate>
-      <sparkle:version>37</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Switchplate 1.1.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:34:43 +0000</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The Deck's QR code is in the menu now: while the Deck is on, click the Deck card for the QR code to scan and Pair a New Device, without going through Settings.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.1.1/Switchplate-1.1.1-update.zip" length="6275294" type="application/octet-stream" sparkle:edSignature="hvXnhUqnGjw72+F61QvIRHMZe15Mei6feWsK8+JmlVUQ13HKdpeIkraDZ35tv6TVAffN3iyOpjNBYbkspqatCw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.1.2/Switchplate-1.1.2-update.zip" length="3110717" type="application/octet-stream" sparkle:edSignature="FwwoATCakIhll92JPWUsJ1suOxsfVaXZCsBUiTsmV2rfG1+yvE0paQ2qIuC9hUgOK2l7K7gqWSNVCAUpMmFRAg=="/>
     </item>
   </channel>
 </rss>
