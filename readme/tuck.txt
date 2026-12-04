@@ -1,4 +1,4 @@
-Tuck 1.2.0
+Tuck 1.2.1
 Keep your menu bar to the icons you use. Tuck hides the others until you
 click its arrow.
 
@@ -12,7 +12,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 27 or later. Tuck uses a part of
+  • An Apple Silicon Mac (M1 or later) running macOS 27 or later. Tuck uses a part of
     macOS 27 that earlier versions don't have.
 
 
