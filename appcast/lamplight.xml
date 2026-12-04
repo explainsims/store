@@ -3,13 +3,14 @@
   <channel>
     <title>Lamplight</title>
     <item>
-      <title>Lamplight 1.1.1</title>
-      <pubDate>Tue, 01 Dec 2026 06:11:53 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Lamplight 1.1.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:32:15 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1-update.zip" length="8503324" type="application/octet-stream" sparkle:edSignature="4KbgxZLjWZW82Jw4xmx+ngB8+BvqoE8jRy/bqcLPkeRjtf/Q8m+NoDTJOIFHsSIdgOGruiLATo1ADGTxN7/fCg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/lamplight-1.1.2/Lamplight-1.1.2-update.zip" length="7540262" type="application/octet-stream" sparkle:edSignature="JTa4LM4eV03wq2CC0bIuicJPODsCYkc9bcJM7bvsWC6Gqe4Qr+z/RbtSNqBj7d1bhad7XpBVr59AWf6gqTTcDw=="/>
     </item>
   </channel>
 </rss>
