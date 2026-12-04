@@ -329,26 +329,25 @@
       "name" : "Figure It",
       "readmeURL" : "https://store.explainsims.com/readme/figureit.txt",
       "release" : {
-        "build" : "29",
+        "build" : "35",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:07:43Z",
+        "date" : "2026-12-04T15:31:50Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "fIn3fM9q9Hnf+Wzwry1AOMygdX5KkiUjnE1IO4gSW9P1c4M3/7XN1Kl8kvc1ENax9vvdG9Bmg6HMP5lmSNg2BA==",
-          "length" : 5736887,
-          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1-update.zip"
+          "edSignature" : "cAyZpKGoh/XwKf980Re5mxx3ctusUgGHvlDV5xu3PF2avLu6BCWETJCgOzqLEVt8q8pyPMstgwMTIpF8qpOGBg==",
+          "length" : 3605458,
+          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.2/Figure-It-1.0.2-update.zip"
         },
-        "version" : "1.0.1",
+        "version" : "1.0.2",
         "zip" : {
-          "edSignature" : "MfG8ReT/w6oQVglVePNkNd4KViFQQcxMb5OjQCRo8zjfGmERe9LH3OVpKiDPoMHrV3rI0eiS5AbgCuGSoNDNCA==",
-          "length" : 5746367,
-          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.1/Figure-It-1.0.1.zip"
+          "edSignature" : "azts2wnlc1tL9b+DrOpRba0LzHKhGKLnZKBrpOOEy0RvO/Sdu1zGGcmd8Dku+Wm53JlU7bw1MeHvCApQjGE9BA==",
+          "length" : 3614939,
+          "url" : "https://github.com/explainsims/store/releases/download/figureit-1.0.2/Figure-It-1.0.2.zip"
         }
       },
       "screenshots" : [
@@ -1623,5 +1622,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:31:36Z"
+  "updated" : "2026-12-04T15:31:50Z"
 }
