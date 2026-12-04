@@ -3,13 +3,14 @@
   <channel>
     <title>Detour</title>
     <item>
-      <title>Detour 1.1.0</title>
-      <pubDate>Fri, 04 Dec 2026 01:42:52 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>Detour 1.1.1</title>
+      <pubDate>Fri, 04 Dec 2026 15:31:36 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Detour on the store: Detour.app carries the Chrome and Edge extension, shows how to add it, and keeps it up to date. The extension reloads itself into each new version, and opens its Settings with a welcome the first time.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0-update.zip" length="1484334" type="application/octet-stream" sparkle:edSignature="4iMHnr45vjP0utDxUjpGH8Jvf5/k8InvD+K/q697cDVEd7gsZe5GwQxfFh1mRgZ7v/nth36hah5r0WXKknftBw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/detour-1.1.1/Detour-1.1.1-update.zip" length="872097" type="application/octet-stream" sparkle:edSignature="ISZGVjuuCVAJhWFJ4T6BvVpxgQbbGg1cSiYR5ASCztqIeTvEy3m7yaX+x2JqyohFBRdyqEudgv5ItU7hMaxVBw=="/>
     </item>
   </channel>
 </rss>
