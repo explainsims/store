@@ -931,26 +931,25 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "15",
+        "build" : "17",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T07:46:45Z",
-        "minimumSystemVersion" : "27.0",
+        "date" : "2026-12-04T16:26:12Z",
+        "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Paste Image is now in the menu-bar menu, under Scrolling Snapshot: copy a picture anywhere, then click the Scrawl icon → Paste Image to mark it up.",
-          "The buttons in the start window now have their picture and name centred, instead of the picture sitting at the top."
+          "Runs on macOS 14 Sonoma or later. It needed macOS 27 before. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "Ss1WONJLQ5djoUTanh9aBweXi4wtZZ5ILlFk1nBq4F10NglDmtxQoVPAio4a6nRkkaRzsBvcyPufRHzZB4+ACA==",
-          "length" : 2396057,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2-update.zip"
+          "edSignature" : "lJmEwWCMZ6ziUpJyPEyyjeMEiEnwD+1mM69LzZVtj6q+APdN4nC9PGgX1h8OWDbz/JYnU956B7ySJO6y0dkmBQ==",
+          "length" : 1809058,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.3/Scrawl-1.2.3-update.zip"
         },
-        "version" : "1.2.2",
+        "version" : "1.2.3",
         "zip" : {
-          "edSignature" : "Wa0mM169sXaDlv9juyY+7bNuVBZX0jyzicl3E1XRK957GzXGV9rNDG5y+qyRjIne4DV2ATyOuld0FvfodLI9Dw==",
-          "length" : 2401906,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2.zip"
+          "edSignature" : "jh241zO4G5ZEYmI8Mrxp08vG/tvusk4oJ+NHXBMdA8hz9CsZwRRE1LkGcHDdhavpURHBK9wZ0SuW+sKaE2S/DQ==",
+          "length" : 1814908,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.3/Scrawl-1.2.3.zip"
         }
       },
       "screenshots" : [
@@ -1601,5 +1600,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:35:21Z"
+  "updated" : "2026-12-04T16:26:12Z"
 }
