@@ -1,4 +1,4 @@
-Throw 1.2.0
+Throw 1.2.1
 Show your Mac on a TV, an Apple TV or a projector, then put the screen
 where you want it and pick its resolution, all from one menu-bar icon.
 
@@ -12,7 +12,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later. It was made and tested
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later. It was made and tested
     on macOS 27.
   • The TV or Apple TV must be on, with AirPlay turned on. A TV must be on
     the same network as your Mac. An Apple TV close by also works over

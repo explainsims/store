@@ -1464,26 +1464,25 @@
       "name" : "Throw",
       "readmeURL" : "https://store.explainsims.com/readme/throw.txt",
       "release" : {
-        "build" : "29",
+        "build" : "32",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-02T14:44:26Z",
+        "date" : "2026-12-04T15:34:56Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Control from your phone: Switchplate 1.1's Deck can connect the TV, switch Mirror and Extend, and turn Presenting on and off. When Presenting is on with no TV, the menu shows it with a Turn Off button."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "LBpDPOF4RKFpy02/IFtlRf51ESrl9OzIZEl1R+9e2q8iQ2lHXwiRmaSL31b/ViQmkDuXyZwg8yCrUjJY8pRpCw==",
-          "length" : 3421166,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.0/Throw-1.2.0-update.zip"
+          "edSignature" : "Y0A4htQQWziHuipEbHLgz/9epBrcg/R2ObFkOTkSUAe70MX7O6GYqxypsvfKCBMN4lbyTX+yTLhSyqkqoitnAw==",
+          "length" : 2084494,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.2.1",
         "zip" : {
-          "edSignature" : "K1U4PF73pVWZ86nRpjq/kNvfo28CgeRx6e/DIUNX7HQ47SAoWVO8YT1Z8IBdkF9ZFUU3WUwratM/qVJTY+4rBg==",
-          "length" : 3426544,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.0/Throw-1.2.0.zip"
+          "edSignature" : "s8FgrLNlnxakF6kvfYkHooFWn51VXL5q9zVWAtiTdOQdNHcPFGK5P4JUN6ON69qBP4HYghLGDBDreYN4vJcoCw==",
+          "length" : 2089867,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1.zip"
         }
       },
       "screenshots" : [
@@ -1607,5 +1606,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:34:43Z"
+  "updated" : "2026-12-04T15:34:56Z"
 }
