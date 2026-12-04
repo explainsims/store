@@ -1,4 +1,4 @@
-SmartCut 1.1.2
+SmartCut 1.2.0
 Hold ⌘ in any app to see all its keyboard shortcuts. Let go and they're gone.
 
 
@@ -47,8 +47,9 @@ USING SmartCut
     open as a command bar. Type, and it finds:
       - the app's own commands first (even ones without a shortcut);
       - an answer to a sum, like 12 × 3.5 + 15%, a conversion, like
-        72 f in c or 5 km, a time, like 3pm Saigon in London, or money,
-        like 100 usd in vnd. Press ↩ to copy it;
+        72 f in c or 5 km, a rate, like 100 km in 2 h or 5 min/km in
+        km/h, a time, like 3pm Saigon in London, or money, like
+        100 usd in vnd. Press ↩ to copy it;
       - apps, open windows (on every Desktop) and the tabs open in Chrome,
         Edge and Safari;
       - files and folders. If you have Rummage, a last row hands the search

@@ -1089,25 +1089,25 @@
       "name" : "SmartCut",
       "readmeURL" : "https://store.explainsims.com/readme/smartcut.txt",
       "release" : {
-        "build" : "15",
+        "build" : "16",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:33:50Z",
+        "date" : "2026-12-04T16:45:55Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "The command bar works out rates in words: 100 km in 2 h, 50 km/h for 3 h, 150 km at 50 km/h, $500 per 40 h. Paces and speeds (5 min/km in km/h) and fuel use (8 L/100 km in mpg) convert both ways."
         ],
         "update" : {
-          "edSignature" : "m2Zb2uj7dmR5msBvxRbMFMGzI4KF7Fbc7B2d/zrhjWdZXVaLJRyEEU7+NhEoEBCLld3OC2Edys06u+JRnM28DA==",
-          "length" : 1546201,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.2/SmartCut-1.1.2-update.zip"
+          "edSignature" : "0cXXv7L6hcHnr86r/kU2sSBDAEGYSrg51HII2CBfm6cPiWPOFpxQeKb9HiAp1GHEWMdYaw0NMTsXo15BWlTgDg==",
+          "length" : 1555846,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0-update.zip"
         },
-        "version" : "1.1.2",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "P3D+ZdmRaT6JodVzfVE/SVkOUWgt23ZPmicRFCXk4CnmJE4vsuJ+RV0BDhs1YXOZOS/u40Z3XTFvY6/idZALDg==",
-          "length" : 1552502,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.2/SmartCut-1.1.2.zip"
+          "edSignature" : "tlUsKTHjDiuQF8qRJrm6oLeqeeRWy2wf7XzRY3lJg/LmKct0PTwxgLSrdm6dU3ii2G4t2Hbn/2VXCO3s6sCPBg==",
+          "length" : 1562173,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1132,7 +1132,7 @@
           "light" : "https://store.explainsims.com/shots/smartcut/5-light.jpg"
         }
       ],
-      "summary" : "Hold ⌘ and a panel lists the front app's keyboard shortcuts, including Google Docs, Sheets, Slides and Gmail in your browser. Tap ⌘ twice for a command bar: run any command, open apps, switch windows and tabs, find files, and work out sums, conversions, time zones and currency. Find hotkeys that clash too.",
+      "summary" : "Hold ⌘ and a panel lists the front app's keyboard shortcuts, including Google Docs, Sheets, Slides and Gmail in your browser. Tap ⌘ twice for a command bar: run any command, open apps, switch windows and tabs, find files, and work out sums, conversions, rates like 100 km in 2 h, time zones and currency. Find hotkeys that clash too.",
       "tagline" : "Hold ⌘ to see every shortcut in the app you're using."
     },
     {
@@ -1600,5 +1600,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T16:45:37Z"
+  "updated" : "2026-12-04T16:45:55Z"
 }
