@@ -3,13 +3,14 @@
   <channel>
     <title>Equate</title>
     <item>
-      <title>Equate 1.0.2</title>
-      <pubDate>Tue, 01 Dec 2026 06:09:20 +0000</pubDate>
-      <sparkle:version>11</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Equate 1.1.0</title>
+      <pubDate>Fri, 04 Dec 2026 14:04:30 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2-update.zip" length="273897160" type="application/octet-stream" sparkle:edSignature="536FuaBipqFnuZydfOGkRdJ5rfVuiS3LygrIzhf/wEZJCoWXA6myUwmILBaJQx1MlgTrOThfUeNg15D8A0NJCw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Equate is now a small download: 6 MB instead of 273 MB. The first time it opens, it downloads its equation reader once (266 MB) and keeps it. Until it's there, Apple's model reads equations on Macs that have it, and the menu shows how the download is going.</li><li>If the download is interrupted, Equate carries on from where it stopped when the connection comes back.</li><li>Made for Macs with Apple silicon.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0-update.zip" length="5901027" type="application/octet-stream" sparkle:edSignature="w/Qsxu6WJOjA2SfbzykmimIfIrVAUQ97CWKhQT6j2d7Py5kyyBEeSR9Uk5HypfIagZvQ8nUvDRvCsNWcLg8cDA=="/>
     </item>
   </channel>
 </rss>
