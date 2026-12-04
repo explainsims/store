@@ -1329,26 +1329,25 @@
       "needs" : "The microphone, or permission to hear the sound other apps play (macOS asks the first time). Optional: a TV or projector set to Extend, for captions on the TV",
       "readmeURL" : "https://store.explainsims.com/readme/surtitle.txt",
       "release" : {
-        "build" : "16",
+        "build" : "20",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-03T07:57:53Z",
+        "date" : "2026-12-04T15:34:30Z",
         "minimumSystemVersion" : "26.0",
         "notes" : [
-          "Rename your own subject-word lists: click a list's name (or right-click it › Rename…). A new list starts with its name ready to type over."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "NPrxo2yV8MWYNPELC50xO99zjcyADIXTcXKUt3J9s95polq1j7ppI5vgkVKm3DxxfXdIOSmCGqaYi5MtHr2dBw==",
-          "length" : 5616919,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1-update.zip"
+          "edSignature" : "jyXGYypZo7whuSoXlPI035M5T3keO7Zr7dojHqe6ZjLFD8jeZyoajNJ4Qj2f2joxtMZxVrqa8fB/8LlvdJ23Ag==",
+          "length" : 2563947,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2-update.zip"
         },
-        "version" : "1.2.1",
+        "version" : "1.2.2",
         "zip" : {
-          "edSignature" : "V/oz1UhHhz1ZnLWcY28zChIWM0p021SFky1o3gfO2ION8utY6JGj/Aj1cA09854O1wxKTbQ2qJF+ZSm9yaOfCQ==",
-          "length" : 5624613,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1.zip"
+          "edSignature" : "Zdh4l9Vi+huyo0nV6ZKAJ+wb142ea8aq01dBfwab2VZfTbWOoOz8m7IDOElBkPAERbRAWBe/5J8B2/drRWvuCQ==",
+          "length" : 2571641,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2.zip"
         }
       },
       "screenshots" : [
@@ -1609,5 +1608,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:34:17Z"
+  "updated" : "2026-12-04T15:34:30Z"
 }

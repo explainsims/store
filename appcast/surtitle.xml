@@ -3,13 +3,14 @@
   <channel>
     <title>Surtitle</title>
     <item>
-      <title>Surtitle 1.2.1</title>
-      <pubDate>Thu, 03 Dec 2026 07:57:53 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Surtitle 1.2.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:34:30 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Rename your own subject-word lists: click a list's name (or right-click it › Rename…). A new list starts with its name ready to type over.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.1/Surtitle-1.2.1-update.zip" length="5616919" type="application/octet-stream" sparkle:edSignature="NPrxo2yV8MWYNPELC50xO99zjcyADIXTcXKUt3J9s95polq1j7ppI5vgkVKm3DxxfXdIOSmCGqaYi5MtHr2dBw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2-update.zip" length="2563947" type="application/octet-stream" sparkle:edSignature="jyXGYypZo7whuSoXlPI035M5T3keO7Zr7dojHqe6ZjLFD8jeZyoajNJ4Qj2f2joxtMZxVrqa8fB/8LlvdJ23Ag=="/>
     </item>
   </channel>
 </rss>
