@@ -1,4 +1,4 @@
-Hem 1.1.1
+Hem 1.1.2
 Slide a finger along an edge of your MacBook's trackpad to change the
 volume, the screen brightness or the keyboard backlight, or to skip
 through what's playing. You choose which edges do what, so your palms
@@ -14,7 +14,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • A MacBook with its own trackpad: Any Mac (Apple Silicon or Intel) running macOS
+  • A MacBook with its own trackpad: An Apple Silicon Mac (M1 or later) running macOS
     14 or later. It was made and tested on a MacBook Air
     with macOS 27.
   • If you use VolumePad, quit it first. Both apps would react to the
