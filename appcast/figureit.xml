@@ -3,14 +3,14 @@
   <channel>
     <title>Figure It</title>
     <item>
-      <title>Figure It 1.0.2</title>
-      <pubDate>Fri, 04 Dec 2026 15:31:50 +0000</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Figure It 1.1.0</title>
+      <pubDate>Fri, 04 Dec 2026 16:45:37 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.0.2/Figure-It-1.0.2-update.zip" length="3605458" type="application/octet-stream" sparkle:edSignature="cAyZpKGoh/XwKf980Re5mxx3ctusUgGHvlDV5xu3PF2avLu6BCWETJCgOzqLEVt8q8pyPMstgwMTIpF8qpOGBg=="/>
+      <description><![CDATA[<ul><li>New: Nuclear equations. Alpha, beta and gamma decay as an equation, or a decay chain as arrows or on an N–Z chart, with the nuclides, particles or decays left blank on the student copy and written in red on the answer key. 96 figures in all.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/figureit-1.1.0/Figure-It-1.1.0-update.zip" length="3630573" type="application/octet-stream" sparkle:edSignature="kkGmOVBJlBqpjmuCf3uLVmfxiZRatNDQZX78LRtb2E817bNzGHfWv1pR+TrM9rtnNGI2FBqs74yrGLnQJbQNAQ=="/>
     </item>
   </channel>
 </rss>
