@@ -3,13 +3,14 @@
   <channel>
     <title>FreeUp</title>
     <item>
-      <title>FreeUp 2.2.1</title>
-      <pubDate>Fri, 27 Nov 2026 03:11:38 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <title>FreeUp 2.3.0</title>
+      <pubDate>Fri, 04 Dec 2026 15:29:54 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The Uninstaller can now move apps that sit straight in the Applications folder. 2.2.0 refused them, and every private cache, with “FreeUp doesn’t move this”. The banner says “Uninstalled” only when the app has really gone, and gives the reason when something stays.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.2.1/FreeUp-2.2.1-update.zip" length="4214794" type="application/octet-stream" sparkle:edSignature="GCletGcMhlbiUkaP8dKWwf/0/FAtlB3v8kru4hxiCRFf2NsuRcyxjZSH1rU/Mnt4kj5uHZbMbTfcj8yHzJ0bAQ=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Free space now shows wherever a disk's used space does: while it scans, in the middle of the map, at the top of the side panel, in the window's title and in a saved map picture. It stays up to date as you delete things.</li><li>Made for Macs with Apple silicon, so the download is smaller.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0-update.zip" length="2241453" type="application/octet-stream" sparkle:edSignature="x6Mws/2H6o29OL4N8w4xU5A7idMYuvKkhEarzB4cGXrk+X0/kpnslHkgBo2JK54cgm4vGKj8A9lYQ7iNv4fpCw=="/>
     </item>
   </channel>
 </rss>
