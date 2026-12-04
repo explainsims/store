@@ -1,4 +1,4 @@
-HD Music 1.9.1
+HD Music 1.9.2
 HD Music is a music player for DSD and hi-res audio. It plays DSF, DFF (including
 DST-compressed), SACD ISO images, Blu-ray audio, audio CDs and every common PCM format,
 and shows you exactly what reaches your DAC. It keeps a library of your music wherever it
@@ -14,7 +14,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later.
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later.
 
 
 INSTALL
@@ -159,7 +159,8 @@ USING HD Music
     controls): while HD Music is open, Spotify, YouTube, Apple Music and
     every other app go through the EQ of the output they play on. Needs
     macOS 14.2 or later. macOS asks once whether HD Music may hear other
-    apps; say Allow. After each HD Music update macOS asks again.
+    apps; say Allow. From version 1.9.2 on, macOS remembers your answer
+    when HD Music updates (it asks one last time after updating to 1.9.2).
 
   • Converter (⌥⌘2): DSD to FLAC, ALAC or WAV; SACD ISO or DST to plain
     DSF; PCM to another rate or format. Drop files on it, or right-click

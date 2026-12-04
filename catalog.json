@@ -579,26 +579,27 @@
       "name" : "HD Music",
       "readmeURL" : "https://store.explainsims.com/readme/hdmusic.txt",
       "release" : {
-        "build" : "30",
+        "build" : "35",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-11T13:00:01Z",
+        "date" : "2026-12-04T14:00:31Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-
+          "HD Music is now signed with our own certificate, so macOS remembers the permissions you give it from one update to the next.",
+          "EQ for all Mac sound asks to hear other apps one more time after this update. Click Allow, and later updates won't ask again.",
+          "HD Music now runs on Macs with Apple silicon only, and its FFmpeg is updated to 9.1."
         ],
         "update" : {
-          "edSignature" : "Uqa7Ga1cJK5o4K2B/6AKi9YoTsQm3nwAbGkjVqaMXQDDPynTckYsM+qt2wvkbGVJKABOC+2PqVYvRXkug3jpCQ==",
-          "length" : 26843707,
-          "url" : "https://github.com/explainsims/store/releases/download/hdmusic-1.9.1/HD-Music-1.9.1-update.zip"
+          "edSignature" : "KJWFc6WD/XKkpzYfOPBnv7i7ZmSja8+14PUXcwkI0+J1YRTRF/lmlhAprjOlLpBe5vNH7qGMjyW7HsPxaxaYAg==",
+          "length" : 22612942,
+          "url" : "https://github.com/explainsims/store/releases/download/hdmusic-1.9.2/HD-Music-1.9.2-update.zip"
         },
-        "version" : "1.9.1",
+        "version" : "1.9.2",
         "zip" : {
-          "edSignature" : "RfQkbrEsGHjGZrogQ9JszoSSUW+/OEvrliJ/ZURvaSq7Tir0d8ZngNq58FQmFJWXpGx0z3iQrElL1itZiOtSDw==",
-          "length" : 26853094,
-          "url" : "https://github.com/explainsims/store/releases/download/hdmusic-1.9.1/HD-Music-1.9.1.zip"
+          "edSignature" : "kSLphREIMVCOPVqLuapMNF4Kf/7GOyz0yy6ucbF62xfxkVfPxbvT0aQdig4Ftne028fjZcwZeiPmbtAElIXWBQ==",
+          "length" : 22622369,
+          "url" : "https://github.com/explainsims/store/releases/download/hdmusic-1.9.2/HD-Music-1.9.2.zip"
         }
       },
       "screenshots" : [
@@ -1626,5 +1627,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T07:46:45Z"
+  "updated" : "2026-12-04T14:00:31Z"
 }
