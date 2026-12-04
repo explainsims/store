@@ -3,13 +3,14 @@
   <channel>
     <title>Hem</title>
     <item>
-      <title>Hem 1.1.1</title>
-      <pubDate>Tue, 01 Dec 2026 06:07:58 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Hem 1.1.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:32:04 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.1.1/Hem-1.1.1-update.zip" length="2379875" type="application/octet-stream" sparkle:edSignature="eaqbdofAlxVvfmP3+yX8xhaGnnry5+vN465pgB994ruBlKp7rLMpoRi9qpp5GHfU5qSNJYo0s4wVjEiP2elrBQ=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.1.2/Hem-1.1.2-update.zip" length="1486390" type="application/octet-stream" sparkle:edSignature="VSn5mWZwV/4FuAhvUse0xB157oBsDyhlVrJ0WeJZz/PNerZR4O6XTZJyo8kWYuCtYvieAvRqGj0hH+Tp5tm+AQ=="/>
     </item>
   </channel>
 </rss>
