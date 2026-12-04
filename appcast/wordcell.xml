@@ -8,6 +8,7 @@
       <sparkle:version>1.0.0</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<ul><li>Word, Grid and Deck tabs run the latest WordCraft, GridCraft and DeckCraft, with their new ribbons and dialogs.</li><li>Each app keeps its options the way it does on its own, and your settings carry over.</li></ul>]]></description>
       <enclosure url="https://github.com/explainsims/store/releases/download/wordcell-1.0.0/WordCell-1.0.0-update.zip" length="193741711" type="application/octet-stream" sparkle:edSignature="LICW3JxIKPT+4EL0kTNdoF0Tn0pvlOXbJfPBejJXA94/xTz+FsRuJ5uJA77b2MUUVkmjSVoHn6iSRxGl/CzQAg=="/>
     </item>
