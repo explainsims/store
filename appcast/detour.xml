@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Detour</title>
+    <item>
+      <title>Detour 1.1.0</title>
+      <pubDate>Fri, 04 Dec 2026 01:42:52 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Detour on the store: Detour.app carries the Chrome and Edge extension, shows how to add it, and keeps it up to date. The extension reloads itself into each new version, and opens its Settings with a welcome the first time.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0-update.zip" length="1484334" type="application/octet-stream" sparkle:edSignature="4iMHnr45vjP0utDxUjpGH8Jvf5/k8InvD+K/q697cDVEd7gsZe5GwQxfFh1mRgZ7v/nth36hah5r0WXKknftBw=="/>
+    </item>
+  </channel>
+</rss>
