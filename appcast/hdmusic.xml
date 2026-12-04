@@ -3,12 +3,14 @@
   <channel>
     <title>HD Music</title>
     <item>
-      <title>HD Music 1.9.1</title>
-      <pubDate>Wed, 11 Nov 2026 13:00:01 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <title>HD Music 1.9.2</title>
+      <pubDate>Fri, 04 Dec 2026 14:00:31 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/explainsims/store/releases/download/hdmusic-1.9.1/HD-Music-1.9.1-update.zip" length="26843707" type="application/octet-stream" sparkle:edSignature="Uqa7Ga1cJK5o4K2B/6AKi9YoTsQm3nwAbGkjVqaMXQDDPynTckYsM+qt2wvkbGVJKABOC+2PqVYvRXkug3jpCQ=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>HD Music is now signed with our own certificate, so macOS remembers the permissions you give it from one update to the next.</li><li>EQ for all Mac sound asks to hear other apps one more time after this update. Click Allow, and later updates won't ask again.</li><li>HD Music now runs on Macs with Apple silicon only, and its FFmpeg is updated to 9.1.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/hdmusic-1.9.2/HD-Music-1.9.2-update.zip" length="22612942" type="application/octet-stream" sparkle:edSignature="KJWFc6WD/XKkpzYfOPBnv7i7ZmSja8+14PUXcwkI0+J1YRTRF/lmlhAprjOlLpBe5vNH7qGMjyW7HsPxaxaYAg=="/>
     </item>
   </channel>
 </rss>
