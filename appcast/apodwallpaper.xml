@@ -3,13 +3,14 @@
   <channel>
     <title>APOD Wallpaper</title>
     <item>
-      <title>APOD Wallpaper 1.3.2</title>
-      <pubDate>Tue, 01 Dec 2026 06:04:26 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
+      <title>APOD Wallpaper 1.3.3</title>
+      <pubDate>Fri, 04 Dec 2026 15:30:12 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.3.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/apodwallpaper-1.3.2/APOD-Wallpaper-1.3.2-update.zip" length="4348576" type="application/octet-stream" sparkle:edSignature="x6DqoMGqdQPpac6+ffoFpu1muNrF/v0kMLdJU1SyFC1zeo48Xf4JwZ1B5awJkJOxMbueMENqB34BWYfnYWqeAg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/apodwallpaper-1.3.3/APOD-Wallpaper-1.3.3-update.zip" length="3634177" type="application/octet-stream" sparkle:edSignature="a3bnds9Wd5jG4nlZJl9nTC167mJd+0RZrL4eJ/CbVO9jL2IeOYmuI6eQ5z3HnPgOnBIQ6VjxKEoWFuVn8PTWCg=="/>
     </item>
   </channel>
 </rss>
