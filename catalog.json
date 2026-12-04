@@ -939,25 +939,26 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "14",
+        "build" : "15",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-01T06:08:21Z",
+        "date" : "2026-12-04T07:46:45Z",
         "minimumSystemVersion" : "27.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "Paste Image is now in the menu-bar menu, under Scrolling Snapshot: copy a picture anywhere, then click the Scrawl icon → Paste Image to mark it up.",
+          "The buttons in the start window now have their picture and name centred, instead of the picture sitting at the top."
         ],
         "update" : {
-          "edSignature" : "0LSdWxGwJ/Iu6tInD+yFb8V90uFa/bb1ApBR5zyZOjFtIsKcKj+1CABpFjH3xID8giNhuOZu86PmJ/WPozALBw==",
-          "length" : 2392885,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.1/Scrawl-1.2.1-update.zip"
+          "edSignature" : "Ss1WONJLQ5djoUTanh9aBweXi4wtZZ5ILlFk1nBq4F10NglDmtxQoVPAio4a6nRkkaRzsBvcyPufRHzZB4+ACA==",
+          "length" : 2396057,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2-update.zip"
         },
-        "version" : "1.2.1",
+        "version" : "1.2.2",
         "zip" : {
-          "edSignature" : "MlPCepVefC3DBE/kVY0M4DZR/Apvdmhb7srvYwdiT+LNAjP2B2utXWF6qPGmDEmd+4swvkLCN8VxGqHFBAn9CQ==",
-          "length" : 2398645,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.1/Scrawl-1.2.1.zip"
+          "edSignature" : "Wa0mM169sXaDlv9juyY+7bNuVBZX0jyzicl3E1XRK957GzXGV9rNDG5y+qyRjIne4DV2ATyOuld0FvfodLI9Dw==",
+          "length" : 2401906,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2.zip"
         }
       },
       "screenshots" : [
@@ -1625,5 +1626,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T02:51:34Z"
+  "updated" : "2026-12-04T07:46:45Z"
 }

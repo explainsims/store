@@ -3,13 +3,13 @@
   <channel>
     <title>Scrawl</title>
     <item>
-      <title>Scrawl 1.2.1</title>
-      <pubDate>Tue, 01 Dec 2026 06:08:21 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Scrawl 1.2.2</title>
+      <pubDate>Fri, 04 Dec 2026 07:46:45 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.2.1/Scrawl-1.2.1-update.zip" length="2392885" type="application/octet-stream" sparkle:edSignature="0LSdWxGwJ/Iu6tInD+yFb8V90uFa/bb1ApBR5zyZOjFtIsKcKj+1CABpFjH3xID8giNhuOZu86PmJ/WPozALBw=="/>
+      <description><![CDATA[<ul><li>Paste Image is now in the menu-bar menu, under Scrolling Snapshot: copy a picture anywhere, then click the Scrawl icon → Paste Image to mark it up.</li><li>The buttons in the start window now have their picture and name centred, instead of the picture sitting at the top.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.2.2/Scrawl-1.2.2-update.zip" length="2396057" type="application/octet-stream" sparkle:edSignature="Ss1WONJLQ5djoUTanh9aBweXi4wtZZ5ILlFk1nBq4F10NglDmtxQoVPAio4a6nRkkaRzsBvcyPufRHzZB4+ACA=="/>
     </item>
   </channel>
 </rss>

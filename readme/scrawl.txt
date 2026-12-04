@@ -1,4 +1,4 @@
-Scrawl 1.2.1
+Scrawl 1.2.2
 Take a snapshot of any part of your screen, or a whole long page as one
 tall picture, mark it up with arrows, text, shapes and highlights, then
 copy or save it. Everything you take is kept in a library, so you can
@@ -78,6 +78,11 @@ USING Scrawl
   about 15 to 25 screens (sooner for a wider area), so the picture stays
   quick to edit and share. If the bar says it lost its place, scroll
   back up a little.
+
+  A picture you've copied. Copied a picture somewhere else (a
+  screenshot, an image from a web page)? Click the Scrawl icon in the
+  menu bar → Paste Image to mark it up. It's greyed out while there's
+  no picture to paste.
 
   Marking it up. Pick a tool in the side panel: arrow, text, rectangle,
   filled rectangle (to hide something), rounded rectangle, ellipse, line,
