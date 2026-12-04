@@ -3,14 +3,14 @@
   <channel>
     <title>SmartCut</title>
     <item>
-      <title>SmartCut 1.1.2</title>
-      <pubDate>Fri, 04 Dec 2026 15:33:50 +0000</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <title>SmartCut 1.2.0</title>
+      <pubDate>Fri, 04 Dec 2026 16:45:55 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.1.2/SmartCut-1.1.2-update.zip" length="1546201" type="application/octet-stream" sparkle:edSignature="m2Zb2uj7dmR5msBvxRbMFMGzI4KF7Fbc7B2d/zrhjWdZXVaLJRyEEU7+NhEoEBCLld3OC2Edys06u+JRnM28DA=="/>
+      <description><![CDATA[<ul><li>The command bar works out rates in words: 100 km in 2 h, 50 km/h for 3 h, 150 km at 50 km/h, $500 per 40 h. Paces and speeds (5 min/km in km/h) and fuel use (8 L/100 km in mpg) convert both ways.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0-update.zip" length="1555846" type="application/octet-stream" sparkle:edSignature="0cXXv7L6hcHnr86r/kU2sSBDAEGYSrg51HII2CBfm6cPiWPOFpxQeKb9HiAp1GHEWMdYaw0NMTsXo15BWlTgDg=="/>
     </item>
   </channel>
 </rss>
