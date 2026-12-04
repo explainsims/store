@@ -1201,26 +1201,25 @@
       "privacyURL" : "https://store.explainsims.com/privacy/straightedge.txt",
       "readmeURL" : "https://store.explainsims.com/readme/straightedge.txt",
       "release" : {
-        "build" : "12",
+        "build" : "18",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-16T23:21:50Z",
+        "date" : "2026-12-04T15:34:05Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "First release: physics graphs from Google Sheets data, with error bars, one-click linearising, IB max/min lines through every error bar, the gradient and intercept with uncertainties and units, a large view for the board, and a guide for teachers and students."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "4UostqgHggcaRlgcW+Yj0giaZBQlxUhCQJiFlC1KSPs6cHqPUX1Qo9vNJRME4FbwQoPA+lZP5O4HKssit3EVCA==",
-          "length" : 1810791,
-          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.2/Straightedge-1.2.2-update.zip"
+          "edSignature" : "7DmplpXYagvRHpdB7VDASSEnnKMvoKddAUq6qmKPiZWjLClytUIlUxxDaqvNZT18Hq8Xi1q7NqdoYBEFiqg+Bw==",
+          "length" : 1198188,
+          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.3/Straightedge-1.2.3-update.zip"
         },
-        "version" : "1.2.2",
+        "version" : "1.2.3",
         "zip" : {
-          "edSignature" : "iD46zKroxSQzZrdcI86u5imuitMQHVKTWJISARgXI9IRClNwVyLVaNdWz/A0y7h+jAvxSB+H2IN8izmutmx2Dw==",
-          "length" : 4263626,
-          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.2/Straightedge-1.2.2.zip"
+          "edSignature" : "tBiL+Bs8xxmTdHOOGbkGHJHt3qTvdsZwnFqlUQagX6mnF3Gz2n7GSae11LtbpiINsbUM+qg4YzrGhp4dudmmCg==",
+          "length" : 3651024,
+          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.3/Straightedge-1.2.3.zip"
         }
       },
       "screenshots" : [
@@ -1615,5 +1614,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:33:50Z"
+  "updated" : "2026-12-04T15:34:05Z"
 }
