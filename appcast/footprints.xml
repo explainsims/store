@@ -3,13 +3,14 @@
   <channel>
     <title>Footprints</title>
     <item>
-      <title>Footprints 1.0.1</title>
-      <pubDate>Sun, 15 Nov 2026 00:44:02 +0000</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Footprints 1.0.2</title>
+      <pubDate>Fri, 04 Dec 2026 14:00:55 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Every browser's setup steps now have Open Extensions, Show Folder and Copy Path buttons, and explain how to reach the extension's folder with ⌘⇧G (Command-Shift-G) in the Load unpacked window.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/footprints-1.0.1/Footprints-1.0.1-update.zip" length="1932266" type="application/octet-stream" sparkle:edSignature="QZsn48VPu1cj6GUvCKfVscQbT1LfMWMOETBZTKv2OoWAJcA8sjB4a3/6MVVWJn9iMZ14oCym1BZIPjVgPJg3Bg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Footprints is now signed with our own certificate, like our other apps, so macOS knows each update is the same app and keeps any permissions you've given it.</li><li>Footprints now runs on Macs with Apple silicon only.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/footprints-1.0.2/Footprints-1.0.2-update.zip" length="1774480" type="application/octet-stream" sparkle:edSignature="Ablh08wqFCyfgVwiTV8M8qTBKRy6/p9tafoM78FzJDa/L1zBxmyFeyBqjDL6Rjs1WtwjTCYexEUp3oVnsiauDg=="/>
     </item>
   </channel>
 </rss>
