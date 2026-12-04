@@ -506,26 +506,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "9",
+        "build" : "17",
         "chips" : [
           "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:12:57Z",
+        "date" : "2026-12-04T01:48:03Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "For Class, for teachers: get a video ready for a lesson. Trim it to the part you need, add pauses that stop it with a question and a think timer, a question before it starts and a task at the end, and big captions with a second line in another language. Play for Class shows it full screen on the TV, and Copy for Slides puts a picture with a link on your slide that opens it ready to play."
         ],
         "update" : {
-          "edSignature" : "QhRHC8EXzWjf7odWNMrSEJ8D2ZxHpq7eBhtTgOhET9ztnJqTVxbSu8pfG6isC9KQVA0wmuVlxr569tGIQhw3DQ==",
-          "length" : 53212018,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.0.1/Haul-1.0.1-update.zip"
+          "edSignature" : "JPBUg1VupZiEUjp4caECMhsI5ltTjosubMHPH/t1D+aJ4fLp5mfWwTcEhC95ot5+Vw063jAgRiWOaOkozqDsDQ==",
+          "length" : 54515842,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.0/Haul-1.1.0-update.zip"
         },
-        "version" : "1.0.1",
+        "version" : "1.1.0",
         "zip" : {
-          "edSignature" : "clMDWrBveZn4YHukuO9PyNUFet71/ZKquO1sz7DDVsyHkE4t7rq+Pscr0+K+LWTBp7fQZDhOqfJUXUvAlxyzAw==",
-          "length" : 53217642,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.0.1/Haul-1.0.1.zip"
+          "edSignature" : "lXbomb3ZeTmbLYRZsb0DGLuZyKK4243Ovu1sr8S+0N3K7G+xSkx6FIX9LsTQZgHK7vmRLlNxZt5YHUYG6fl7Aw==",
+          "length" : 54521976,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.0/Haul-1.1.0.zip"
         }
       },
       "screenshots" : [
@@ -548,9 +548,21 @@
         {
           "dark" : "https://store.explainsims.com/shots/haul/5-dark.jpg",
           "light" : "https://store.explainsims.com/shots/haul/5-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/6-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/6-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/7-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/7-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/8-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/8-light.jpg"
         }
       ],
-      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Cut out just the part you need, save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play.",
+      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Cut out just the part you need, save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.1: For Class, for teachers. Trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
       "tagline" : "Save video and audio from YouTube and 1,800 other sites."
     },
     {
@@ -1613,5 +1625,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T01:42:52Z"
+  "updated" : "2026-12-04T01:48:03Z"
 }

@@ -1,4 +1,4 @@
-Haul 1.0.1
+Haul 1.1.0
 Save video and audio from YouTube and well over a thousand other sites.
 Paste or drop a link, and Haul downloads it in the quality you like as
 a file that plays in QuickTime, Keynote, PowerPoint and on iPhones.
@@ -62,6 +62,25 @@ USING Haul
   • Browser extension for Chrome and Edge: Settings › Browser Extension
     shows the three steps (Load unpacked, no Web Store).
   • Agent Access (Settings) lets Claude Code use Haul on this Mac.
+
+
+FOR CLASS (for teachers)
+
+  • Turn on "For Class" in the quality menu, or choose "Set Up for Class…"
+    on a download, to get a video ready for a lesson.
+  • In the set-up window, drag the ends of the timeline to play just a
+    part, add pauses (each can show a question and a think timer), and add
+    a question before it starts and a task for the end.
+  • Captions show big, with a second line in another language if you
+    like (Tiếng Việt, 한국어, 中文…): the site's own subtitles, or a
+    translation made on this Mac with macOS 26.
+  • Play for Class (⌘↩) plays it full screen on the TV or projector.
+    Space carries on after a pause. ← → skip 10 s, C captions, F a window.
+    With no TV connected yet, "Show on a TV…" asks Throw to connect one.
+  • Copy for Slides puts a picture with a link on your slide. Clicking it
+    in class opens the video in Haul, ready to play.
+  • Get All Ready (Window › For Class) downloads every set-up at home,
+    before the school network gets in the way.
 
   Permissions: macOS may ask once to let Haul send notifications, and,
   if you turn on "Add to Music or TV", to control Music or TV.
