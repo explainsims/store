@@ -3,13 +3,13 @@
   <channel>
     <title>Storefront</title>
     <item>
-      <title>Storefront 1.3.6</title>
-      <pubDate>Tue, 01 Dec 2026 06:04:13 +0000</pubDate>
-      <sparkle:version>79</sparkle:version>
-      <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
+      <title>Storefront 1.3.7</title>
+      <pubDate>Fri, 04 Dec 2026 02:51:34 +0000</pubDate>
+      <sparkle:version>89</sparkle:version>
+      <sparkle:shortVersionString>1.3.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.3.6/Storefront-1.3.6-update.zip" length="4191215" type="application/octet-stream" sparkle:edSignature="kukAaNdsdI5DpRCV3hz5K8m2TN9I5mZbzw5ZYi5zOOKz4q6AQ1YszzvLZGpo1tv7HWZWcwMtx1Mi1pzYX2FWBQ=="/>
+      <description><![CDATA[<ul><li>Apps that got a new version in the last week show a teal Updated label, in the catalogue and on the website.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.3.7/Storefront-1.3.7-update.zip" length="4204209" type="application/octet-stream" sparkle:edSignature="IrDY9pDEW53deU4OdD1V3nSKF/elh7YgFagxV8J3uSGnwPi+J1EKGD7jlXtcWWLv2sXroozbBCMY36pT0n2XDw=="/>
     </item>
   </channel>
 </rss>
