@@ -1513,29 +1513,25 @@
       "name" : "Tuck",
       "readmeURL" : "https://store.explainsims.com/readme/tuck.txt",
       "release" : {
-        "build" : "12",
+        "build" : "18",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T16:02:37Z",
+        "date" : "2026-12-04T15:35:09Z",
         "minimumSystemVersion" : "27.0",
         "notes" : [
-          "Clicking the clock opens Notification Center again while apps are tucked. macOS ignores the clock while icons are hidden, so Tuck lets the click through for you; tucked icons show while Notification Center is open and tuck away when it closes. This needs Accessibility access.",
-          "Tucked icons stay tucked: if macOS forgets after a restart of the menu bar, waking from sleep, switching users, plugging in a screen or logging in, Tuck tucks them away again within seconds.",
-          "Menu-bar apps you open after Tuck now show their icon straight away. Before, one could stay hidden until another app opened or quit.",
-          "Apps whose icons are squeezed behind macOS's » arrow now appear in the list of apps and in search, and search opens faster."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "vYepZQJHh20SxAfO/5ursTbJRZ/5XrdzJMuTRoxu19btPyGTIe8PfTWRG6pHlvsjorwqgvexsCkZ4JkOKhFQDA==",
-          "length" : 2009305,
-          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.2.0/Tuck-1.2.0-update.zip"
+          "edSignature" : "UeGs0lxnqXKvdT44+GPJEg5rwG6JcW3jf2b/IJhU2QW3CF4EReazQsw0MFGH4/a3jpMvGlhyMFuXWaYgEK5hBA==",
+          "length" : 1079788,
+          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.2.1/Tuck-1.2.1-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.2.1",
         "zip" : {
-          "edSignature" : "WEcR7k5qwuHbwqtMWRUnTBKafmXjgzuSt4TvRE+yDnEXcRtzOqpIQ3LtQz6cjwNkGFgpuVbqxJJ/cNfgRwoFCA==",
-          "length" : 2014420,
-          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.2.0/Tuck-1.2.0.zip"
+          "edSignature" : "zjkE3e+3reM9CPlXJF0s+AvW4hVeAnkGIZ95Qojp5YRFT5KzTU9j4qDAsRTszLybNpItHSZK0QiTRE/4Wa6fDw==",
+          "length" : 1084903,
+          "url" : "https://github.com/explainsims/store/releases/download/tuck-1.2.1/Tuck-1.2.1.zip"
         }
       },
       "screenshots" : [
@@ -1606,5 +1602,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:34:56Z"
+  "updated" : "2026-12-04T15:35:09Z"
 }
