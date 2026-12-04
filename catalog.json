@@ -210,6 +210,59 @@
       "tagline" : "Convert files by dragging onto a pop-up wheel."
     },
     {
+      "added" : "2026-12-04T01:42:52Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.detour",
+      "icon" : "https://store.explainsims.com/icons/detour.png",
+      "id" : "detour",
+      "internet" : "Only when you click: the page's address goes to Google's page proxy, Jina Reader or a web archive. And update checks",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Detour",
+      "needs" : "Google Chrome or Microsoft Edge. Add its extension once with Load unpacked: the app shows how",
+      "privacyURL" : "https://store.explainsims.com/privacy/detour.txt",
+      "readmeURL" : "https://store.explainsims.com/readme/detour.txt",
+      "release" : {
+        "build" : "3",
+        "chips" : [
+          "x86_64",
+          "arm64"
+        ],
+        "date" : "2026-12-04T01:42:52Z",
+        "minimumSystemVersion" : "14.0",
+        "notes" : [
+          "Detour on the store: Detour.app carries the Chrome and Edge extension, shows how to add it, and keeps it up to date. The extension reloads itself into each new version, and opens its Settings with a welcome the first time."
+        ],
+        "update" : {
+          "edSignature" : "4iMHnr45vjP0utDxUjpGH8Jvf5/k8InvD+K/q697cDVEd7gsZe5GwQxfFh1mRgZ7v/nth36hah5r0WXKknftBw==",
+          "length" : 1484334,
+          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0-update.zip"
+        },
+        "version" : "1.1.0",
+        "zip" : {
+          "edSignature" : "2zWczia05sqYqvKeG5/OrGA5x6AHS3EkGVNRL6k+vvafh9OKmktIKJ1TZTt2e61PH0llCRqYtoo8KeRHx7lDDg==",
+          "length" : 1490386,
+          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/detour/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/detour/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/detour/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/detour/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/detour/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/detour/3-light.jpg"
+        }
+      ],
+      "summary" : "Pages sometimes fail for reasons that have nothing to do with the site: a filter that blocks it, a provider that hasn't caught up with the site's new address, a route that's down for a while. When a page won't load in Chrome or Edge, Detour's button shows a green Go. Click it and the same page opens through Google's page proxy, pictures and all; click again to go back. Right-click for the text only, a saved copy from the Wayback Machine or archive.today, or Always for a site that's often out of reach. Nothing is sent until you click.",
+      "tagline" : "Open a page that won't load, in one click."
+    },
+    {
       "added" : "2026-11-13T23:24:23Z",
       "alternativeTo" : "Mathpix Snipping Tool",
       "audience" : "everyone",
@@ -1560,5 +1613,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-03T16:39:42Z"
+  "updated" : "2026-12-04T01:42:52Z"
 }

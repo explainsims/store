@@ -1,0 +1,54 @@
+Detour privacy
+Detour has no account, no ads and no analytics, and there's no Detour
+server: nothing about you or your browsing is ever sent to us. When you
+ask Detour to open a page another way, that page's address goes to the
+service you picked, and that's all. Last updated 4 December 2026.
+
+
+WHAT DETOUR LOOKS AT
+
+  • Whether the page in each tab loaded, and its address and title, so it
+    can light up its button when a page fails and offer the right items
+    in its menu. This stays in your browser.
+  • Nothing inside the pages you visit. Detour has no scripts in web pages.
+
+
+WHAT GOES WHERE, ONLY WHEN YOU CLICK
+
+  • Through Google: the page's address goes to Google's page proxy
+    (translate.goog), which fetches the page for you. Google sees which
+    pages you open this way, under Google's own privacy policy.
+  • Text only: the page's address goes to Jina Reader (r.jina.ai), which
+    fetches the text. Pictures then load from the site itself, or once
+    through an image cache (wsrv.nl) if the site won't send them.
+  • Saved copies: the page's address goes to the Internet Archive's
+    Wayback Machine or to archive.today.
+  • Open link through Google: the link's address goes to Google, as above.
+  • Sites you set to Always open through Google every time you visit them,
+    without a click. That's the only thing Detour sends by itself.
+  • Addresses on your own network (localhost, private IP addresses, names
+    ending .local) are never sent anywhere.
+
+
+WHAT DETOUR KEEPS
+
+  • Your Always sites and your settings, in your browser. If you're signed
+    in to Chrome or Edge, the browser syncs the Always list to your other
+    computers, as it does for its own settings.
+  • While a tab is open, the address of a page that failed in it, so a
+    click still knows which page to open. It's forgotten when the tab
+    closes or the browser quits.
+
+
+THE MAC APP
+
+  • Detour.app only puts the extension in a folder on your Mac and shows
+    how to add it to Chrome and Edge.
+  • It goes online only to check for updates (store.explainsims.com), and
+    sends nothing about you when it does.
+
+
+GOOD TO KNOW
+
+  • Detour is free and open source.
+  • Questions: use Feedback on Detour's page in Storefront.
