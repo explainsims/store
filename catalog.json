@@ -799,26 +799,25 @@
       "needs" : "Google Chrome or Microsoft Edge. Add its extension once with Load unpacked: Settings › Browsers shows how",
       "readmeURL" : "https://store.explainsims.com/readme/pigeonhole.txt",
       "release" : {
-        "build" : "30",
+        "build" : "35",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:08:09Z",
+        "date" : "2026-12-04T15:32:30Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "OEZQAs62GVebturFFnlcQ8/gss1EeFMx8M5mccmg1688vDLKM8sD/6hqlBRur5Asb862FoA8LjHYOzZ8PYWSDA==",
-          "length" : 2590269,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5-update.zip"
+          "edSignature" : "PsirPybX4/8TeKijAdYzMoAHG1ET6JtRiFzhSElqPj89cBgASfzkPiUVPsjji0Mv+qDLCh9/hloRjqXXPNMWBQ==",
+          "length" : 1457355,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6-update.zip"
         },
-        "version" : "1.7.5",
+        "version" : "1.7.6",
         "zip" : {
-          "edSignature" : "3uDpM2msTpt5zXP+ydQ8J6hJRXOEPzxOPSpx9mT7cj9QO6avapV66gkQSkpwX2HhYrJ/EIK/ZWeQnQEIqAAJBA==",
-          "length" : 2600082,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5.zip"
+          "edSignature" : "zrCqRRz0gatlPndhPB55p/xgr0Ua1t6ZLJwkcby8kGohtLblpfH0jvRv234CieEDs5wcGiWQgbhCCIdlHIfDCA==",
+          "length" : 1467169,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6.zip"
         }
       },
       "screenshots" : [
@@ -1620,5 +1619,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:32:15Z"
+  "updated" : "2026-12-04T15:32:30Z"
 }

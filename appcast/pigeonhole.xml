@@ -3,13 +3,14 @@
   <channel>
     <title>Pigeonhole</title>
     <item>
-      <title>Pigeonhole 1.7.5</title>
-      <pubDate>Tue, 01 Dec 2026 06:08:09 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>1.7.5</sparkle:shortVersionString>
+      <title>Pigeonhole 1.7.6</title>
+      <pubDate>Fri, 04 Dec 2026 15:32:30 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.7.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.7.5/Pigeonhole-1.7.5-update.zip" length="2590269" type="application/octet-stream" sparkle:edSignature="OEZQAs62GVebturFFnlcQ8/gss1EeFMx8M5mccmg1688vDLKM8sD/6hqlBRur5Asb862FoA8LjHYOzZ8PYWSDA=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6-update.zip" length="1457355" type="application/octet-stream" sparkle:edSignature="PsirPybX4/8TeKijAdYzMoAHG1ET6JtRiFzhSElqPj89cBgASfzkPiUVPsjji0Mv+qDLCh9/hloRjqXXPNMWBQ=="/>
     </item>
   </channel>
 </rss>
