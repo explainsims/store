@@ -1090,26 +1090,25 @@
       "name" : "SmartCut",
       "readmeURL" : "https://store.explainsims.com/readme/smartcut.txt",
       "release" : {
-        "build" : "11",
+        "build" : "15",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:08:44Z",
+        "date" : "2026-12-04T15:33:50Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "P6HIJdV6paDZptPCb0192G2VVupBeUnP4GsRSjBCSHM9oWx/FguOwbP0AKjPziYmS6gwCw3ptqqfwqyrTreFBw==",
-          "length" : 2867569,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.1/SmartCut-1.1.1-update.zip"
+          "edSignature" : "m2Zb2uj7dmR5msBvxRbMFMGzI4KF7Fbc7B2d/zrhjWdZXVaLJRyEEU7+NhEoEBCLld3OC2Edys06u+JRnM28DA==",
+          "length" : 1546201,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.2/SmartCut-1.1.2-update.zip"
         },
-        "version" : "1.1.1",
+        "version" : "1.1.2",
         "zip" : {
-          "edSignature" : "MuaUQjRg8sfb6k37Jxh/GKY4WXBuwyiOTSzyLi9oqVpYZ/l+nobIz6SQefDcBgVraKYaj3qujAXpD6gZKKKiBA==",
-          "length" : 2873868,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.1/SmartCut-1.1.1.zip"
+          "edSignature" : "P3D+ZdmRaT6JodVzfVE/SVkOUWgt23ZPmicRFCXk4CnmJE4vsuJ+RV0BDhs1YXOZOS/u40Z3XTFvY6/idZALDg==",
+          "length" : 1552502,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.1.2/SmartCut-1.1.2.zip"
         }
       },
       "screenshots" : [
@@ -1616,5 +1615,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:33:37Z"
+  "updated" : "2026-12-04T15:33:50Z"
 }
