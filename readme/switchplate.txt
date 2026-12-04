@@ -1,4 +1,4 @@
-Switchplate 1.1.0
+Switchplate 1.1.1
 A menu-bar app with five handy jobs: keep the Mac awake (even with the lid
 closed, on battery too), one-click switches like dark mode and Empty Trash,
 quit apps when you close their last window, lock the keyboard while you
@@ -95,6 +95,8 @@ USING Switchplate
     scan the code with the Camera or open the address in Safari, and type
     the 6-digit code the Mac shows. Then tap Share → Add to Home Screen:
     from then on it opens like an app.
+    While the deck is on, the Switchplate menu has a Deck card: click it
+    for the QR code to scan, and Pair a New Device for a new code.
     The deck shows the class you're in and the next one (from Rollbook,
     when its "Share my classes" is on), the TV (connect, Mirror or
     Extend, Blank TV, Freeze, Presenting, with Throw 1.2 or later), Back
