@@ -455,26 +455,26 @@
       "name" : "FreeUp",
       "readmeURL" : "https://store.explainsims.com/readme/freeup.txt",
       "release" : {
-        "build" : "12",
+        "build" : "17",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-27T03:11:38Z",
+        "date" : "2026-12-04T15:29:54Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "The Uninstaller can now move apps that sit straight in the Applications folder. 2.2.0 refused them, and every private cache, with “FreeUp doesn’t move this”. The banner says “Uninstalled” only when the app has really gone, and gives the reason when something stays."
+          "Free space now shows wherever a disk's used space does: while it scans, in the middle of the map, at the top of the side panel, in the window's title and in a saved map picture. It stays up to date as you delete things.",
+          "Made for Macs with Apple silicon, so the download is smaller."
         ],
         "update" : {
-          "edSignature" : "GCletGcMhlbiUkaP8dKWwf/0/FAtlB3v8kru4hxiCRFf2NsuRcyxjZSH1rU/Mnt4kj5uHZbMbTfcj8yHzJ0bAQ==",
-          "length" : 4214794,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.2.1/FreeUp-2.2.1-update.zip"
+          "edSignature" : "x6Mws/2H6o29OL4N8w4xU5A7idMYuvKkhEarzB4cGXrk+X0/kpnslHkgBo2JK54cgm4vGKj8A9lYQ7iNv4fpCw==",
+          "length" : 2241453,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0-update.zip"
         },
-        "version" : "2.2.1",
+        "version" : "2.3.0",
         "zip" : {
-          "edSignature" : "dLb0V6gmp1VQFse7D4IjMwVcIT0m6ZTj6e/cIFQwRSgGKaC8/UYOySNHw+5WwJ9pDrLTw5mspLobGwcTWRcQDg==",
-          "length" : 4219973,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.2.1/FreeUp-2.2.1.zip"
+          "edSignature" : "40wS47yAsiVByN9H798e6NcZLj3ov4iJKF663l9FCl3c/uCTonFYSo+r6dF3Q+iUD5c493IKokPxMplcWuIiDg==",
+          "length" : 2246719,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0.zip"
         }
       },
       "screenshots" : [
@@ -1629,5 +1629,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T14:05:01Z"
+  "updated" : "2026-12-04T15:29:54Z"
 }
