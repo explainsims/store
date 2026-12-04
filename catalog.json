@@ -862,26 +862,25 @@
       "needs" : "Searching by meaning needs macOS 15 and an Apple Silicon Mac, and a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "35",
+        "build" : "42",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-02T01:33:03Z",
+        "date" : "2026-12-04T15:33:08Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Search has its own place in the sidebar, under Home (⇧⌘F): it opens the full search, or brings back your last search and its results. Go to Folder (⇧⌘G) takes a typed path (Tab finishes names) or part of any folder's name. Add folders to the sidebar with Add to Sidebar (⌃⌘T), drag favourites to reorder them, and edit the list in Settings › Browsing. Recent searches can be removed or cleared with a right-click. Open in Terminal and Open in Editor can use any app you choose (Open in Terminal is now ⌃⌥⌘T)."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "UykP4668IWwKR7lxczICNl8Bk7Wxkz9yC4KIQuhOtr/PS/THk02zz6MjduVO624+mkq70J884m24QGDWicpKBw==",
-          "length" : 27759694,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.1/Rummage-2.0.1-update.zip"
+          "edSignature" : "70HC0g98Gp3avV54w+0lBwURU7zKkICubrjr3DccMsoGzX2QIu1IAAjKTa+TOuGEhVyPT1fgLuiWL19p7836DQ==",
+          "length" : 11417831,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.2/Rummage-2.0.2-update.zip"
         },
-        "version" : "2.0.1",
+        "version" : "2.0.2",
         "zip" : {
-          "edSignature" : "HdrOwadwQ82i6/rpCJc4nUI7bX/G/599FRDT4OLoKrJ37yYQv9+wClCalFuSfVq5K8b9Ddl3kOAgWi1SzDdwAQ==",
-          "length" : 27768132,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.1/Rummage-2.0.1.zip"
+          "edSignature" : "dc9pYecixfsxukQzEyhWyr0KfHujErLbNsBiKqBVN+9JfGM7GVAz1p7JjGmM7unh7Bw8WbYe2l2TPo8lO3ddBw==",
+          "length" : 11426268,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.2/Rummage-2.0.2.zip"
         }
       },
       "screenshots" : [
@@ -1619,5 +1618,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:32:30Z"
+  "updated" : "2026-12-04T15:33:08Z"
 }

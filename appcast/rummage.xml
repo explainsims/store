@@ -3,13 +3,14 @@
   <channel>
     <title>Rummage</title>
     <item>
-      <title>Rummage 2.0.1</title>
-      <pubDate>Wed, 02 Dec 2026 01:33:03 +0000</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+      <title>Rummage 2.0.2</title>
+      <pubDate>Fri, 04 Dec 2026 15:33:08 +0000</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Search has its own place in the sidebar, under Home (⇧⌘F): it opens the full search, or brings back your last search and its results. Go to Folder (⇧⌘G) takes a typed path (Tab finishes names) or part of any folder's name. Add folders to the sidebar with Add to Sidebar (⌃⌘T), drag favourites to reorder them, and edit the list in Settings › Browsing. Recent searches can be removed or cleared with a right-click. Open in Terminal and Open in Editor can use any app you choose (Open in Terminal is now ⌃⌥⌘T).</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.0.1/Rummage-2.0.1-update.zip" length="27759694" type="application/octet-stream" sparkle:edSignature="UykP4668IWwKR7lxczICNl8Bk7Wxkz9yC4KIQuhOtr/PS/THk02zz6MjduVO624+mkq70J884m24QGDWicpKBw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.0.2/Rummage-2.0.2-update.zip" length="11417831" type="application/octet-stream" sparkle:edSignature="70HC0g98Gp3avV54w+0lBwURU7zKkICubrjr3DccMsoGzX2QIu1IAAjKTa+TOuGEhVyPT1fgLuiWL19p7836DQ=="/>
     </item>
   </channel>
 </rss>
