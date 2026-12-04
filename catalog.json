@@ -218,26 +218,25 @@
       "privacyURL" : "https://store.explainsims.com/privacy/detour.txt",
       "readmeURL" : "https://store.explainsims.com/readme/detour.txt",
       "release" : {
-        "build" : "3",
+        "build" : "8",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-04T01:42:52Z",
+        "date" : "2026-12-04T15:31:36Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Detour on the store: Detour.app carries the Chrome and Edge extension, shows how to add it, and keeps it up to date. The extension reloads itself into each new version, and opens its Settings with a welcome the first time."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "4iMHnr45vjP0utDxUjpGH8Jvf5/k8InvD+K/q697cDVEd7gsZe5GwQxfFh1mRgZ7v/nth36hah5r0WXKknftBw==",
-          "length" : 1484334,
-          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0-update.zip"
+          "edSignature" : "ISZGVjuuCVAJhWFJ4T6BvVpxgQbbGg1cSiYR5ASCztqIeTvEy3m7yaX+x2JqyohFBRdyqEudgv5ItU7hMaxVBw==",
+          "length" : 872097,
+          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.1/Detour-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "2zWczia05sqYqvKeG5/OrGA5x6AHS3EkGVNRL6k+vvafh9OKmktIKJ1TZTt2e61PH0llCRqYtoo8KeRHx7lDDg==",
-          "length" : 1490386,
-          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.0/Detour-1.1.0.zip"
+          "edSignature" : "GME7A9BxZ0Ta4AHfwJ8FIt8WLdcvI7862ojKTGukBfv3JgZ2dMkbJZ+9ft6jdiOkTs0x9zoO8lIwzL0UD+48BA==",
+          "length" : 878149,
+          "url" : "https://github.com/explainsims/store/releases/download/detour-1.1.1/Detour-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1624,5 +1623,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:30:43Z"
+  "updated" : "2026-12-04T15:31:36Z"
 }
