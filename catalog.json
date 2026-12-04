@@ -395,26 +395,26 @@
       "privacyURL" : "https://store.explainsims.com/privacy/footprints.txt",
       "readmeURL" : "https://store.explainsims.com/readme/footprints.txt",
       "release" : {
-        "build" : "10",
+        "build" : "13",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-15T00:44:02Z",
+        "date" : "2026-12-04T14:00:55Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Every browser's setup steps now have Open Extensions, Show Folder and Copy Path buttons, and explain how to reach the extension's folder with ⌘⇧G (Command-Shift-G) in the Load unpacked window."
+          "Footprints is now signed with our own certificate, like our other apps, so macOS knows each update is the same app and keeps any permissions you've given it.",
+          "Footprints now runs on Macs with Apple silicon only."
         ],
         "update" : {
-          "edSignature" : "QZsn48VPu1cj6GUvCKfVscQbT1LfMWMOETBZTKv2OoWAJcA8sjB4a3/6MVVWJn9iMZ14oCym1BZIPjVgPJg3Bg==",
-          "length" : 1932266,
-          "url" : "https://github.com/explainsims/store/releases/download/footprints-1.0.1/Footprints-1.0.1-update.zip"
+          "edSignature" : "Ablh08wqFCyfgVwiTV8M8qTBKRy6/p9tafoM78FzJDa/L1zBxmyFeyBqjDL6Rjs1WtwjTCYexEUp3oVnsiauDg==",
+          "length" : 1774480,
+          "url" : "https://github.com/explainsims/store/releases/download/footprints-1.0.2/Footprints-1.0.2-update.zip"
         },
-        "version" : "1.0.1",
+        "version" : "1.0.2",
         "zip" : {
-          "edSignature" : "F8dM488kV372FZmE7H8rguLH6UGzRdLVDsSWrLC5BrijTNN9ap/6bjzoiIt3/vqW++A/FkBEctbWJfi8VBx7Bw==",
-          "length" : 1940192,
-          "url" : "https://github.com/explainsims/store/releases/download/footprints-1.0.1/Footprints-1.0.1.zip"
+          "edSignature" : "LLyQG6ADel+JNptSL1643oIyj3uQI0E4SFQmw1ZfZQY0wuM1Xk9UmNis5Unr4erBp0O9BBcVhDoT+crDp1oKAA==",
+          "length" : 1782407,
+          "url" : "https://github.com/explainsims/store/releases/download/footprints-1.0.2/Footprints-1.0.2.zip"
         }
       },
       "screenshots" : [
@@ -1627,5 +1627,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T14:00:31Z"
+  "updated" : "2026-12-04T14:00:55Z"
 }
