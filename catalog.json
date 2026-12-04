@@ -1266,30 +1266,25 @@
       "privacyURL" : "https://store.explainsims.com/privacy/strobe.txt",
       "readmeURL" : "https://store.explainsims.com/readme/strobe.txt",
       "release" : {
-        "build" : "17",
+        "build" : "20",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-11-17T01:51:29Z",
+        "date" : "2026-12-04T15:34:17Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Sensor experiments: collect data from Vernier Go Direct sensors over Bluetooth, or USB on the Mac. File › New Sensor Experiment (Command-N).",
-          "Time Based runs with a trigger, Events with Entry (type a value such as a mass or volume for each point), Selected Events, and photogate timing (gate, pendulum, pulse, picket fence).",
-          "Compare runs on one graph; analyse a stretch with the integral (impulse), statistics, a tangent or a fit, with IB error bars and max/min lines.",
-          "Pretend sensors to try it without one, and sensor experiments open on the iPhone too.",
-          "A 19-page guide for teachers and students comes in the download."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "CH6UdXXthaEq01k8gdjTOVIJRxKP2fwpkAES8wZAxzLLqJCVlDYHjDYH0e8VyT05XqSZSsmdpKNf86mniWs2Aw==",
-          "length" : 6740661,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.0/Strobe-1.1.0-update.zip"
+          "edSignature" : "s4Xr+mR8w45xkcPv+mJ9Bu73Vszb4bLF9Hi9OdhF0/gA7zkif7CJXih/fBvK2/7Kz77Y80egodNIEBfywVJlDA==",
+          "length" : 3142960,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.1/Strobe-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "H5N5Vyv90fGnOBqADkHpMWJBjNKNwY9apON6vQ4lPNDml4xuNszjz88PiKcBJBbqOYEwS0XgVuVBtkDMJWCRBQ==",
-          "length" : 9011433,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.0/Strobe-1.1.0.zip"
+          "edSignature" : "uvngeWxGXbC9LVmZHWgofpN4MDOwsi2f4zggxujhxhnaZXMRbN/sghDIp0QxdfqfZCeM12bmKzD2tZ3afhvsCQ==",
+          "length" : 5413735,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.1/Strobe-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1614,5 +1609,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:34:05Z"
+  "updated" : "2026-12-04T15:34:17Z"
 }
