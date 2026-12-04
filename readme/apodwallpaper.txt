@@ -16,7 +16,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later.
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later.
   • An internet connection.
   • Your current desktop picture will be replaced. If you want it back later,
     note which one it is first (System Settings → Wallpaper).
