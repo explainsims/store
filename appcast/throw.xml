@@ -3,13 +3,14 @@
   <channel>
     <title>Throw</title>
     <item>
-      <title>Throw 1.2.0</title>
-      <pubDate>Wed, 02 Dec 2026 14:44:26 +0000</pubDate>
-      <sparkle:version>29</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>Throw 1.2.1</title>
+      <pubDate>Fri, 04 Dec 2026 15:34:56 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Control from your phone: Switchplate 1.1's Deck can connect the TV, switch Mirror and Extend, and turn Presenting on and off. When Presenting is on with no TV, the menu shows it with a Turn Off button.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.2.0/Throw-1.2.0-update.zip" length="3421166" type="application/octet-stream" sparkle:edSignature="LBpDPOF4RKFpy02/IFtlRf51ESrl9OzIZEl1R+9e2q8iQ2lHXwiRmaSL31b/ViQmkDuXyZwg8yCrUjJY8pRpCw=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1-update.zip" length="2084494" type="application/octet-stream" sparkle:edSignature="Y0A4htQQWziHuipEbHLgz/9epBrcg/R2ObFkOTkSUAe70MX7O6GYqxypsvfKCBMN4lbyTX+yTLhSyqkqoitnAw=="/>
     </item>
   </channel>
 </rss>
