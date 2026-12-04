@@ -1,4 +1,4 @@
-Signpost 1.1.1
+Signpost 1.1.2
 Each time you open a link or an HTML file, Signpost asks where it should go:
 which browser, and which browser profile. It takes out tracking tags and
 shows where redirect links really go, and cleans links you copy too.
@@ -13,7 +13,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • Any Mac (Apple Silicon or Intel) running macOS 14 or later. It was made and tested
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later. It was made and tested
     on macOS 27.
 
 

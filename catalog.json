@@ -1037,26 +1037,25 @@
       "name" : "Signpost",
       "readmeURL" : "https://store.explainsims.com/readme/signpost.txt",
       "release" : {
-        "build" : "14",
+        "build" : "19",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:08:33Z",
+        "date" : "2026-12-04T15:33:37Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "MFBpCVWu2eVK6RvFOW2VEPhNISDHvH1WJepWaIsNPvTRB6ngTUNpJO1PLLCy6NoNmJweuguDMJOJ5WMsX74QBQ==",
-          "length" : 2973631,
-          "url" : "https://github.com/explainsims/store/releases/download/signpost-1.1.1/Signpost-1.1.1-update.zip"
+          "edSignature" : "UXtKZ1Zjmce52pE9LtFar9zjpDZllUFUfKjKprrrUXkEdJKzT4Wa/xJLTrNNblSqtGeOvReua6c5OKB5arDFBQ==",
+          "length" : 1909438,
+          "url" : "https://github.com/explainsims/store/releases/download/signpost-1.1.2/Signpost-1.1.2-update.zip"
         },
-        "version" : "1.1.1",
+        "version" : "1.1.2",
         "zip" : {
-          "edSignature" : "qqQTHKjJiFd80NPWmto6NBMyhD5E+3jnUVL3dfpG/nFmZ/zl3h3Vbgx96vUQyu8r8tQfDsbSEJjU5oRAqHOIBg==",
-          "length" : 2980077,
-          "url" : "https://github.com/explainsims/store/releases/download/signpost-1.1.1/Signpost-1.1.1.zip"
+          "edSignature" : "ZuqPQyB+zV3B42zZJ5ZJDgqNSSzxNbKaAcupLJFgROfYJNs6BKnBiO53gK7+MWJ0UwfZifOdmgbZ/OBNsk3qDQ==",
+          "length" : 1915885,
+          "url" : "https://github.com/explainsims/store/releases/download/signpost-1.1.2/Signpost-1.1.2.zip"
         }
       },
       "screenshots" : [
@@ -1617,5 +1616,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:33:23Z"
+  "updated" : "2026-12-04T15:33:37Z"
 }
