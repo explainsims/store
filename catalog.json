@@ -269,32 +269,34 @@
       "bundleID" : "com.lennoxmeldrum.equate",
       "icon" : "https://store.explainsims.com/icons/equate.png",
       "id" : "equate",
+      "internet" : "GitHub, once, for its equation reader the first time it opens, and update checks. Your equations never leave the Mac",
       "kind" : "menubar",
       "licence" : "MIT",
       "name" : "Equate",
-      "needs" : "Screen Recording for snipping. Apple's second opinion needs macOS 27 with Apple Intelligence on; Equate works without it",
+      "needs" : "An internet connection the first time it opens, to download its equation reader (266 MB; until then Apple's model reads equations on Macs that have it). Screen Recording for snipping. Apple's second opinion needs macOS 27 with Apple Intelligence on; Equate works without it",
       "readmeURL" : "https://store.explainsims.com/readme/equate.txt",
       "release" : {
-        "build" : "11",
+        "build" : "12",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:09:20Z",
+        "date" : "2026-12-04T14:04:30Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "Equate is now a small download: 6 MB instead of 273 MB. The first time it opens, it downloads its equation reader once (266 MB) and keeps it. Until it's there, Apple's model reads equations on Macs that have it, and the menu shows how the download is going.",
+          "If the download is interrupted, Equate carries on from where it stopped when the connection comes back.",
+          "Made for Macs with Apple silicon."
         ],
         "update" : {
-          "edSignature" : "536FuaBipqFnuZydfOGkRdJ5rfVuiS3LygrIzhf/wEZJCoWXA6myUwmILBaJQx1MlgTrOThfUeNg15D8A0NJCw==",
-          "length" : 273897160,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2-update.zip"
+          "edSignature" : "w/Qsxu6WJOjA2SfbzykmimIfIrVAUQ97CWKhQT6j2d7Py5kyyBEeSR9Uk5HypfIagZvQ8nUvDRvCsNWcLg8cDA==",
+          "length" : 5901027,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0-update.zip"
         },
-        "version" : "1.0.2",
+        "version" : "1.1.0",
         "zip" : {
-          "edSignature" : "9E4v27SdJHRM30VAe7YaQ1/XG/qRwmIRHh+W4sSdTRe+SiWjgxKb4hwyL22ZH0cXZCoFP9myIk2T0IlfHzsBDA==",
-          "length" : 273904075,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.0.2/Equate-1.0.2.zip"
+          "edSignature" : "zeXQJEir7znLRhPwA4IeOAQxRWGPeQ7H/mpoGT2TD6DHaNgthvrDIijPWckhR21JnrLDJQacyY2UEaeHsaFpAA==",
+          "length" : 5907910,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0.zip"
         }
       },
       "screenshots" : [
@@ -1627,5 +1629,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T14:00:55Z"
+  "updated" : "2026-12-04T14:04:30Z"
 }
