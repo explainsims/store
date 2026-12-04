@@ -736,26 +736,25 @@
       "needs" : "Google Chrome 138 or Microsoft Edge 148 or newer. Add its extension once with Load unpacked: the app shows how",
       "readmeURL" : "https://store.explainsims.com/readme/lamplight.txt",
       "release" : {
-        "build" : "18",
+        "build" : "22",
         "chips" : [
-          "x86_64",
           "arm64"
         ],
-        "date" : "2026-12-01T06:11:53Z",
+        "date" : "2026-12-04T15:32:15Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version."
+          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
         ],
         "update" : {
-          "edSignature" : "4KbgxZLjWZW82Jw4xmx+ngB8+BvqoE8jRy/bqcLPkeRjtf/Q8m+NoDTJOIFHsSIdgOGruiLATo1ADGTxN7/fCg==",
-          "length" : 8503324,
-          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1-update.zip"
+          "edSignature" : "JTa4LM4eV03wq2CC0bIuicJPODsCYkc9bcJM7bvsWC6Gqe4Qr+z/RbtSNqBj7d1bhad7XpBVr59AWf6gqTTcDw==",
+          "length" : 7540262,
+          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.2/Lamplight-1.1.2-update.zip"
         },
-        "version" : "1.1.1",
+        "version" : "1.1.2",
         "zip" : {
-          "edSignature" : "KjG8Hg/CelfZVOaNJ2hgEddJPcStkfgZemgT/+KzezgdIlE7N8XpTGtKg0bMwjC6qLo7lqWcjTbwkLSYsgrlCA==",
-          "length" : 8551652,
-          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.1/Lamplight-1.1.1.zip"
+          "edSignature" : "YWU5eDfiUIt4mlpAnSboqyXOqZzvAYK30lKBJVNHO85bI+kFqnzgwr1eVXeHuWY2ahtgtwU4OH33x+1CH5F2Cg==",
+          "length" : 7588591,
+          "url" : "https://github.com/explainsims/store/releases/download/lamplight-1.1.2/Lamplight-1.1.2.zip"
         }
       },
       "screenshots" : [
@@ -1621,5 +1620,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T15:32:04Z"
+  "updated" : "2026-12-04T15:32:15Z"
 }
