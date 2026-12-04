@@ -3,13 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.6</title>
-      <pubDate>Thu, 03 Dec 2026 16:39:42 +0000</pubDate>
-      <sparkle:version>26</sparkle:version>
-      <sparkle:shortVersionString>1.3.6</sparkle:shortVersionString>
+      <title>Boxroom 1.3.7</title>
+      <pubDate>Fri, 04 Dec 2026 15:30:27 +0000</pubDate>
+      <sparkle:version>30</sparkle:version>
+      <sparkle:shortVersionString>1.3.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Kodi setup refreshes its native add-on cache and checks that Copacetic and the selected add-ons load.</li><li>Saved boxes can reconnect after an address change. Remove a box from Your Boxes and keep its backup.</li><li>New Kodi setups omit the standalone Trakt add-on and skip The Crew’s startup announcements.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.6/Boxroom-1.3.6-update.zip" length="15997633" type="application/octet-stream" sparkle:edSignature="kvFcMGPcjfWr90wvHmWmadvUCHvrwbfsr8FQsoRhS30tPoQYKInt95ZLsnORhuc4p+pbp7qd37p36Al4DcOoBg=="/>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.7/Boxroom-1.3.7-update.zip" length="13144152" type="application/octet-stream" sparkle:edSignature="xXWGVmc+YtWOAbz81zj+KNdEP8j+kel1z1/eh+QY1KZ+l+hAxBptP5lj96FJVb33NHkrn7iAcEF2aLUiMv+2Cg=="/>
     </item>
   </channel>
 </rss>
