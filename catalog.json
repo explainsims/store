@@ -1408,25 +1408,25 @@
       "needs" : "Accessibility for Quit on close, Clean keyboard and Do Not Disturb; your Mac's password once, to set up keeping awake with the lid closed; permission to control Finder (Empty Trash) and System Events (Hide Dock); for the Deck, Accessibility for its Slides buttons and Screen Recording only for Freeze the TV",
       "readmeURL" : "https://store.explainsims.com/readme/switchplate.txt",
       "release" : {
-        "build" : "41",
+        "build" : "50",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:34:43Z",
+        "date" : "2026-12-05T16:21:31Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "New Clipboard job: cut and paste files in the Finder (⌘X, then ⌘V in another folder moves them, with the Finder's own Replace / Keep Both and ⌘Z), and a clipboard history you can switch on (⇧⌘C at the pointer, search, pins, pasting several copies in turn, text read in copied pictures; password-manager copies, card numbers and codes are never kept). Quick toggles now open in a window beside the menu, and the menu shows your last 5 copies."
         ],
         "update" : {
-          "edSignature" : "FwwoATCakIhll92JPWUsJ1suOxsfVaXZCsBUiTsmV2rfG1+yvE0paQ2qIuC9hUgOK2l7K7gqWSNVCAUpMmFRAg==",
-          "length" : 3110717,
-          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.1.2/Switchplate-1.1.2-update.zip"
+          "edSignature" : "56gEM+iaFylC9Rsjaly+4btpG1PLq5XPEMPw8Zg5tnxWdoKW1FvJkaWl1FZv3be1RAn9VicRTWBn/MdkYohmBg==",
+          "length" : 3467531,
+          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.2.0/Switchplate-1.2.0-update.zip"
         },
-        "version" : "1.1.2",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "fOC7CHE7h5YYE4OMOQr+Rbd61JX/BCLhfS65BpwPm6iLT5h+P0vI+yn1vrsFW36pwfgxeV/eXZuCjQqz8ICCDQ==",
-          "length" : 3119955,
-          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.1.2/Switchplate-1.1.2.zip"
+          "edSignature" : "PJbhsuZ4K2B211TresbJMSx7KpbTpBqbLGpv4tuTnowbbuFzZ1LG/yl0nuH8EpcSBLAkoDmEsFhFfpXlGWAaBA==",
+          "length" : 3477440,
+          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.2.0/Switchplate-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1610,5 +1610,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-05T07:11:23Z"
+  "updated" : "2026-12-05T16:21:31Z"
 }
