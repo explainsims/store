@@ -501,26 +501,28 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "23",
+        "build" : "24",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-05T06:32:59Z",
+        "date" : "2026-12-05T07:11:23Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Screencastify links now download, including videos shared only with certain people: sign in to Screencastify once in Haul's Sign In window (Sign In With Google), and Haul gets the video the same way your browser does.",
-          "Videos whose streams are signed part by part (some school and business video sites) now download in full instead of stopping."
+          "A player: double-click a finished download and it plays in Haul, with captions and the words beside the video as a transcript you can search, click and copy. It carries on where you left off, and has chapters, speed, Picture in Picture and Show on a TV.",
+          "Get Captions now works when the site has none: Haul makes captions from the speech on your Mac (English and 24 European languages on any Mac; Tiếng Việt, 한국어, 中文, 日本語 and more on macOS 26). About 600 MB is downloaded the first time. For Class's Get Captions does the same.",
+          "Captions can have a second line in another language, and Save Captions Beside the Video gives IINA and VLC an .srt file.",
+          "Open With › Haul in the Finder plays any video or audio file. MKV and WebM play from a temporary copy; your file isn't changed."
         ],
         "update" : {
-          "edSignature" : "LM6xOTiFsz//qII6yXkiQmxU4CCk+490C4osRNOTxpj0s02SOisPedVYXyx2edpE1ONC/qlEyoe8/NjQcWaZDw==",
-          "length" : 26845567,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.2/Haul-1.1.2-update.zip"
+          "edSignature" : "PmUZbJeNxcFCxVbLU9EI4K2xOYfgcmX3KyEjEJ4o7usGZtuoUE9+9/2HWUQAFIqvGnzCtKIpcJ+CJC/6xKmbBQ==",
+          "length" : 28655355,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.2.0/Haul-1.2.0-update.zip"
         },
-        "version" : "1.1.2",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "uXlxcaAfBLIemnOTTqQRNcErT4D6G9n7sSzgDwW0PufSPCGVs/NITrpTeoJb2dwudioiicfwiKG1l5YRFPG0Aw==",
-          "length" : 26851701,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.2/Haul-1.1.2.zip"
+          "edSignature" : "VCntLBW91I9P1SJ81mTEokXwLNTG9qbTnnhuWo981zMYjqwQgfGdIKUcBGDuXFgBqojozFgkNv9vitapZSvuCQ==",
+          "length" : 28662062,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.2.0/Haul-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -555,9 +557,17 @@
         {
           "dark" : "https://store.explainsims.com/shots/haul/8-dark.jpg",
           "light" : "https://store.explainsims.com/shots/haul/8-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/9-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/9-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/10-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/10-light.jpg"
         }
       ],
-      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Cut out just the part you need, save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.1: For Class, for teachers. Trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
+      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Cut out just the part you need, save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.2: a player. Downloads, and any video you open with Haul from the Finder, play with captions and the words beside the video as a transcript you can search, click and copy. When a video has no captions, Haul makes them from the speech on your Mac. For Class, for teachers: trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
       "tagline" : "Save video and audio from YouTube and 1,800 other sites."
     },
     {
@@ -1600,5 +1610,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-05T06:32:59Z"
+  "updated" : "2026-12-05T07:11:23Z"
 }
