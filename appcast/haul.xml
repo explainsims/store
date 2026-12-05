@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.1.1</title>
-      <pubDate>Fri, 04 Dec 2026 14:05:01 +0000</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Haul 1.1.2</title>
+      <pubDate>Sat, 05 Dec 2026 06:32:59 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Haul now uses FFmpeg 9.1, the newest version, for joining, converting and cutting videos.</li><li>Half the size it was: Haul is now made for Macs with Apple silicon only.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.1.1/Haul-1.1.1-update.zip" length="26825475" type="application/octet-stream" sparkle:edSignature="6VXA1GLMUhhdTYpEmjkYv8Ndbc3o8R9BDzyzlxnpsnJOVmbaxscjyQyo0ZApbWb7Dy1U3tP0WVzQBf4+w9iBCA=="/>
+      <description><![CDATA[<ul><li>Screencastify links now download, including videos shared only with certain people: sign in to Screencastify once in Haul's Sign In window (Sign In With Google), and Haul gets the video the same way your browser does.</li><li>Videos whose streams are signed part by part (some school and business video sites) now download in full instead of stopping.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.1.2/Haul-1.1.2-update.zip" length="26845567" type="application/octet-stream" sparkle:edSignature="LM6xOTiFsz//qII6yXkiQmxU4CCk+490C4osRNOTxpj0s02SOisPedVYXyx2edpE1ONC/qlEyoe8/NjQcWaZDw=="/>
     </item>
   </channel>
 </rss>

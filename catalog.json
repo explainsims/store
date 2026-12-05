@@ -501,26 +501,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "20",
+        "build" : "23",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T14:05:01Z",
+        "date" : "2026-12-05T06:32:59Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Haul now uses FFmpeg 9.1, the newest version, for joining, converting and cutting videos.",
-          "Half the size it was: Haul is now made for Macs with Apple silicon only."
+          "Screencastify links now download, including videos shared only with certain people: sign in to Screencastify once in Haul's Sign In window (Sign In With Google), and Haul gets the video the same way your browser does.",
+          "Videos whose streams are signed part by part (some school and business video sites) now download in full instead of stopping."
         ],
         "update" : {
-          "edSignature" : "6VXA1GLMUhhdTYpEmjkYv8Ndbc3o8R9BDzyzlxnpsnJOVmbaxscjyQyo0ZApbWb7Dy1U3tP0WVzQBf4+w9iBCA==",
-          "length" : 26825475,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.1/Haul-1.1.1-update.zip"
+          "edSignature" : "LM6xOTiFsz//qII6yXkiQmxU4CCk+490C4osRNOTxpj0s02SOisPedVYXyx2edpE1ONC/qlEyoe8/NjQcWaZDw==",
+          "length" : 26845567,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.2/Haul-1.1.2-update.zip"
         },
-        "version" : "1.1.1",
+        "version" : "1.1.2",
         "zip" : {
-          "edSignature" : "k76t3nH41hE/9uyeKkZYIWe2GLhzkqxexpoLxXe/8hc0GOm42kQjjuVlfDz504iaeGeS7/Z9+LYQ3LO/laSWAg==",
-          "length" : 26831608,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.1/Haul-1.1.1.zip"
+          "edSignature" : "uXlxcaAfBLIemnOTTqQRNcErT4D6G9n7sSzgDwW0PufSPCGVs/NITrpTeoJb2dwudioiicfwiKG1l5YRFPG0Aw==",
+          "length" : 26851701,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.1.2/Haul-1.1.2.zip"
         }
       },
       "screenshots" : [
@@ -1600,5 +1600,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-04T16:45:55Z"
+  "updated" : "2026-12-05T06:32:59Z"
 }
