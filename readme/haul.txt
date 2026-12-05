@@ -1,4 +1,4 @@
-Haul 1.1.2
+Haul 1.2.0
 Save video and audio from YouTube and well over a thousand other sites.
 Paste or drop a link, and Haul downloads it in the quality you like as
 a file that plays in QuickTime, Keynote, PowerPoint and on iPhones.
@@ -62,6 +62,27 @@ USING Haul
   • Browser extension for Chrome and Edge: Settings › Browser Extension
     shows the three steps (Load unpacked, no Web Store).
   • Agent Access (Settings) lets Claude Code use Haul on this Mac.
+
+
+PLAYING
+
+  • Double-click a finished download to play it in Haul, with captions
+    and the words beside the video as a transcript: search it (⌘F), click
+    a line to go there, Copy or Save it.
+  • Any video or audio file plays here too: right-click it in the Finder,
+    Open With › Haul, or File › Play a File… (⌥⌘O).
+  • No captions? Get Captions fetches the site's, or makes them from the
+    speech on this Mac (about 600 MB is downloaded the first time). English
+    and 24 European languages work on any Mac; Tiếng Việt, 한국어, 中文,
+    日本語 and more need macOS 26.
+  • Captions can have a second line in another language. Save Captions
+    Beside the Video gives IINA and VLC an .srt file.
+  • Keys: Space play/pause, ← → 5 s, J L 10 s, C captions, T transcript,
+    F full screen, [ ] speed, P Picture in Picture.
+  • MKV and WebM files play from a copy made for the moment; it's deleted
+    when you close the window, and your file isn't changed.
+  • Prefer QuickTime or IINA for downloads? Settings › After Downloading ›
+    Play downloads in.
 
 
 FOR CLASS (for teachers)
