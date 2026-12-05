@@ -3,14 +3,14 @@
   <channel>
     <title>Switchplate</title>
     <item>
-      <title>Switchplate 1.1.2</title>
-      <pubDate>Fri, 04 Dec 2026 15:34:43 +0000</pubDate>
-      <sparkle:version>41</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <title>Switchplate 1.2.0</title>
+      <pubDate>Sat, 05 Dec 2026 16:21:31 +0000</pubDate>
+      <sparkle:version>50</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.1.2/Switchplate-1.1.2-update.zip" length="3110717" type="application/octet-stream" sparkle:edSignature="FwwoATCakIhll92JPWUsJ1suOxsfVaXZCsBUiTsmV2rfG1+yvE0paQ2qIuC9hUgOK2l7K7gqWSNVCAUpMmFRAg=="/>
+      <description><![CDATA[<ul><li>New Clipboard job: cut and paste files in the Finder (⌘X, then ⌘V in another folder moves them, with the Finder's own Replace / Keep Both and ⌘Z), and a clipboard history you can switch on (⇧⌘C at the pointer, search, pins, pasting several copies in turn, text read in copied pictures; password-manager copies, card numbers and codes are never kept). Quick toggles now open in a window beside the menu, and the menu shows your last 5 copies.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/switchplate-1.2.0/Switchplate-1.2.0-update.zip" length="3467531" type="application/octet-stream" sparkle:edSignature="56gEM+iaFylC9Rsjaly+4btpG1PLq5XPEMPw8Zg5tnxWdoKW1FvJkaWl1FZv3be1RAn9VicRTWBn/MdkYohmBg=="/>
     </item>
   </channel>
 </rss>

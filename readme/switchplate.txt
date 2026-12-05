@@ -1,8 +1,10 @@
-Switchplate 1.1.2
-A menu-bar app with five handy jobs: keep the Mac awake (even with the lid
+Switchplate 1.2.0
+A menu-bar app with six handy jobs: keep the Mac awake (even with the lid
 closed, on battery too), one-click switches like dark mode and Empty Trash,
 quit apps when you close their last window, lock the keyboard while you
-clean it, and use your iPhone or iPad as big buttons for the Mac (Deck).
+clean it, use your iPhone or iPad as big buttons for the Mac (Deck), and
+the Clipboard: cut and paste files in the Finder, and a history of what
+you copy.
 
 
 WHAT'S IN THIS FOLDER
@@ -60,6 +62,7 @@ USING Switchplate
     turn Keep awake off first.
 
   QUICK TOGGLES
+    Click the Quick toggles row in the menu and the tiles open beside it.
     One click each: Dark mode, Hide desktop icons, Eject disks, Empty
     Trash, Lock screen, Night Shift, Do Not Disturb, Mute mic, Sleep
     screen, Hide Dock, Clean keyboard, Screen saver. Empty Trash always
@@ -107,15 +110,39 @@ USING Switchplate
     and Forget removes one. Empty Trash and Clean keyboard are never on
     the deck.
 
+  CLIPBOARD
+    Cut and paste in the Finder: select files, press ⌘X, go to another
+    folder and press ⌘V. They move (the Finder does the move, so you see
+    its progress, Replace or Keep Both, and ⌘Z puts them back). A notice
+    says what was cut, with Cancel. Copying anything else cancels the cut,
+    and ⌘X and ⌘V still work as usual while you rename or type.
+
+    Clipboard history: switch it on in the menu's Clipboard card or in
+    Settings → Clipboard. Press ⇧⌘C (or click Show All in the menu) for
+    everything you've copied: type to search, ↑ ↓ to choose, Return to
+    paste it into the app you were in, ⌥Return for plain text. Rest on a
+    copy and the whole of it slides out beside the list. ⌘P pins a copy
+    so it stays (⌥A, ⌥B… paste pins), ⌘E edits it before pasting, ⌘⌫
+    deletes it. Choose several with ⇧↓ and press Return: each ⌘V then
+    pastes the next one. The menu shows your last 5 copies.
+    It keeps text, links, pictures (it reads the words in them, so you
+    can search a screenshot) and files, only on this Mac. It never keeps
+    passwords from password managers, card numbers or one-time codes,
+    and while Throw presents or the screen is mirrored only your pins
+    show.
+
   PERMISSIONS
     Switchplate asks the first time a feature needs it:
-    • Accessibility (Quit on close, Clean keyboard, Do Not Disturb, and
-      the deck's Slides buttons):
+    • Accessibility (Quit on close, Clean keyboard, Do Not Disturb, the
+      deck's Slides buttons, pasting from the clipboard history, and ⌘X
+      and ⌘V in the Finder):
       System Settings → Privacy & Security → Accessibility → Switchplate.
     • Control Finder (Empty Trash) and System Events (Hide Dock): macOS
       asks with a button; say OK.
     • Screen Recording (only for the deck's Freeze the TV): System
       Settings → Privacy & Security → Screen & System Audio Recording.
+    • Paste from Other Apps (the clipboard history): if macOS asks, choose
+      Allow. Settings → Clipboard shows whether it's allowed.
 
 
 GOOD TO KNOW
