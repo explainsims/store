@@ -1338,25 +1338,27 @@
       "needs" : "The microphone, or permission to hear the sound other apps play (macOS asks the first time). Optional: a TV or projector set to Extend, for captions on the TV",
       "readmeURL" : "https://store.explainsims.com/readme/surtitle.txt",
       "release" : {
-        "build" : "20",
+        "build" : "22",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:34:30Z",
+        "date" : "2026-12-07T06:23:24Z",
         "minimumSystemVersion" : "26.0",
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Meeting captions no longer stop partway through, and English no longer gets mixed into Vietnamese sentences",
+          "Meeting captions are far more accurate when people take turns in two languages",
+          "Subject words in meetings, with their own choice of lists, in both languages: someone says sổ điểm and the English says gradebook"
         ],
         "update" : {
-          "edSignature" : "jyXGYypZo7whuSoXlPI035M5T3keO7Zr7dojHqe6ZjLFD8jeZyoajNJ4Qj2f2joxtMZxVrqa8fB/8LlvdJ23Ag==",
-          "length" : 2563947,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2-update.zip"
+          "edSignature" : "BfspGvhATm6m7eAcG5a0HJBXisxyB2qhhgZwvserwv6W8sagRLRUZzMnPTLzQXrEa2JSD2udgT4k6VjRHIFZDA==",
+          "length" : 2611057,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.3.1/Surtitle-1.3.1-update.zip"
         },
-        "version" : "1.2.2",
+        "version" : "1.3.1",
         "zip" : {
-          "edSignature" : "Zdh4l9Vi+huyo0nV6ZKAJ+wb142ea8aq01dBfwab2VZfTbWOoOz8m7IDOElBkPAERbRAWBe/5J8B2/drRWvuCQ==",
-          "length" : 2571641,
-          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2.zip"
+          "edSignature" : "6jp9n2xEWDAiqbGecbk/AG4FtxFqnC8ZmK+yj1H8fPALWopq5aYshdE31FIcomThwsvoJL4tzzEsz/pXaAsLAw==",
+          "length" : 2618815,
+          "url" : "https://github.com/explainsims/store/releases/download/surtitle-1.3.1/Surtitle-1.3.1.zip"
         }
       },
       "screenshots" : [
@@ -1393,7 +1395,7 @@
           "light" : "https://store.explainsims.com/shots/surtitle/8-light.jpg"
         }
       ],
-      "summary" : "Live captions made on your Mac, with up to three translated lines under each sentence: the teacher's voice in class through the microphone, or any video or meeting the Mac plays. The captions float in a bar over everything, or move to the TV over whatever is playing there, or fill the TV with big captions. Subject words for Physics, Chemistry and Maths (or lists of your own, from a sheet) keep terms spelt right, use the school's term in each translation and show the key words. People on the same Wi-Fi scan a QR code and read along on their phones in their own language, in class or at a parents' meeting. Every lesson keeps a transcript with all its translations, appearing as it's spoken, to search or export as PDF, Word, text or subtitles, starting with the key words for students who were away. In a meeting in two languages (English and Tiếng Việt, say), it hears both and translates the other language into yours, just for you, in a window you can keep on top of everything, left out when you share your screen. Heard and translated on this Mac, and nothing is recorded.",
+      "summary" : "Live captions made on your Mac, with up to three translated lines under each sentence: the teacher's voice in class through the microphone, or any video or meeting the Mac plays. The captions float in a bar over everything, or move to the TV over whatever is playing there, or fill the TV with big captions. Subject words for Physics, Chemistry and Maths (or lists of your own, from a sheet) keep terms spelt right, use the school's term in each translation and show the key words. People on the same Wi-Fi scan a QR code and read along on their phones in their own language, in class or at a parents' meeting. Every lesson keeps a transcript with all its translations, appearing as it's spoken, to search or export as PDF, Word, text or subtitles, starting with the key words for students who were away. In a meeting in two languages (English and Tiếng Việt, say), it hears both and translates the other language into yours, just for you, in a window you can keep on top of everything, left out when you share your screen. Your subject words work there too, in both languages. Heard and translated on this Mac, and nothing is recorded.",
       "tagline" : "Live captions with translations, over anything on your Mac, on the TV, on phones and in meetings."
     },
     {
@@ -1611,5 +1613,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-07T03:30:14Z"
+  "updated" : "2026-12-07T06:23:24Z"
 }

@@ -3,14 +3,14 @@
   <channel>
     <title>Surtitle</title>
     <item>
-      <title>Surtitle 1.2.2</title>
-      <pubDate>Fri, 04 Dec 2026 15:34:30 +0000</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <title>Surtitle 1.3.1</title>
+      <pubDate>Mon, 07 Dec 2026 06:23:24 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.2.2/Surtitle-1.2.2-update.zip" length="2563947" type="application/octet-stream" sparkle:edSignature="jyXGYypZo7whuSoXlPI035M5T3keO7Zr7dojHqe6ZjLFD8jeZyoajNJ4Qj2f2joxtMZxVrqa8fB/8LlvdJ23Ag=="/>
+      <description><![CDATA[<ul><li>Meeting captions no longer stop partway through, and English no longer gets mixed into Vietnamese sentences</li><li>Meeting captions are far more accurate when people take turns in two languages</li><li>Subject words in meetings, with their own choice of lists, in both languages: someone says sổ điểm and the English says gradebook</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/surtitle-1.3.1/Surtitle-1.3.1-update.zip" length="2611057" type="application/octet-stream" sparkle:edSignature="BfspGvhATm6m7eAcG5a0HJBXisxyB2qhhgZwvserwv6W8sagRLRUZzMnPTLzQXrEa2JSD2udgT4k6VjRHIFZDA=="/>
     </item>
   </channel>
 </rss>
