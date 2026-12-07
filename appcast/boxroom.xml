@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.7</title>
-      <pubDate>Fri, 04 Dec 2026 15:30:27 +0000</pubDate>
-      <sparkle:version>30</sparkle:version>
-      <sparkle:shortVersionString>1.3.7</sparkle:shortVersionString>
+      <title>Boxroom 1.3.8</title>
+      <pubDate>Mon, 07 Dec 2026 03:30:14 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.3.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.7/Boxroom-1.3.7-update.zip" length="13144152" type="application/octet-stream" sparkle:edSignature="xXWGVmc+YtWOAbz81zj+KNdEP8j+kel1z1/eh+QY1KZ+l+hAxBptP5lj96FJVb33NHkrn7iAcEF2aLUiMv+2Cg=="/>
+      <description><![CDATA[<ul><li>Update Play Ball from a saved box’s Extras tab. Boxroom verifies and copies the ZIP, opens Kodi’s installer when available, and can check the installed version afterward.</li><li>Includes Play Ball 3.0.1, with fewer empty game listings and updated playback handoffs to the providers.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.8/Boxroom-1.3.8-update.zip" length="13172846" type="application/octet-stream" sparkle:edSignature="enRcNSlQIMHRK6rzOhSSqV+l/pGgmiXsxHERaJGKTJyxyvWjq/hyG66Zuxd5nvchRh2vkNRAI1FBCjetKgWtCg=="/>
     </item>
   </channel>
 </rss>
