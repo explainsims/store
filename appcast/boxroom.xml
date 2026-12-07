@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.8</title>
-      <pubDate>Mon, 07 Dec 2026 03:30:14 +0000</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.3.8</sparkle:shortVersionString>
+      <title>Boxroom 1.3.9</title>
+      <pubDate>Mon, 07 Dec 2026 11:54:26 +0000</pubDate>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>1.3.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Update Play Ball from a saved box’s Extras tab. Boxroom verifies and copies the ZIP, opens Kodi’s installer when available, and can check the installed version afterward.</li><li>Includes Play Ball 3.0.1, with fewer empty game listings and updated playback handoffs to the providers.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.8/Boxroom-1.3.8-update.zip" length="13172846" type="application/octet-stream" sparkle:edSignature="enRcNSlQIMHRK6rzOhSSqV+l/pGgmiXsxHERaJGKTJyxyvWjq/hyG66Zuxd5nvchRh2vkNRAI1FBCjetKgWtCg=="/>
+      <description><![CDATA[<ul><li>Play Ball updates now show the full path to the ZIP in Kodi, including External storage and Download. If the file picker is already open, the directions start at External storage.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.9/Boxroom-1.3.9-update.zip" length="13172784" type="application/octet-stream" sparkle:edSignature="VwdvN6o5vZrz6FhNHe9Tq2Ft284U52aJwb3QuY5Lr+81tRcfoUrx+8GTc9FYFIXGW8PVMA/xFuw5rpC4WRrzBQ=="/>
     </item>
   </channel>
 </rss>
