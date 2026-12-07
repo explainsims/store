@@ -1,4 +1,4 @@
-Boxroom 1.3.8
+Boxroom 1.3.9
 Boxroom sets up an Android TV box (a Xiaomi Mi Box, a Google TV box, an Android
 TV) from your Mac: it turns off the ads and tracking, keeps the apps you use, and
 gives the box a clean Home screen, with Kodi and free world TV if you want them.
@@ -68,8 +68,10 @@ USING Boxroom
   can also put the box back as it was and turn debugging off.
 
   To update Play Ball, open the box’s Extras tab and choose Update Play Ball.
-  On the TV, select the ZIP from Downloads → Boxroom Play Ball in Kodi’s
-  Install from zip file screen. Then click Check Version in Boxroom.
+  On the TV, go to Add-ons → Install from zip file → External storage →
+  Download → Boxroom Play Ball, then select the ZIP Boxroom names. If the
+  file picker is already open, start at External storage.
+  After Kodi installs the ZIP, click Check Version in Boxroom.
   If a box changes networks and Boxroom can't find it, open Overview and
   choose Reconnect. To take a box out of Your Boxes, choose Remove at the
   bottom of Overview. Boxroom keeps its backup so you can add it again.
