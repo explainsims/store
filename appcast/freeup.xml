@@ -3,14 +3,14 @@
   <channel>
     <title>FreeUp</title>
     <item>
-      <title>FreeUp 2.3.0</title>
-      <pubDate>Fri, 04 Dec 2026 15:29:54 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <title>FreeUp 2.4.0</title>
+      <pubDate>Tue, 08 Dec 2026 01:58:28 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Free space now shows wherever a disk's used space does: while it scans, in the middle of the map, at the top of the side panel, in the window's title and in a saved map picture. It stays up to date as you delete things.</li><li>Made for Macs with Apple silicon, so the download is smaller.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0-update.zip" length="2241453" type="application/octet-stream" sparkle:edSignature="x6Mws/2H6o29OL4N8w4xU5A7idMYuvKkhEarzB4cGXrk+X0/kpnslHkgBo2JK54cgm4vGKj8A9lYQ7iNv4fpCw=="/>
+      <description><![CDATA[<ul><li>The Cleaner has a new Coding agents section: old Claude Code and Codex sessions, finished Codex worktrees, scratch folders and half-written git files. Sessions and worktrees start unticked, everything goes to the Trash, and memory and settings are never touched.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.4.0/FreeUp-2.4.0-update.zip" length="2288477" type="application/octet-stream" sparkle:edSignature="CnPwBVXyq+L2osG2Om2SdrsrMF+Y8/PWDTB+e/gubuOmChAjOiAz50wfxxJR+5bDbh8r0vmbigWRKGcp31AGDw=="/>
     </item>
   </channel>
 </rss>

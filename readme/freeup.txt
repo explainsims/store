@@ -1,4 +1,4 @@
-FreeUp 2.3.0
+FreeUp 2.4.0
 FreeUp shows what's taking up space on your Mac as a colourful map, and
 helps you free it up safely.
 
@@ -52,7 +52,7 @@ USING FreeUp
     look at.
 
   • Clean Up, on the start page: Cleaner (caches, logs, files of apps you
-    removed), Uninstaller (an app with all its files), Chat Downloads (old
+    removed, old Claude Code and Codex sessions), Uninstaller (an app with all its files), Chat Downloads (old
     Zalo, WhatsApp and Telegram photos and videos) and Old Installers
     (disk images and packages in Downloads). You see what will move and
     the total first, and everything goes to the Trash. Close a chat app
