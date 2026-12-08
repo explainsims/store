@@ -1155,25 +1155,26 @@
       "name" : "Storefront",
       "readmeURL" : "https://store.explainsims.com/readme/storefront.txt",
       "release" : {
-        "build" : "97",
+        "build" : "101",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:35:21Z",
+        "date" : "2026-12-08T06:48:44Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Storefront is now notarized by Apple, so it opens without the \"Open Anyway\" step."
         ],
         "update" : {
-          "edSignature" : "yO2LH3UL/LyjylbpIXT5HzyD+NL0uOJNklxCiCw1WgA5I04m15OLfd/L2BGM9DKgMarjw0sg4LXP4XoFJeBOCQ==",
-          "length" : 2309984,
-          "url" : "https://github.com/explainsims/store/releases/download/storefront-1.3.8/Storefront-1.3.8-update.zip"
+          "edSignature" : "0L5ZyztFv8kGlXi8zJb+9Nw35+BBfmo1V8MP/p3lXQCqDPjLzsercV1ngn6KPwPqN4ozbyNn8baoIXmOYgUPBA==",
+          "length" : 2321740,
+          "url" : "https://github.com/explainsims/store/releases/download/storefront-1.3.9/Storefront-1.3.9-update.zip"
         },
-        "version" : "1.3.8",
+        "version" : "1.3.9",
         "zip" : {
-          "edSignature" : "MMWO5bzheZVecxghGGgp/1AOTcd5uzwqLeCDB3qssxcaauoPp02mW2RvmO9rGfODiIdtdJjxFq/u02KUXoRVAQ==",
-          "length" : 2316223,
-          "url" : "https://github.com/explainsims/store/releases/download/storefront-1.3.8/Storefront-1.3.8.zip"
+          "edSignature" : "oXX1JZrmAr7hGcS94yxPu8KctPGOAVyESBCwx9yq/UH6j8qXaSR+lI83vaNeHWYCPuk4R6sjmSqTuKKn3fRzAw==",
+          "length" : 2326394,
+          "url" : "https://github.com/explainsims/store/releases/download/storefront-1.3.9/Storefront-1.3.9.zip"
         }
       },
       "screenshots" : [
@@ -1611,5 +1612,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-08T01:58:28Z"
+  "updated" : "2026-12-08T06:48:44Z"
 }

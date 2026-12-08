@@ -300,7 +300,7 @@ function renderApp(a) {
   if (a.internet) good.push(["Internet", esc(a.internet)]);
   if (a.licence) good.push(["Licence", esc(a.licence) + (a.licenceURL ? ` · <a href="${esc(a.licenceURL)}">Library sources</a>` : "")]);
   if (a.readmeURL) good.push(["Read Me", `<a href="#${esc(a.id)}/readme">How to use ${esc(a.name)}</a>`]);
-  good.push(["First open", "macOS asks you to allow it once, under System Settings › Privacy &amp; Security › Open Anyway. Apps installed through Storefront skip that."]);
+  good.push(["First open", r.notarized ? "Notarised by Apple. If macOS says it was downloaded from the internet, click Open." : "macOS asks you to allow it once, under System Settings › Privacy &amp; Security › Open Anyway. Apps installed through Storefront skip that."]);
   const notes = r.notes && r.notes.length ? `<ul>${r.notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`
     : `<p class="alt">Released ${date(r.date, { day: "numeric", month: "long", year: "numeric" })}.</p>`;
   const seg = shots.some((s) => s.dark) ? `<div class="seg" role="group" aria-label="Appearance"><button type="button" data-mode="light">Light</button><button type="button" data-mode="dark">Dark</button></div>` : "";
@@ -310,7 +310,7 @@ function renderApp(a) {
       <p class="sum">${esc(a.summary || a.tagline)}</p>
       ${a.alternativeTo ? `<p class="alt">An alternative to ${esc(a.alternativeTo)}.</p>` : ""}
       <div class="acts"><button type="button" class="btn primary big" data-get="${esc(a.id)}">Download</button><small>${esc(r.version)} · ${size(zip.length)} · free</small>${feedback ? `<button type="button" class="fbl big" data-jump>${chatIcon}Send Feedback</button>` : ""}</div>
-      ${storeLink ? `<p class="tip">Or get <a href="${storeLink}">Storefront</a> and sign in there: it installs ${esc(a.name)} in one click, skips the Open Anyway step, and keeps it up to date.</p>` : ""}</div>
+      ${storeLink ? `<p class="tip">Or get <a href="${storeLink}">Storefront</a> and sign in there: it installs ${esc(a.name)} in one click${r.notarized ? "" : ", skips the Open Anyway step,"} and keeps it up to date.</p>` : ""}</div>
     </header>
     <section class="facts" aria-label="Facts">
       <div><small>Version</small><b>${esc(r.version)}</b><i>latest</i></div>
