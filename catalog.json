@@ -448,26 +448,25 @@
       "name" : "FreeUp",
       "readmeURL" : "https://store.explainsims.com/readme/freeup.txt",
       "release" : {
-        "build" : "17",
+        "build" : "18",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:29:54Z",
+        "date" : "2026-12-08T01:58:28Z",
         "minimumSystemVersion" : "14.0",
         "notes" : [
-          "Free space now shows wherever a disk's used space does: while it scans, in the middle of the map, at the top of the side panel, in the window's title and in a saved map picture. It stays up to date as you delete things.",
-          "Made for Macs with Apple silicon, so the download is smaller."
+          "The Cleaner has a new Coding agents section: old Claude Code and Codex sessions, finished Codex worktrees, scratch folders and half-written git files. Sessions and worktrees start unticked, everything goes to the Trash, and memory and settings are never touched."
         ],
         "update" : {
-          "edSignature" : "x6Mws/2H6o29OL4N8w4xU5A7idMYuvKkhEarzB4cGXrk+X0/kpnslHkgBo2JK54cgm4vGKj8A9lYQ7iNv4fpCw==",
-          "length" : 2241453,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0-update.zip"
+          "edSignature" : "CnPwBVXyq+L2osG2Om2SdrsrMF+Y8/PWDTB+e/gubuOmChAjOiAz50wfxxJR+5bDbh8r0vmbigWRKGcp31AGDw==",
+          "length" : 2288477,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.4.0/FreeUp-2.4.0-update.zip"
         },
-        "version" : "2.3.0",
+        "version" : "2.4.0",
         "zip" : {
-          "edSignature" : "40wS47yAsiVByN9H798e6NcZLj3ov4iJKF663l9FCl3c/uCTonFYSo+r6dF3Q+iUD5c493IKokPxMplcWuIiDg==",
-          "length" : 2246719,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.3.0/FreeUp-2.3.0.zip"
+          "edSignature" : "IgNuIZiAiR0fh9B34k88GkVyOrY8hrDB0PH1EulnYe0bf98DTn8wosI8PWPvcuad+n412QnKsOBdegsVzv2sDA==",
+          "length" : 2293762,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.4.0/FreeUp-2.4.0.zip"
         }
       },
       "screenshots" : [
@@ -1612,5 +1611,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-07T11:54:26Z"
+  "updated" : "2026-12-08T01:58:28Z"
 }
