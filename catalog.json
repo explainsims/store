@@ -1474,25 +1474,27 @@
       "name" : "Throw",
       "readmeURL" : "https://store.explainsims.com/readme/throw.txt",
       "release" : {
-        "build" : "32",
+        "build" : "36",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:34:56Z",
+        "date" : "2026-12-08T08:06:59Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "After this update, allow Throw in Accessibility once more. Throw shows you how when it opens: remove it from the list with −, then add it again with +.",
+          "Throw is now notarized by Apple, so a downloaded copy opens without the \"Open Anyway\" step."
         ],
         "update" : {
-          "edSignature" : "Y0A4htQQWziHuipEbHLgz/9epBrcg/R2ObFkOTkSUAe70MX7O6GYqxypsvfKCBMN4lbyTX+yTLhSyqkqoitnAw==",
-          "length" : 2084494,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1-update.zip"
+          "edSignature" : "haRHNv9Q/I7ckHGhWpshTZ6lWgN5w6BSfs8gF9Un4Eiio/zGUWPUpnFRfjlL9vbIJhUG7PyHqfmovYb8rcj5Cg==",
+          "length" : 2097706,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.3/Throw-1.2.3-update.zip"
         },
-        "version" : "1.2.1",
+        "version" : "1.2.3",
         "zip" : {
-          "edSignature" : "s8FgrLNlnxakF6kvfYkHooFWn51VXL5q9zVWAtiTdOQdNHcPFGK5P4JUN6ON69qBP4HYghLGDBDreYN4vJcoCw==",
-          "length" : 2089867,
-          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1.zip"
+          "edSignature" : "LrlNtIiZdyutknSQFrMKP22YKIkzTNMPFYh/d4plEK1Dy81WEEXidRc59qkBgvqBvHdSOGT7CaPD0pgv8NKtAQ==",
+          "length" : 2101609,
+          "url" : "https://github.com/explainsims/store/releases/download/throw-1.2.3/Throw-1.2.3.zip"
         }
       },
       "screenshots" : [
@@ -1612,5 +1614,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-08T06:48:44Z"
+  "updated" : "2026-12-08T08:06:59Z"
 }

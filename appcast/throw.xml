@@ -3,14 +3,14 @@
   <channel>
     <title>Throw</title>
     <item>
-      <title>Throw 1.2.1</title>
-      <pubDate>Fri, 04 Dec 2026 15:34:56 +0000</pubDate>
-      <sparkle:version>32</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <title>Throw 1.2.3</title>
+      <pubDate>Tue, 08 Dec 2026 08:06:59 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.2.1/Throw-1.2.1-update.zip" length="2084494" type="application/octet-stream" sparkle:edSignature="Y0A4htQQWziHuipEbHLgz/9epBrcg/R2ObFkOTkSUAe70MX7O6GYqxypsvfKCBMN4lbyTX+yTLhSyqkqoitnAw=="/>
+      <description><![CDATA[<ul><li>After this update, allow Throw in Accessibility once more. Throw shows you how when it opens: remove it from the list with −, then add it again with +.</li><li>Throw is now notarized by Apple, so a downloaded copy opens without the &quot;Open Anyway&quot; step.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/throw-1.2.3/Throw-1.2.3-update.zip" length="2097706" type="application/octet-stream" sparkle:edSignature="haRHNv9Q/I7ckHGhWpshTZ6lWgN5w6BSfs8gF9Un4Eiio/zGUWPUpnFRfjlL9vbIJhUG7PyHqfmovYb8rcj5Cg=="/>
     </item>
   </channel>
 </rss>
