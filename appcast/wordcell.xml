@@ -3,14 +3,14 @@
   <channel>
     <title>WordCell</title>
     <item>
-      <title>WordCell 1.0.0</title>
-      <pubDate>Tue, 01 Dec 2026 03:46:32 +0000</pubDate>
-      <sparkle:version>1.0.0</sparkle:version>
-      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <title>WordCell 1.1.0</title>
+      <pubDate>Tue, 08 Dec 2026 15:19:41 +0000</pubDate>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>11.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Word, Grid and Deck tabs run the latest WordCraft, GridCraft and DeckCraft, with their new ribbons and dialogs.</li><li>Each app keeps its options the way it does on its own, and your settings carry over.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/wordcell-1.0.0/WordCell-1.0.0-update.zip" length="193741711" type="application/octet-stream" sparkle:edSignature="LICW3JxIKPT+4EL0kTNdoF0Tn0pvlOXbJfPBejJXA94/xTz+FsRuJ5uJA77b2MUUVkmjSVoHn6iSRxGl/CzQAg=="/>
+      <description><![CDATA[<ul><li>The latest WordCraft, GridCraft and DeckCraft in the Word, Grid and Deck tabs.</li><li>Word: text wrapping options for tables, an a. b. c. numbering style, and many fixes to tracked changes.</li><li>Grid: Pareto charts, a box that helps you fill in a function's arguments, and page breaks in Normal view.</li><li>Deck: insert EMF and WMF pictures, click to finish a transition, and new table columns copy their neighbour's formatting.</li><li>Live polls no longer miss answers from phones on slow Wi-Fi.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/wordcell-1.1.0/WordCell-1.1.0-update.zip" length="184673762" type="application/octet-stream" sparkle:edSignature="xbDkPI8jAS5smKrIfYUfZUYPJXjYfOL7zvUNDLPjLmbT9bZ9sn/o+2/8TNId9rM1gK/eMpJFoVozzmjTZvwcAQ=="/>
     </item>
   </channel>
 </rss>
