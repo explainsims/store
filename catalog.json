@@ -169,26 +169,26 @@
       "needs" : "Free tools for its conversions (ffmpeg, LibreOffice and others): choose Install Tools… from Citrus's lemon menu once",
       "readmeURL" : "https://store.explainsims.com/readme/citrus.txt",
       "release" : {
-        "build" : "7",
+        "build" : "8",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-09T15:10:46Z",
+        "date" : "2026-12-09T15:51:30Z",
         "minimumSystemVersion" : "14.0",
         "notarized" : true,
         "notes" : [
-          "A More ring on the Tools wheel, with a lot of new tools. PDFs: Protect with a password and Unlock, 2 or 4 pages per sheet, Booklet, Page numbers, Odd and Even pages, Fronts + backs for two one-sided scans, and Pictures. Pictures: Remove white (a signature or logo becomes see-through), and for several pictures One PDF, Stack, Side by side, Contact sheet and Animated GIF. Video: Compress, Rotate, Remove sound, Even volume. Sound: Even volume, Cut silences, Join. JSON and YAML convert too, and JSON becomes a table. Citrus is now signed with an Apple Developer ID and notarized, so it opens without Open Anyway, and Install Tools… in its menu adds the free tools it uses (no installer script any more). If you save as .pages, macOS asks once more whether Citrus may control Pages."
+          "Two small fixes. On a new install, the window that offers to install Citrus's tools now lands on top of your other windows instead of sometimes opening behind them. And when something can't be done, the message on the wheel no longer starts with \"error:\"."
         ],
         "update" : {
-          "edSignature" : "Y9ScrIiJpVKA7YDvHeYbzO39whk8/FwkPxnaUHRqg7qf4oGxfrDZbrqT2UF/ogbaFTvhIrr/lDq/QBGkQDCSDw==",
-          "length" : 24292545,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.3.0/Citrus-1.3.0-update.zip"
+          "edSignature" : "FOEugB7qEejGppyZlw4KcZ+r+9HF3kB2uCgXbsQivRl15tYDdP2XSSEB3pHQMJJiyQ4Uq1MQW6G69Bx8KditBQ==",
+          "length" : 24313315,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.3.1/Citrus-1.3.1-update.zip"
         },
-        "version" : "1.3.0",
+        "version" : "1.3.1",
         "zip" : {
-          "edSignature" : "3BnNUxnowW77GoW//jBAYVkmu+qwqagpq4/ej4JZ2I0fsOtejTZ3tZKZ9kBnlFQo6ziqsC2lu0VY3QbhfYSeCQ==",
-          "length" : 24297868,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.3.0/Citrus-1.3.0.zip"
+          "edSignature" : "PAmgcwYkNUn+nDfN69wR2koGqadfT8BPLtNNzyElIPrNZ77tquaSa4NIIk6Pb/2wwUBZbHWq8lcf8CZGPEwJAg==",
+          "length" : 24318638,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.3.1/Citrus-1.3.1.zip"
         }
       },
       "screenshots" : [
@@ -1629,5 +1629,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-09T15:41:10Z"
+  "updated" : "2026-12-09T15:51:30Z"
 }
