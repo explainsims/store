@@ -4,55 +4,66 @@ A free file converter that lives in your Mac's menu bar.
 Drag a file, hold Shift, and a wheel of formats appears under the pointer.
 Drop the file on a format and the converted copy appears next to the original.
 Citrus converts images (camera RAW and Photoshop too), documents (LaTeX,
-Markdown and Jupyter notebooks too), spreadsheets, audio (DSD and MIDI too),
-video, archives and subtitles.
+Markdown and Jupyter notebooks too), spreadsheets, JSON and YAML, audio (DSD
+and MIDI too), video, archives and subtitles. Its Tools wheel does the small
+jobs: handouts and booklets, PDF passwords, joining pictures, smaller videos,
+even volume and more.
 
 
 WHAT'S IN THIS FOLDER
 
-  Citrus.app               the app
-  Install Citrus.command   sets everything up (run this)
-  Read Me.txt              this file
+  Citrus.app    the app
+  Read Me.txt   this file
 
 
 BEFORE YOU START
 
   • An Apple Silicon Mac (M1 or later) running macOS 14 Sonoma or newer.
-  • An internet connection and a few GB of free space for the tools.
-  • Your Mac password. Allow 10–20 minutes the first time.
+  • For the tools in step 3: an internet connection, a few GB of free
+    space and your Mac password. Allow 10–20 minutes the first time.
 
 
 INSTALL
 
-  1. Double-click "Install Citrus.command".
+  1. If you already have Citrus, quit it from its lemon menu. Then drag
+     Citrus into your Applications folder, replacing the old copy.
 
-     If macOS says it can't be opened ("unidentified developer" or
-     "Apple could not verify…"): click Done, open System Settings →
-     Privacy & Security, scroll down and click "Open Anyway", then
-     double-click the installer again.
+  2. Open Citrus from Applications. If macOS says it was downloaded from
+     the Internet, click Open. Look for the lemon in the menu bar, on a
+     small green square.
 
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Citrus.command" into the Terminal window, and press Return.
-
-  2. Follow the prompts in the Terminal window. The installer:
-       • installs Homebrew if needed (the standard free installer for Mac tools)
-       • installs ffmpeg, WebP tools, ExifTool, pngquant, pandoc, Java and
-         LibreOffice (anything already installed is skipped)
-       • moves Citrus into Applications and opens it
-
-  3. Look for the lemon in the menu bar, on a small green square.
+  3. Install the tools. Citrus does its converting with free tools, and
+     a window offers to install them the first time. (Later: lemon
+     menu → Install Tools…) Click "Install in Terminal" and follow
+     the prompts. It installs Homebrew if needed (the standard free
+     installer for Mac tools), then ffmpeg, WebP tools, ExifTool, pngquant,
+     pandoc, Java and LibreOffice. Anything already installed is skipped.
+     The window ticks each tool off as it arrives.
 
 
 USING CITRUS
 
   • Start dragging a file, then hold a key (before or during the drag):
         Shift     Convert wheel (JPG, PDF, MP3, DOCX …)
-        Command   Tools:
-                    images  Medium (1280 px), Small (640 px), favicon set,
-                            compress, rotate, remove background,
-                            copy text (reads text in the picture), strip metadata
+        Command   Tools (the rest are under More, as on the Convert wheel):
+                    images  Medium (1280 px), Small (640 px), compress,
+                            rotate, remove background, copy text (reads
+                            text in the picture), strip metadata
+                      More  Remove white (a signature or logo on white
+                            becomes see-through), favicon set; and with
+                            several pictures: One PDF, Stack, Side by side,
+                            Contact sheet, Animated GIF
                     PDFs    split (or merge several), compress, rotate,
-                            strip metadata, copy text
+                            Protect with a password (Unlock on a protected
+                            PDF), copy text, strip metadata
+                      More  2 or 4 per sheet (handouts), Booklet, Page
+                            numbers, Odd pages, Even pages, Pictures (saves
+                            the pictures inside); and with two PDFs:
+                            Fronts + backs (two one-sided scans in order)
+                    video   Compress (a smaller MP4 for uploading), Rotate,
+                            Remove sound, Even volume, Waveform
+                    sound   Even volume, Cut silences, Waveform; and with
+                            several files: Join
                     archives extract
         Control   Actions (view metadata)
     Drop the file on a segment. Release elsewhere or press Esc to cancel.
@@ -82,6 +93,18 @@ USING CITRUS
   • Sound keeps its quality: 24-bit files stay 24-bit, DSD becomes 88.2 kHz
     24-bit, and MIDI files are played with the Mac's own instruments.
 
+  • PDF passwords: Protect locks a PDF with AES-256 and checks it opens
+    with your password before keeping it. Use English letters, numbers and
+    symbols only: a password with accents makes a PDF that Preview can't
+    open. Citrus can't get a forgotten password back. Unlock saves a copy
+    with no password, and needs the password that allows changes.
+
+  • Booklet: print the result double-sided, flipping on the short edge,
+    then fold the stack in half.
+
+  • JSON becomes a table (CSV or XLSX) when it's a list of records, and a
+    table becomes JSON. YAML and JSON convert both ways, keeping the order.
+
   • Lemon menu → Settings… lets you change the keys, turn on Launch at
     Login, set image quality, and see every supported format (Compatibility).
     Untick "Colour icon in the menu bar" for a black-and-white lemon like
@@ -92,11 +115,14 @@ GOOD TO KNOW
 
   • Saving as PAGES uses Apple's free Pages app (from the App Store). The
     first time, macOS asks whether Citrus may control Pages: click OK.
-    No other permissions are needed.
+    (Citrus 1.3 asks once more, because it is now signed with an Apple
+    Developer ID.) No other permissions are needed.
+
+  • If a conversion says a tool is missing, choose Install Tools… from the
+    lemon menu. Settings… → Compatibility lists every tool too.
 
   • To update: choose Check for Updates… from the lemon menu (Citrus also
-    checks once a day). Or unzip a newer copy and run its installer: it
-    replaces the old Citrus and skips tools that are already installed.
+    checks once a day). Or drag a newer copy into Applications.
 
   • To uninstall: choose Quit Citrus from the lemon menu, then drag
     Citrus from Applications to the Trash. The tools stay installed; to

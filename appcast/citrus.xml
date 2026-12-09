@@ -3,14 +3,14 @@
   <channel>
     <title>Citrus</title>
     <item>
-      <title>Citrus 1.2.2</title>
-      <pubDate>Tue, 01 Dec 2026 06:04:50 +0000</pubDate>
-      <sparkle:version>5</sparkle:version>
-      <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+      <title>Citrus 1.3.0</title>
+      <pubDate>Wed, 09 Dec 2026 15:10:46 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Launch at Login now always opens the copy in your Applications folder. Before, a leftover copy of the app somewhere else on the Mac could be the one that opened when you logged in, and it could be an older version.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.2.2/Citrus-1.2.2-update.zip" length="24433599" type="application/octet-stream" sparkle:edSignature="ALoSolNKoE0vIEGdZBHYiEkRoMSqFSZSG8oCxZ7ZcmBKapusa/QGelxMsnTeTX7Ab6amrNT1nW9JERmYHv6ZCA=="/>
+      <description><![CDATA[<ul><li>A More ring on the Tools wheel, with a lot of new tools. PDFs: Protect with a password and Unlock, 2 or 4 pages per sheet, Booklet, Page numbers, Odd and Even pages, Fronts + backs for two one-sided scans, and Pictures. Pictures: Remove white (a signature or logo becomes see-through), and for several pictures One PDF, Stack, Side by side, Contact sheet and Animated GIF. Video: Compress, Rotate, Remove sound, Even volume. Sound: Even volume, Cut silences, Join. JSON and YAML convert too, and JSON becomes a table. Citrus is now signed with an Apple Developer ID and notarized, so it opens without Open Anyway, and Install Tools… in its menu adds the free tools it uses (no installer script any more). If you save as .pages, macOS asks once more whether Citrus may control Pages.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.3.0/Citrus-1.3.0-update.zip" length="24292545" type="application/octet-stream" sparkle:edSignature="Y9ScrIiJpVKA7YDvHeYbzO39whk8/FwkPxnaUHRqg7qf4oGxfrDZbrqT2UF/ogbaFTvhIrr/lDq/QBGkQDCSDw=="/>
     </item>
   </channel>
 </rss>
