@@ -1,14 +1,14 @@
-Pigeonhole 1.7.6
+Pigeonhole 1.8.0
 Spaces of tabs for Chrome and Edge. Give each project or class its own
 space: switch a window to it and its tabs come back just as you left them.
 Everything is saved as you browse, and your spaces follow you to your other
-browser and your other Mac.
+Mac. Chrome and Edge each keep their own spaces (work in one, personal in the
+other, say), or share them if you like.
 
 
 WHAT'S IN THIS FOLDER
 
   • Pigeonhole.app: the app
-  • Install Pigeonhole.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -17,24 +17,17 @@ BEFORE YOU START
   • An Apple Silicon Mac (M1 or later) running macOS 14 or later. It was made and tested
     on macOS 27.
   • Google Chrome or Microsoft Edge (or both).
-  • If you use Workona's tab manager, turn it off first (Workona → Settings
-    → Tab Management), or remove its extension. Two tab managers moving the
-    same tabs would fight.
+  • Coming from Workona's tab manager? Leave Workona on for now. See
+    "COMING FROM WORKONA" below.
 
 
 INSTALL
 
-  1. Double-click "Install Pigeonhole.command".
+  1. If you already have Pigeonhole, quit it from its menu. Then drag Pigeonhole
+     into your Applications folder, replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
-
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Pigeonhole.command" into the Terminal window, and press Return.
-
-  2. The installer moves Pigeonhole into Applications and opens it. Its
-     Settings open at Browsers.
+  2. Open Pigeonhole from Applications. If macOS says it was downloaded from
+     the Internet, click Open. Its Settings open at Browsers.
 
   3. Add Pigeonhole's extension to Chrome (and Edge, if you use it). It's free
      and doesn't need the Web Store:
@@ -47,9 +40,19 @@ INSTALL
           ~/Library/Application Support/Pigeonhole/Extension gets you there.
      Settings → Browsers shows "Connected" a moment later.
 
-  Prefer to do it by hand? Drag Pigeonhole into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+
+COMING FROM WORKONA
+
+  Bring your spaces over before you turn Workona off. Turning it off first
+  hides your spaces' tabs.
+
+  1. With Workona still on, open each Workona space in its own window.
+  2. In each window, click Pigeonhole's toolbar button (or press ⌥A) and
+     choose "Save window as space". Pigeonhole adds nothing to a window
+     Workona is looking after (no page, no pinned tabs), so the two don't
+     fight.
+  3. When every space is saved, turn Workona off (Workona → Settings → Tab
+     Management), or remove its extension.
 
 
 USING Pigeonhole
@@ -74,9 +77,14 @@ USING Pigeonhole
     the page's sidebar lists them, with a history to bring back one you
     closed. In Settings you can make them belong to their space instead.
 
-  • Your pinned tabs are the same in Chrome and Edge, and on your other
-    Mac. Pin one in Edge and Chrome pins it too; unpin it on one Mac and
-    it goes on the other. The browser's own pages (its settings, its
+  • Chrome and Edge: each keeps its own spaces and pinned tabs, so you can
+    keep work in one and personal things in the other. To have the same
+    spaces in both, choose "Share them" in Settings → Browsers. Either way,
+    Chrome shares with Chrome on your other Mac, and Edge with Edge.
+
+  • Your pinned tabs follow you to your other Mac: unpin one on one Mac
+    and it goes on the other. When Chrome and Edge share, pin one in Edge
+    and Chrome pins it too. The browser's own pages (its settings, its
     extensions) stay pinned only in that browser.
 
   • Pigeonhole's page is the first, pinned tab of every window. Its sidebar
@@ -112,8 +120,9 @@ USING Pigeonhole
     "Restore all" to put the space back as it was then.
 
   • The menu bar: Pigeonhole's icon lists your spaces, how many tabs each has
-    and where it's open. Click one to open it in your browser (hold Option
-    for the other browser). ⌃⌥A (Control-Option-A) shows the switcher from
+    and where it's open. Click one to open it in your browser. When Chrome
+    and Edge are kept separate, the menu lists each browser's spaces apart;
+    when they share, hold Option to open a space in the other browser. ⌃⌥A (Control-Option-A) shows the switcher from
     any app. Recently Closed and Archive are there too.
 
   • Settings (from the menu):
@@ -124,8 +133,9 @@ USING Pigeonhole
         them and reopens them later. Also: pinned tabs, putting idle tabs
         to sleep, how long history is kept, opening at login, and the
         menu-bar icon's colour.
-      – Browsers: setting up the extension, and whether each browser is
-        connected.
+      – Browsers: setting up the extension, whether each browser is
+        connected, and whether Chrome and Edge keep separate spaces or
+        share them.
       – Sync: where your spaces are kept, and your other Mac.
       – Shortcuts: the ⌃⌥A shortcut. The browser shortcuts (⌥A, ⌥D, ⌥N,
         ⌥W) are changed in the browser: chrome://extensions/shortcuts.
@@ -137,8 +147,8 @@ YOUR SPACES
     other Mac has them (install Pigeonhole there and add the extension). Nothing is sent
     anywhere else: there's no account and no server.
 
-  • If a space is open on both Macs (or in Chrome and Edge) and changes in
-    one, both ask: "Use theirs" or "Keep this window's". Answer in either
+  • If a space is open on both Macs (or in Chrome and Edge, when they
+    share) and changes in one, both ask: "Use theirs" or "Keep this window's". Answer in either
     one and both windows end up with the same tabs. Tabs they both had
     stay open as they were. If you leave the space without answering, the
     tabs you changed in this window stay (if you changed none, theirs do),
@@ -150,9 +160,14 @@ YOUR SPACES
 
 GOOD TO KNOW
 
-  • To update: unzip a newer copy and run its installer. It replaces the
-    old one and keeps your settings and spaces. The extension updates
-    itself from the app.
+  • To update: choose Check for Updates… in Pigeonhole's menu, or put a
+    newer copy in Applications. Your settings and spaces stay. The
+    extension updates itself from the app.
+
+  • Coming from Pigeonhole 1.7 or earlier? Chrome and Edge kept sharing
+    spaces after the update. To give each its own, choose "Keep them
+    separate" in Settings → Browsers. Edge then starts with no spaces;
+    the shared ones stay in Chrome.
 
   • To uninstall: quit Pigeonhole and drag it from Applications to the
     Trash. Remove its extension in chrome://extensions. Your spaces stay in
@@ -163,5 +178,5 @@ GOOD TO KNOW
 
   • Pigeonhole is free and open source, an open-source alternative to
     Workona's tab manager (not affiliated with Workona). It isn't from the
-    App Store and isn't notarized by Apple, which is why macOS asks you to
-    confirm it the first time.
+    App Store, but Apple has checked it for harmful software (notarized
+    it). It isn't made by Apple.
