@@ -940,25 +940,26 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "17",
+        "build" : "20",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T16:26:12Z",
+        "date" : "2026-12-09T14:48:26Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "Runs on macOS 14 Sonoma or later. It needed macOS 27 before. Nothing else changes."
+          "Backdrops and frames: put a picture on a gradient or a colour with padding, rounded corners and a soft shadow, in 16:9, 4:3 or square, or inside a window, browser or phone frame. Annotations still work, and switching the backdrop off gives the plain picture back. A Share button sends the picture to Mail, Messages, AirDrop and more. Scrawl is now notarized by Apple, so after updating, allow it once more: in System Settings → Privacy & Security → Screen & System Audio Recording (and Accessibility, for Scroll for me), select Scrawl and click −, then click + and choose Scrawl. Switching it off and on isn't enough."
         ],
         "update" : {
-          "edSignature" : "lJmEwWCMZ6ziUpJyPEyyjeMEiEnwD+1mM69LzZVtj6q+APdN4nC9PGgX1h8OWDbz/JYnU956B7ySJO6y0dkmBQ==",
-          "length" : 1809058,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.3/Scrawl-1.2.3-update.zip"
+          "edSignature" : "COslMltFThIxhyXTqmLeth0oh42NAkGACXUOhnhW6AMaI3aN+PBvw09zfpVWi08QD49GM3misOnq5uZK+qqAAg==",
+          "length" : 1859520,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.3.0/Scrawl-1.3.0-update.zip"
         },
-        "version" : "1.2.3",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "jh241zO4G5ZEYmI8Mrxp08vG/tvusk4oJ+NHXBMdA8hz9CsZwRRE1LkGcHDdhavpURHBK9wZ0SuW+sKaE2S/DQ==",
-          "length" : 1814908,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.2.3/Scrawl-1.2.3.zip"
+          "edSignature" : "cDFoMmrPyAMOkmW61uuLxbzp+Y7lHhtoaQyA0IGDFAHpbIvyNmbWriCPALDJlLrTeOYAKjT6EIxeI7eo6RvbDw==",
+          "length" : 1863978,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.3.0/Scrawl-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -972,7 +973,7 @@
           "light" : "https://store.explainsims.com/shots/scrawl/3-light.jpg"
         }
       ],
-      "summary" : "Capture an area, a window or the whole screen from the menu bar, then mark it up with arrows, shapes, text, highlights and blur.",
+      "summary" : "Capture an area, a window or the whole screen from the menu bar, then mark it up with arrows, shapes, text, highlights and blur. Since 1.3, put the picture on a gradient or colour backdrop, or in a window, browser or phone frame, and share it straight to Mail, Messages or AirDrop.",
       "tagline" : "Screenshots with arrows, text and blur."
     },
     {
@@ -1617,5 +1618,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-08T15:19:41Z"
+  "updated" : "2026-12-09T14:48:26Z"
 }

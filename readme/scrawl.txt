@@ -1,4 +1,4 @@
-Scrawl 1.2.3
+Scrawl 1.3.0
 Take a snapshot of any part of your screen, or a whole long page as one
 tall picture, mark it up with arrows, text, shapes and highlights, then
 copy or save it. Everything you take is kept in a library, so you can
@@ -8,7 +8,6 @@ change it again later.
 WHAT'S IN THIS FOLDER
 
   • Scrawl.app: the app
-  • Install Scrawl.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -19,20 +18,12 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install Scrawl.command".
+  1. If you already have Scrawl, quit it: click its icon in the menu bar
+     → Quit Scrawl. Then drag Scrawl into your Applications folder,
+     replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
-
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Scrawl.command" into the Terminal window, and press Return.
-
-  2. The installer moves Scrawl into Applications and opens it.
-
-  Prefer to do it by hand? Drag Scrawl into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  2. Open Scrawl from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
 
 
 USING Scrawl
@@ -54,10 +45,12 @@ USING Scrawl
   The first time, Scrawl asks for Screen Recording permission. Click
   "Open System Settings", turn Scrawl on, and let macOS reopen it.
 
-  Updating from Scrawl 1.1? Version 1.2 is signed differently, so macOS
-  asks once more: in System Settings → Privacy & Security → Screen &
-  System Audio Recording, turn Scrawl off and on again. From then on,
-  updates keep the permission.
+  Updating from an earlier Scrawl? Version 1.3 is signed differently, so
+  macOS asks once more, and switching Scrawl off and on isn't enough. In
+  System Settings → Privacy & Security → Screen & System Audio Recording,
+  select Scrawl and click −, then click + and choose Scrawl in
+  Applications. Do the same under Accessibility if you use "Scroll for
+  me". From then on, updates keep the permissions.
 
   Scrolling snapshots. Press ⇧⌘7 (or choose Scrolling Snapshot in the
   menu bar), then drag over the part of the window that scrolls, or click
@@ -90,9 +83,21 @@ USING Scrawl
   colour and one of five sizes. Click anything you've drawn to move,
   change or delete it. ⌘Z undoes.
 
+  Backdrops and frames. Click Backdrop in the editor's toolbar (or Image
+  → Backdrop…) to put the picture on a gradient or a plain colour for
+  sharing, with padding, rounded corners and a soft shadow. Pick a shape
+  (as captured, 16:9, 4:3 or 1:1) and, if you like, a frame: a window
+  with a title, a browser with an address, or a phone. You can still
+  draw on the picture, and Copy, Save, Export and Share include the
+  backdrop.
+  Switch it off (or Image → Remove Backdrop) to get the plain picture
+  back.
+
   Copying and saving. With nothing selected, ⌘C copies the whole
   marked-up picture, ready to paste into an email, chat or document.
-  ⌘E exports it as PNG, JPG, HEIC, TIFF, GIF, BMP or PDF.
+  ⌘E exports it as PNG, JPG, HEIC, TIFF, GIF, BMP or PDF. The Share
+  button (top right of the editor, or File → Share…) sends it to Mail,
+  Messages, AirDrop, Notes and the like.
 
   The library. Every snapshot and every change is saved for you, so
   Scrawl never asks "Save?". ⌘L opens the library. It lives in
@@ -111,7 +116,8 @@ GOOD TO KNOW
 
   • To update: click the Scrawl icon in the menu bar → Check for
     Updates… (Scrawl also checks once a day). Or unzip a newer copy and
-    run its installer. Either way your settings and library are kept.
+    drag it into Applications. Either way your settings and library are
+    kept.
 
   • To uninstall: quit Scrawl and drag it from Applications to the
     Trash. Your library stays in Pictures → Scrawl.
