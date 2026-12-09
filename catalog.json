@@ -816,25 +816,26 @@
       "needs" : "Google Chrome or Microsoft Edge. Add its extension once with Load unpacked: Settings › Browsers shows how",
       "readmeURL" : "https://store.explainsims.com/readme/pigeonhole.txt",
       "release" : {
-        "build" : "35",
+        "build" : "37",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:32:30Z",
+        "date" : "2026-12-09T17:03:21Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Chrome and Edge can now keep separate spaces and pinned tabs: work in one, personal in the other (Settings › Browsers). New copies start separate; if you're updating, choose Keep them separate there. Pigeonhole no longer adds its page or pinned tabs to windows Workona's tab manager looks after, so you can bring Workona spaces over without the two fighting. Now notarized by Apple: it opens without Open Anyway."
         ],
         "update" : {
-          "edSignature" : "PsirPybX4/8TeKijAdYzMoAHG1ET6JtRiFzhSElqPj89cBgASfzkPiUVPsjji0Mv+qDLCh9/hloRjqXXPNMWBQ==",
-          "length" : 1457355,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6-update.zip"
+          "edSignature" : "7yEUKZ/nprJEeRm5YwoCPjdTt6PH6NXYDf98knKeAf9QqBSy0adb1lT5A8rJpoOUlEa7YL1vPt/4b4BqE5/CCg==",
+          "length" : 1489286,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.8.0/Pigeonhole-1.8.0-update.zip"
         },
-        "version" : "1.7.6",
+        "version" : "1.8.0",
         "zip" : {
-          "edSignature" : "zrCqRRz0gatlPndhPB55p/xgr0Ua1t6ZLJwkcby8kGohtLblpfH0jvRv234CieEDs5wcGiWQgbhCCIdlHIfDCA==",
-          "length" : 1467169,
-          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6.zip"
+          "edSignature" : "J34tEIzNsCQX++xA9zAKI1s4h1nx/DKLwbpCi8iVZhXS46z+Hu2QvQq8UY3ALa3MWOoXcXiw5psfdS2yZh2oDQ==",
+          "length" : 1497980,
+          "url" : "https://github.com/explainsims/store/releases/download/pigeonhole-1.8.0/Pigeonhole-1.8.0.zip"
         }
       },
       "screenshots" : [
@@ -863,7 +864,7 @@
           "light" : "https://store.explainsims.com/shots/pigeonhole/6-light.jpg"
         }
       ],
-      "summary" : "Give each project its own space of tabs in Chrome and Edge. Switch a window to a space and its tabs come back as you left them; everything is saved as you browse, with history. Pigeonhole's page, the first tab of every window, lists all your spaces and their tabs. Spaces follow you to your other Mac through iCloud Drive.",
+      "summary" : "Give each project its own space of tabs in Chrome and Edge. Switch a window to a space and its tabs come back as you left them; everything is saved as you browse, with history. Pigeonhole's page, the first tab of every window, lists all your spaces and their tabs. Chrome and Edge each keep their own spaces (work and personal, say), or share them. Spaces follow you to your other Mac through iCloud Drive.",
       "tagline" : "Spaces of tabs for Chrome and Edge."
     },
     {
@@ -1629,5 +1630,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-09T15:51:30Z"
+  "updated" : "2026-12-09T17:03:21Z"
 }

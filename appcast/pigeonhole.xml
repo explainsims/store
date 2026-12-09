@@ -3,14 +3,14 @@
   <channel>
     <title>Pigeonhole</title>
     <item>
-      <title>Pigeonhole 1.7.6</title>
-      <pubDate>Fri, 04 Dec 2026 15:32:30 +0000</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>1.7.6</sparkle:shortVersionString>
+      <title>Pigeonhole 1.8.0</title>
+      <pubDate>Wed, 09 Dec 2026 17:03:21 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.7.6/Pigeonhole-1.7.6-update.zip" length="1457355" type="application/octet-stream" sparkle:edSignature="PsirPybX4/8TeKijAdYzMoAHG1ET6JtRiFzhSElqPj89cBgASfzkPiUVPsjji0Mv+qDLCh9/hloRjqXXPNMWBQ=="/>
+      <description><![CDATA[<ul><li>Chrome and Edge can now keep separate spaces and pinned tabs: work in one, personal in the other (Settings › Browsers). New copies start separate; if you're updating, choose Keep them separate there. Pigeonhole no longer adds its page or pinned tabs to windows Workona's tab manager looks after, so you can bring Workona spaces over without the two fighting. Now notarized by Apple: it opens without Open Anyway.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/pigeonhole-1.8.0/Pigeonhole-1.8.0-update.zip" length="1489286" type="application/octet-stream" sparkle:edSignature="7yEUKZ/nprJEeRm5YwoCPjdTt6PH6NXYDf98knKeAf9QqBSy0adb1lT5A8rJpoOUlEa7YL1vPt/4b4BqE5/CCg=="/>
     </item>
   </channel>
 </rss>
