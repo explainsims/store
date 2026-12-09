@@ -879,25 +879,27 @@
       "needs" : "Searching by meaning needs macOS 15 and an Apple Silicon Mac, and a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "42",
+        "build" : "49",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:33:08Z",
+        "date" : "2026-12-09T15:41:10Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Find Duplicates: files with exactly the same contents in a folder, a disk or a search's results, biggest first. Keep the newest, the oldest or the copies in a folder, and move the rest to the Trash with Undo. Files only in iCloud can be downloaded to compare and removed again.",
+          "Now signed by its developer and notarized by Apple, so it opens without Open Anyway. macOS asks once more: in Full Disk Access select Rummage and click − then +, and Search as root needs Settings › Search › Update… (your password). Rummage says so the first time it opens."
         ],
         "update" : {
-          "edSignature" : "70HC0g98Gp3avV54w+0lBwURU7zKkICubrjr3DccMsoGzX2QIu1IAAjKTa+TOuGEhVyPT1fgLuiWL19p7836DQ==",
-          "length" : 11417831,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.2/Rummage-2.0.2-update.zip"
+          "edSignature" : "//RlY58RpI3z73imttgZoLwAFGDOJ6rvX52kz4L1nbcTlPoZM9qagAHaFWut44ksUXDnI9680D4GVRxY7VxiAQ==",
+          "length" : 11776644,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.1.0/Rummage-2.1.0-update.zip"
         },
-        "version" : "2.0.2",
+        "version" : "2.1.0",
         "zip" : {
-          "edSignature" : "dc9pYecixfsxukQzEyhWyr0KfHujErLbNsBiKqBVN+9JfGM7GVAz1p7JjGmM7unh7Bw8WbYe2l2TPo8lO3ddBw==",
-          "length" : 11426268,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.0.2/Rummage-2.0.2.zip"
+          "edSignature" : "0nB5oV5lF5d8Ih0ySM00W9VAFy3r6i1vwGHEUsXH8mXoQnbvndkpGp5p54fHdT3hTuUz+jpMKIlDdQUs87U8BQ==",
+          "length" : 11784050,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.1.0/Rummage-2.1.0.zip"
         }
       },
       "screenshots" : [
@@ -934,7 +936,7 @@
           "light" : "https://store.explainsims.com/shots/rummage/8-light.jpg"
         }
       ],
-      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Opens Find Any File's saved searches.",
+      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. Opens Find Any File's saved searches.",
       "tagline" : "Find any file, even by what's in it. Now a Finder too."
     },
     {
@@ -1627,5 +1629,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-09T15:10:46Z"
+  "updated" : "2026-12-09T15:41:10Z"
 }

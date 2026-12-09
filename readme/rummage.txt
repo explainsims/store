@@ -1,4 +1,4 @@
-Rummage 2.0.2
+Rummage 2.1.0
 Find any file on your Mac by its name, dates, size, kind or anything else, straight
 from the disk. Find files by what's in them: Rummage reads your documents and
 pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
@@ -9,7 +9,6 @@ rename many files at once, a Shelf, Undo, and folder rules that tidy up for you.
 WHAT'S IN THIS FOLDER
 
   • Rummage.app: the app
-  • Install Rummage.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -21,20 +20,20 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install Rummage.command".
+  1. If you already have Rummage, quit it. Then drag Rummage into your
+     Applications folder, replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
+  2. Open Rummage from Applications. If macOS says it was downloaded from the
+     Internet, click Open.
 
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Rummage.command" into the Terminal window, and press Return.
-
-  2. The installer moves Rummage into Applications and opens it.
-
-  Prefer to do it by hand? Drag Rummage into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  Coming from version 2.0 or earlier? From 2.1 Rummage is signed by its
+  developer with Apple, so macOS asks for its permissions once more, and
+  Rummage says so the first time it opens:
+  • Full Disk Access: in System Settings → Privacy & Security → Full Disk
+    Access, select Rummage and click −, then click + and choose Rummage in
+    Applications. Switching it off and on isn't enough.
+  • Search as root (only if you set it up): Settings → Search → Search as
+    root → Update…, and type your password once.
 
 
 USING Rummage AS A FINDER
@@ -107,6 +106,19 @@ USING Rummage TO SEARCH
     a few hours; it pauses on battery and while you search. Then use the rule
     "Means" and type a sentence. Everything stays on your Mac.
 
+  • Find Duplicates: click Duplicates in the sidebar, or choose Find → Find
+    Duplicates (⇧⌃⌘D) in a folder or after a search, or right-click a folder.
+    Rummage lists files with exactly the same contents, biggest space first.
+    Choose which copy stays (Keep: Newest, Oldest, or the copies in a folder),
+    or tick the Trash column by hand. One copy of each file always stays. Then
+    click "Move to Trash"; ⌘Z puts them back. Files that are only in iCloud
+    are listed as "Not checked" until you click "Download and Check": Rummage
+    then downloads a few at a time, compares them, and removes each download
+    again so they stay in iCloud only. Apps, photo and music libraries and
+    hidden files are left out unless you turn them on with the slider button.
+    To look somewhere else, click the folder button, drop folders on the
+    list, or click Duplicates in the sidebar again.
+
   • Quick Find: set a hotkey in Settings → General to search from any app.
 
   • The name index (Settings → Name Index) keeps the names of everything on
@@ -124,12 +136,11 @@ USING Rummage TO SEARCH
 GOOD TO KNOW
 
   • To update: use Rummage → Check for Updates…, or unzip a newer copy and
-    run its installer. Your settings stay.
+    drag it into Applications. Your settings stay.
 
   • To uninstall: quit Rummage and drag it from Applications to the Trash.
     Rummage's indexes and model are in your Library → Application Support →
     Rummage folder; delete that folder too to free the space.
 
-  • Rummage is free and open source. It isn't from the App Store and isn't
-    notarized by Apple, which is why macOS asks you to confirm it the
-    first time.
+  • Rummage is free and open source. It isn't from the App Store, but it is
+    signed by its developer and checked by Apple (notarized).
