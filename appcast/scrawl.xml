@@ -3,14 +3,14 @@
   <channel>
     <title>Scrawl</title>
     <item>
-      <title>Scrawl 1.2.3</title>
-      <pubDate>Fri, 04 Dec 2026 16:26:12 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <title>Scrawl 1.3.0</title>
+      <pubDate>Wed, 09 Dec 2026 14:48:26 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Runs on macOS 14 Sonoma or later. It needed macOS 27 before. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.2.3/Scrawl-1.2.3-update.zip" length="1809058" type="application/octet-stream" sparkle:edSignature="lJmEwWCMZ6ziUpJyPEyyjeMEiEnwD+1mM69LzZVtj6q+APdN4nC9PGgX1h8OWDbz/JYnU956B7ySJO6y0dkmBQ=="/>
+      <description><![CDATA[<ul><li>Backdrops and frames: put a picture on a gradient or a colour with padding, rounded corners and a soft shadow, in 16:9, 4:3 or square, or inside a window, browser or phone frame. Annotations still work, and switching the backdrop off gives the plain picture back. A Share button sends the picture to Mail, Messages, AirDrop and more. Scrawl is now notarized by Apple, so after updating, allow it once more: in System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording (and Accessibility, for Scroll for me), select Scrawl and click −, then click + and choose Scrawl. Switching it off and on isn't enough.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.3.0/Scrawl-1.3.0-update.zip" length="1859520" type="application/octet-stream" sparkle:edSignature="COslMltFThIxhyXTqmLeth0oh42NAkGACXUOhnhW6AMaI3aN+PBvw09zfpVWi08QD49GM3misOnq5uZK+qqAAg=="/>
     </item>
   </channel>
 </rss>
