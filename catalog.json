@@ -1099,25 +1099,26 @@
       "name" : "SmartCut",
       "readmeURL" : "https://store.explainsims.com/readme/smartcut.txt",
       "release" : {
-        "build" : "16",
+        "build" : "22",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T16:45:55Z",
+        "date" : "2026-12-09T15:02:18Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "The command bar works out rates in words: 100 km in 2 h, 50 km/h for 3 h, 150 km at 50 km/h, $500 per 40 h. Paces and speeds (5 min/km in km/h) and fuel use (8 L/100 km in mpg) convert both ways."
+          "Date and time sums in the command bar: days until 20 Jan, 30 working days from today, what day is 25 Dec 2027, week number, 1h 30m + 2:20, from 8:40 to 15:10. Double-tap ⌘ now opens the command bar on its own, with examples to try and a button to clear it; hold ⌘ in it to see the app's shortcuts. SmartCut is now signed with an Apple Developer ID and notarized, so macOS needs Accessibility allowed once more: in System Settings › Privacy & Security › Accessibility, select SmartCut, click −, then click + and choose SmartCut in Applications (switching it off and on isn't enough)."
         ],
         "update" : {
-          "edSignature" : "0cXXv7L6hcHnr86r/kU2sSBDAEGYSrg51HII2CBfm6cPiWPOFpxQeKb9HiAp1GHEWMdYaw0NMTsXo15BWlTgDg==",
-          "length" : 1555846,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0-update.zip"
+          "edSignature" : "fFUppOQXyaiPXQ3f4qO5u5c7RZHJavSUk8JUivUDS2n36ffJc2XhjwOcUNNVN2DXo2HTwMQXtaLG2aNIyzISBA==",
+          "length" : 1633587,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.3.0/SmartCut-1.3.0-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "tlUsKTHjDiuQF8qRJrm6oLeqeeRWy2wf7XzRY3lJg/LmKct0PTwxgLSrdm6dU3ii2G4t2Hbn/2VXCO3s6sCPBg==",
-          "length" : 1562173,
-          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0.zip"
+          "edSignature" : "Qhu8zkmupgsI4Njw1jwN1iHQoIrE0288O94XovNXwSNGS6rZejSlvW6OB7IUq523wJJ1QyBLVOeOiNNqUjwQDg==",
+          "length" : 1638666,
+          "url" : "https://github.com/explainsims/store/releases/download/smartcut-1.3.0/SmartCut-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -1142,7 +1143,7 @@
           "light" : "https://store.explainsims.com/shots/smartcut/5-light.jpg"
         }
       ],
-      "summary" : "Hold ⌘ and a panel lists the front app's keyboard shortcuts, including Google Docs, Sheets, Slides and Gmail in your browser. Tap ⌘ twice for a command bar: run any command, open apps, switch windows and tabs, find files, and work out sums, conversions, rates like 100 km in 2 h, time zones and currency. Find hotkeys that clash too.",
+      "summary" : "Hold ⌘ and a panel lists the front app's keyboard shortcuts, including Google Docs, Sheets, Slides and Gmail in your browser. Tap ⌘ twice for a command bar: run any command, open apps, switch windows and tabs, find files, and work out sums, conversions, rates like 100 km in 2 h, time zones, currency, dates like days until 20 Jan and times like 1h 30m + 2:20. Find hotkeys that clash too.",
       "tagline" : "Hold ⌘ to see every shortcut in the app you're using."
     },
     {
@@ -1618,5 +1619,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-09T14:48:26Z"
+  "updated" : "2026-12-09T15:02:18Z"
 }
