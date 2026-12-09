@@ -1,11 +1,10 @@
-SmartCut 1.2.0
+SmartCut 1.3.0
 Hold ⌘ in any app to see all its keyboard shortcuts. Let go and they're gone.
 
 
 WHAT'S IN THIS FOLDER
 
   • SmartCut.app: the app
-  • Install SmartCut.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -16,16 +15,12 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install SmartCut.command".
+  1. If you already have SmartCut, quit it from its menu-bar icon (right-click,
+     Quit SmartCut). Then drag SmartCut into your Applications folder,
+     replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
-
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install SmartCut.command" into the Terminal window, and press Return.
-
-  2. The installer moves SmartCut into Applications and opens it.
+  2. Open SmartCut from Applications. If macOS says it was downloaded from the
+     Internet, click Open.
 
   3. A welcome window asks for Accessibility access, which SmartCut needs to
      read other apps' menus and notice when you hold ⌘. Click Allow Access…,
@@ -33,23 +28,27 @@ INSTALL
      Accessibility (on macOS 27 this list is called Device Control and Data
      Access). Come back and click Start.
 
-  Prefer to do it by hand? Drag SmartCut into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
-
 
 USING SmartCut
 
   • Hold ⌘ for a second in any app: its shortcuts appear, grouped by menu.
     Click one to run it. Let go of ⌘ and the panel disappears.
 
-  • Tap ⌘ twice, or click the ⌘ icon in the menu bar, to keep the panel
-    open as a command bar. Type, and it finds:
+  • Tap ⌘ twice for the command bar: a search field near the top of the
+    screen (also in the menu-bar icon's menu as Open Command Bar).
+    Hold ⌘ in the bar to see the app's shortcuts; let go to get the bar
+    back. The ⓧ at the end of the field clears it. Clicking the ⌘ icon in
+    the menu bar keeps the shortcuts open instead.
+    Type in the bar, and it finds:
       - the app's own commands first (even ones without a shortcut);
       - an answer to a sum, like 12 × 3.5 + 15%, a conversion, like
         72 f in c or 5 km, a rate, like 100 km in 2 h or 5 min/km in
-        km/h, a time, like 3pm Saigon in London, or money, like
-        100 usd in vnd. Press ↩ to copy it;
+        km/h, a time, like 3pm Saigon in London, money, like
+        100 usd in vnd, a date, like days until 20 Jan, today + 45 days,
+        30 working days from today or week number, or a length of time,
+        like 1h 30m + 2:20 or from 8:40 to 15:10. Press ↩ to copy it.
+        Dates are read day first (20/1 is 20 January). Working days skip
+        weekends but not public holidays;
       - apps, open windows (on every Desktop) and the tabs open in Chrome,
         Edge and Safari;
       - files and folders. If you have Rummage, a last row hands the search
@@ -86,16 +85,18 @@ GOOD TO KNOW
     downloads is the day's exchange rates for money answers (from
     ExchangeRate-API), and nothing about you is sent with that.
 
-  • After installing a newer copy, macOS may need SmartCut turned off and on
-    again in Accessibility settings, because the app isn't signed with a
-    paid Apple Developer ID.
+  • To update: choose Check for Updates… in the menu-bar icon's menu, or
+    put a newer copy in Applications. Your settings stay.
 
-  • To update: unzip a newer copy and run its installer. It replaces the
-    old one and keeps your settings.
+  • Coming from SmartCut 1.2 or earlier? SmartCut is now signed with an
+    Apple Developer ID, so macOS needs Accessibility allowed once more. In
+    System Settings → Privacy & Security → Accessibility, select SmartCut,
+    click −, then click + and choose SmartCut in Applications. Switching it
+    off and on isn't enough. SmartCut's window says so too.
 
   • To uninstall: right-click the menu-bar icon, choose Quit SmartCut, and
     drag SmartCut from Applications to the Trash.
 
-  • SmartCut is free and open source. It isn't from the App Store and isn't
-    notarized by Apple, which is why macOS asks you to confirm it the
-    first time.
+  • SmartCut is free and open source. It isn't from the App Store, but
+    Apple has checked it for harmful software (notarized it). It isn't
+    made by Apple.

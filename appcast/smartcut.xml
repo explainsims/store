@@ -3,14 +3,14 @@
   <channel>
     <title>SmartCut</title>
     <item>
-      <title>SmartCut 1.2.0</title>
-      <pubDate>Fri, 04 Dec 2026 16:45:55 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>SmartCut 1.3.0</title>
+      <pubDate>Wed, 09 Dec 2026 15:02:18 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>The command bar works out rates in words: 100 km in 2 h, 50 km/h for 3 h, 150 km at 50 km/h, $500 per 40 h. Paces and speeds (5 min/km in km/h) and fuel use (8 L/100 km in mpg) convert both ways.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.2.0/SmartCut-1.2.0-update.zip" length="1555846" type="application/octet-stream" sparkle:edSignature="0cXXv7L6hcHnr86r/kU2sSBDAEGYSrg51HII2CBfm6cPiWPOFpxQeKb9HiAp1GHEWMdYaw0NMTsXo15BWlTgDg=="/>
+      <description><![CDATA[<ul><li>Date and time sums in the command bar: days until 20 Jan, 30 working days from today, what day is 25 Dec 2027, week number, 1h 30m + 2:20, from 8:40 to 15:10. Double-tap ⌘ now opens the command bar on its own, with examples to try and a button to clear it; hold ⌘ in it to see the app's shortcuts. SmartCut is now signed with an Apple Developer ID and notarized, so macOS needs Accessibility allowed once more: in System Settings › Privacy &amp; Security › Accessibility, select SmartCut, click −, then click + and choose SmartCut in Applications (switching it off and on isn't enough).</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/smartcut-1.3.0/SmartCut-1.3.0-update.zip" length="1633587" type="application/octet-stream" sparkle:edSignature="fFUppOQXyaiPXQ3f4qO5u5c7RZHJavSUk8JUivUDS2n36ffJc2XhjwOcUNNVN2DXo2HTwMQXtaLG2aNIyzISBA=="/>
     </item>
   </channel>
 </rss>
