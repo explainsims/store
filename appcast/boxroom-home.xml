@@ -3,14 +3,14 @@
   <channel>
     <title>KViewer</title>
     <item>
-      <title>KViewer 2.0.3</title>
-      <pubDate>Thu, 10 Dec 2026 00:54:05 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <title>KViewer 2.0.4</title>
+      <pubDate>Thu, 10 Dec 2026 01:29:27 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball 3.0.2 builds Live from provider listings and opens the live menus for The Crew, The Loop and Mad Titan directly.</li><li>Signed with Developer ID and notarized by Apple.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.3/KViewer-2.0.3-update.zip" length="6516845" type="application/octet-stream" sparkle:edSignature="j+Ns57HU3lIQYmjf1tkpa8uf0E5rx1l6nxtzLO+QFZNAYaC/cBire8D/Arqbdvz2PJ5dMiWWzVr1qImCip+KBA=="/>
+      <description><![CDATA[<ul><li>Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.</li><li>Browse providers is now last, and the Mad Titan Live Sports menu link is fixed.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4-update.zip" length="6520570" type="application/octet-stream" sparkle:edSignature="Gns+sa34ewXgxTnASRpwp66BzFOoMqW08Muh5PDnwQ6fs29fHs3qnKuLqONKFwMwUAGmCL/rJD7mntkDw8K9Cg=="/>
     </item>
   </channel>
 </rss>
