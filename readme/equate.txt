@@ -1,4 +1,4 @@
-Equate 1.1.0
+Equate 1.1.1
 Snip an equation anywhere on your screen and paste it as LaTeX, as a real
 equation in Word or Google Docs, as plain text or as a picture. Equate reads
 it on your Mac: no account, no limit, nothing is uploaded.
@@ -7,7 +7,6 @@ it on your Mac: no account, no limit, nothing is uploaded.
 WHAT'S IN THIS FOLDER
 
   • Equate.app: the app
-  • Install Equate.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -18,20 +17,12 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install Equate.command".
+  1. If you already have Equate, quit it: click its icon in the menu bar
+     → Quit Equate. Then drag Equate into your Applications folder,
+     replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
-
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Equate.command" into the Terminal window, and press Return.
-
-  2. The installer moves Equate into Applications and opens it.
-
-  Prefer to do it by hand? Drag Equate into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  2. Open Equate from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
 
 
 USING Equate
@@ -74,6 +65,11 @@ USING Equate
   Permission: the first snip asks for Screen Recording. Turn on Equate in
   System Settings → Privacy & Security → Screen & System Audio Recording,
   then snip again (macOS may ask you to reopen Equate).
+
+  Had Equate before 1.1.1? It is now signed differently, so macOS asks
+  once more. If Equate is already in that list, select it and click −,
+  then click + and choose Equate in Applications. Switching it off and on
+  isn't enough.
 
   On macOS 27 with Apple Intelligence on, Apple's own reader gives a
   second opinion. Equate works without it.
