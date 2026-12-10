@@ -693,26 +693,27 @@
       "needs" : "An Apple Silicon Mac on macOS 14 or later, write access to Applications, and an internet connection for downloads.",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
       "release" : {
-        "build" : "4",
+        "build" : "7",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-03T16:38:50Z",
+        "date" : "2026-12-10T00:39:17Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "Fresh Kodi setups omit the standalone Trakt add-on.",
-          "New community add-on setups skip The Crew’s startup announcements."
+          "Play Ball 3.0.1 is included. Use Update Play Ball to update the add-on in your existing Kodi setup.",
+          "KViewer is now signed with Developer ID and notarized by Apple."
         ],
         "update" : {
-          "edSignature" : "/tHWz0RHM0kZOa2RkBoF/OZrJRxLEjnJ4avC+zrIit9nYl0nxVDaZVtJG/Hw8PSTzxxbRAYQByttWCC4r9hNBw==",
-          "length" : 6568525,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1-update.zip"
+          "edSignature" : "hTPQki538vEaut+rqSy0fmBXHgQumzz/cG7qI1NVK+qhBBfInk1T25NqFFE9JHyWYl0C0YeXGLSYfwsATGDcBg==",
+          "length" : 6516924,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.2/KViewer-2.0.2-update.zip"
         },
-        "version" : "2.0.1",
+        "version" : "2.0.2",
         "zip" : {
-          "edSignature" : "ImQMhqjQfa9RghWHX5Wtea0p7CEdR3dBZv8iqth6nUVtHGSoHgLvBNCtYekVp5c/nFQgXtSC2WDNitryQGvlBQ==",
-          "length" : 6573566,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.1/KViewer-2.0.1.zip"
+          "edSignature" : "cAUn0rNtPL4VLy5p/gM/36vUEyLaTH5gC2bPz7m5HJ9QEGjeR6c0aynmYB10h55MlcQm5s2WqMspNBLjVIweCQ==",
+          "length" : 6520673,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.2/KViewer-2.0.2.zip"
         }
       },
       "screenshots" : [
@@ -1630,5 +1631,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-09T17:03:21Z"
+  "updated" : "2026-12-10T00:39:17Z"
 }
