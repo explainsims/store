@@ -1,4 +1,4 @@
-Boxroom 1.3.9
+Boxroom 1.3.10
 Boxroom sets up an Android TV box (a Xiaomi Mi Box, a Google TV box, an Android
 TV) from your Mac: it turns off the ads and tracking, keeps the apps you use, and
 gives the box a clean Home screen, with Kodi and free world TV if you want them.
@@ -7,7 +7,7 @@ gives the box a clean Home screen, with Kodi and free world TV if you want them.
 WHAT'S IN THIS FOLDER
 
   • Boxroom.app: the app
-  • Install Boxroom.command: installs it (run this)
+  • Kodi Guide.pdf: the Kodi setup guide
   • Read Me.txt: this file
 
 
@@ -19,20 +19,10 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install Boxroom.command".
-
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
-
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Boxroom.command" into the Terminal window, and press Return.
-
-  2. The installer moves Boxroom into Applications and opens it.
-
-  Prefer to do it by hand? Drag Boxroom into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  1. Quit Boxroom if it's running.
+  2. Drag Boxroom.app into Applications and replace the previous copy when Finder asks.
+  3. Open Boxroom from Applications. If macOS asks about opening an app downloaded
+     from the internet, click Open.
 
 
 USING Boxroom
@@ -42,7 +32,7 @@ USING Boxroom
 
   The first time, Boxroom downloads Google's Android tools (about 15 MB),
   which is how a Mac talks to a TV box. macOS also asks to let it find
-  devices on your network: click Allow.
+  devices on your network. Click Allow if prompted, including after updating.
 
   Click Set Up a Box. It walks you through four steps:
 
@@ -93,11 +83,9 @@ GOOD TO KNOW
     you installed yourself and choose to remove are uninstalled, with a copy
     kept on this Mac.
 
-  • To update: unzip a newer copy and run its installer. It replaces the
-    old one and keeps your boxes.
+  • To update: choose Check for Updates in Boxroom, or drag the newer app into
+    Applications and replace the old copy. Your saved boxes carry over.
 
   • To uninstall: quit Boxroom and drag it from Applications to the Trash.
 
-  • Boxroom is free and open source. It isn't from the App Store and isn't
-    notarized by Apple, which is why macOS asks you to confirm it the
-    first time.
+  • Boxroom is free, open source and notarized by Apple.
