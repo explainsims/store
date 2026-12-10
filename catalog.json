@@ -1292,7 +1292,7 @@
       "bundleID" : "com.lennoxmeldrum.strobe",
       "icon" : "https://store.explainsims.com/icons/strobe.png",
       "id" : "strobe",
-      "internet" : "Only for Google Drive, if you sign in, and for update checks",
+      "internet" : "Only for update checks on the Mac; no account, and nothing you make leaves your device",
       "kind" : "tools",
       "licence" : "MIT",
       "name" : "Strobe",
@@ -1300,26 +1300,26 @@
       "privacyURL" : "https://store.explainsims.com/privacy/strobe.txt",
       "readmeURL" : "https://store.explainsims.com/readme/strobe.txt",
       "release" : {
-        "build" : "26",
+        "build" : "30",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T03:44:00Z",
+        "date" : "2026-12-10T08:56:29Z",
         "minimumSystemVersion" : "14.0",
         "notarized" : true,
         "notes" : [
-          "Rotation: track dots turning round a centre for angles, ω, α, rω and centripetal acceleration; Compare Dots gives ω for a whole rigid body; rolling (v = Rω), tilted circles filmed from the side, and a warning when it spins too fast for the video. Click any panel, the video too, to bring it to the front. Now notarized by Apple: macOS asks once more before Bluetooth and Photos."
+          "Google sign-in is gone, so Strobe needs no account anywhere: projects open and save like any other file, and nothing you make leaves your device. To keep projects in Google Drive, use Google Drive for desktop (its folder appears in Open and Save). Projects saved to Drive by earlier versions still open."
         ],
         "update" : {
-          "edSignature" : "hTmMGduqoRStbErruJrjOhYCTt6X7z0SN0Rt4ACBTBlVkfbscPp8HorTn4AVce692k5v4IMYRagwtoaXoIqrDw==",
-          "length" : 3431781,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.2.0/Strobe-1.2.0-update.zip"
+          "edSignature" : "wMtwHQ18E0KJ2LsCZpcKwzYjHFZ6AfnzvWmTPa54hMTbpvEvHogvHlGAldfN6YTAAKVq4Ufs9hYY8ZVl2LX0AA==",
+          "length" : 3268495,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.3.0/Strobe-1.3.0-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "UIE4QfhNifYlFyUFvQ01X/BZBPc1bGErtvIO7htfsEzONwiGhwE125OlxgO7D1YhUotF85/BBLZjLI7RKTQADQ==",
-          "length" : 6358367,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.2.0/Strobe-1.2.0.zip"
+          "edSignature" : "yNvKw4fdNGPQ0rYrHnU2MdCZdlGY2V3gvhNZo1QTYBzgafuzxGa2SiACVlb5K6MJzuBXUeT4ziWYtVyoF2qACA==",
+          "length" : 6117763,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.3.0/Strobe-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -1342,13 +1342,9 @@
         {
           "dark" : "https://store.explainsims.com/shots/strobe/5-dark.jpg",
           "light" : "https://store.explainsims.com/shots/strobe/5-light.jpg"
-        },
-        {
-          "dark" : "https://store.explainsims.com/shots/strobe/6-dark.jpg",
-          "light" : "https://store.explainsims.com/shots/strobe/6-light.jpg"
         }
       ],
-      "summary" : "Open a video of something moving, set the scale and the axes, and click the object on each frame, or draw a box round it and let Strobe track it. You get position, velocity and acceleration in a table and on graphs, with fits, uncertainties and max/min gradient lines, energy and momentum for collisions, and a strobe-picture worksheet with an answer key. Sensor experiments collect data from Vernier Go Direct sensors over Bluetooth or USB: time-based runs with a trigger, events with typed values such as masses or volumes, and photogate timing, with integrals, statistics, tangents and fits. Projects are .strobe files, kept on your Mac or in your Google Drive.",
+      "summary" : "Open a video of something moving, set the scale and the axes, and click the object on each frame, or draw a box round it and let Strobe track it. You get position, velocity and acceleration in a table and on graphs, with fits, uncertainties and max/min gradient lines, energy and momentum for collisions, and a strobe-picture worksheet with an answer key. Sensor experiments collect data from Vernier Go Direct sensors over Bluetooth or USB: time-based runs with a trigger, events with typed values such as masses or volumes, and photogate timing, with integrals, statistics, tangents and fits. Projects are .strobe files you open and save like any other file. No account or sign-in.",
       "tagline" : "Track motion in video or collect Vernier sensor data, then graph and fit it."
     },
     {
@@ -1644,5 +1640,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T05:01:09Z"
+  "updated" : "2026-12-10T08:56:29Z"
 }
