@@ -695,27 +695,27 @@
       "needs" : "An Apple Silicon Mac on macOS 14 or later, write access to Applications, and an internet connection for downloads.",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
       "release" : {
-        "build" : "8",
+        "build" : "9",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T00:54:05Z",
+        "date" : "2026-12-10T01:29:27Z",
         "minimumSystemVersion" : "14.0",
         "notarized" : true,
         "notes" : [
-          "Play Ball 3.0.2 builds Live from provider listings and opens the live menus for The Crew, The Loop and Mad Titan directly.",
-          "Signed with Developer ID and notarized by Apple."
+          "Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.",
+          "Browse providers is now last, and the Mad Titan Live Sports menu link is fixed."
         ],
         "update" : {
-          "edSignature" : "j+Ns57HU3lIQYmjf1tkpa8uf0E5rx1l6nxtzLO+QFZNAYaC/cBire8D/Arqbdvz2PJ5dMiWWzVr1qImCip+KBA==",
-          "length" : 6516845,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.3/KViewer-2.0.3-update.zip"
+          "edSignature" : "Gns+sa34ewXgxTnASRpwp66BzFOoMqW08Muh5PDnwQ6fs29fHs3qnKuLqONKFwMwUAGmCL/rJD7mntkDw8K9Cg==",
+          "length" : 6520570,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4-update.zip"
         },
-        "version" : "2.0.3",
+        "version" : "2.0.4",
         "zip" : {
-          "edSignature" : "txpV/AP1UEYA2derALGPArf9kHYCr1MWvt2GJXCu4j5rZEm/HbPmYxnym/tjTtZSPA3oVdjPkzI7FscBzR3dBg==",
-          "length" : 6520595,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.3/KViewer-2.0.3.zip"
+          "edSignature" : "k4IN4FsPWvfOm6j+KX+5kEccK1JwGruDGPgrgm45vqUmLubtDZ+leGijXAFc1cdgNmhQZaTGMIICv+O5jpifAQ==",
+          "length" : 6524320,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4.zip"
         }
       },
       "screenshots" : [
@@ -1633,5 +1633,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T01:29:08Z"
+  "updated" : "2026-12-10T01:29:27Z"
 }
