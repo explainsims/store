@@ -510,26 +510,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "28",
+        "build" : "31",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T02:45:09Z",
+        "date" : "2026-12-10T03:22:50Z",
         "minimumSystemVersion" : "14.0",
         "notarized" : true,
         "notes" : [
-          "Parts: click Parts… beside Download and the video plays before anything is downloaded. Press I where a part starts and O where it ends, as many parts as you like (they can overlap), or use the chapters or lines from the transcript. Haul downloads only what the parts cover and saves each one as a video, an MP3 or a GIF, in a folder beside your downloads. Already downloaded something? Click the scissors to take more parts from it, or from one of its parts. In Chrome or Edge, ⌃⇧I and ⌃⇧O mark parts as a video plays. Haul is now signed by its developer and checked by Apple, so macOS may ask once more whether it can save into your Downloads folder or iCloud Drive, and whether it can add downloads to Music or TV: click Allow."
+          "Fixes Parts when the whole video was already in your downloads folder under the same name: Haul cut that file instead of the part you chose (you got the start of the video) and then deleted it. The part is now always downloaded into Haul's own folder, and Haul never deletes anything of yours. If you lost a video this way, download it again."
         ],
         "update" : {
-          "edSignature" : "cyNDQmB3ejMfbETfEjkHhJSz9XUg1UAgC24ugQLkw+f7FPbvd3J/97Nklf9NUCsr3MTCL8pg7SrfXU9SvGqmBw==",
-          "length" : 28883189,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.0/Haul-1.3.0-update.zip"
+          "edSignature" : "YLLqzdX9Pl2hqOoULCJdAbm2ltNmiYwE/AW3Qcz9IB43zmLGY/TtqsybFhkfH16LO8Vi6mUkUPEkpzrl9W5aBQ==",
+          "length" : 28884719,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.1/Haul-1.3.1-update.zip"
         },
-        "version" : "1.3.0",
+        "version" : "1.3.1",
         "zip" : {
-          "edSignature" : "u1ODxz1ZSUlr/vYpAkSa1vrnVv4HGZWUDb/oqUYCgfeRBO84gDxlUvkPLBt+l7/Y0xWO2s50fgdTbP9kw6U+Cw==",
-          "length" : 28888853,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.0/Haul-1.3.0.zip"
+          "edSignature" : "KqkkLzZteHRtMbY3F+rlxdLpH4/NGU3oPELD5sZXwwSsROICn8mN4drrN81GpK3mZ5aqphY7T6Z9v026Cpz+Dg==",
+          "length" : 28890382,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.1/Haul-1.3.1.zip"
         }
       },
       "screenshots" : [
@@ -1635,5 +1635,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T02:45:09Z"
+  "updated" : "2026-12-10T03:22:50Z"
 }
