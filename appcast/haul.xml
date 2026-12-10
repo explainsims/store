@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.3.1</title>
-      <pubDate>Thu, 10 Dec 2026 03:22:50 +0000</pubDate>
-      <sparkle:version>31</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+      <title>Haul 1.4.0</title>
+      <pubDate>Thu, 10 Dec 2026 05:01:09 +0000</pubDate>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Fixes Parts when the whole video was already in your downloads folder under the same name: Haul cut that file instead of the part you chose (you got the start of the video) and then deleted it. The part is now always downloaded into Haul's own folder, and Haul never deletes anything of yours. If you lost a video this way, download it again.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.3.1/Haul-1.3.1-update.zip" length="28884719" type="application/octet-stream" sparkle:edSignature="YLLqzdX9Pl2hqOoULCJdAbm2ltNmiYwE/AW3Qcz9IB43zmLGY/TtqsybFhkfH16LO8Vi6mUkUPEkpzrl9W5aBQ=="/>
+      <description><![CDATA[<ul><li>Record Live: record a live stream from its link, from the stream on its page (the Chrome/Edge extension now spots streams), or from the screen with only the browser's sound. Start at a time, stop when it ends, at a time or when the picture stands still, hour-long files. Also fixes live links on sites other than YouTube.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.4.0/Haul-1.4.0-update.zip" length="29282484" type="application/octet-stream" sparkle:edSignature="RTZMzLmhF/4GiIT3jiTf8GHJISj0fswCI3ZvA0WwJvSKYAW9nLhhty8eg/uKfDURQ5jVhr1eQYWtCjlocvKhCA=="/>
     </item>
   </channel>
 </rss>
