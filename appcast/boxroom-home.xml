@@ -3,14 +3,14 @@
   <channel>
     <title>KViewer</title>
     <item>
-      <title>KViewer 2.0.2</title>
-      <pubDate>Thu, 10 Dec 2026 00:39:17 +0000</pubDate>
-      <sparkle:version>7</sparkle:version>
-      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <title>KViewer 2.0.3</title>
+      <pubDate>Thu, 10 Dec 2026 00:54:05 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball 3.0.1 is included. Use Update Play Ball to update the add-on in your existing Kodi setup.</li><li>KViewer is now signed with Developer ID and notarized by Apple.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.2/KViewer-2.0.2-update.zip" length="6516924" type="application/octet-stream" sparkle:edSignature="hTPQki538vEaut+rqSy0fmBXHgQumzz/cG7qI1NVK+qhBBfInk1T25NqFFE9JHyWYl0C0YeXGLSYfwsATGDcBg=="/>
+      <description><![CDATA[<ul><li>Play Ball 3.0.2 builds Live from provider listings and opens the live menus for The Crew, The Loop and Mad Titan directly.</li><li>Signed with Developer ID and notarized by Apple.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.3/KViewer-2.0.3-update.zip" length="6516845" type="application/octet-stream" sparkle:edSignature="j+Ns57HU3lIQYmjf1tkpa8uf0E5rx1l6nxtzLO+QFZNAYaC/cBire8D/Arqbdvz2PJ5dMiWWzVr1qImCip+KBA=="/>
     </item>
   </channel>
 </rss>
