@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.3.0</title>
-      <pubDate>Thu, 10 Dec 2026 02:45:09 +0000</pubDate>
-      <sparkle:version>28</sparkle:version>
-      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <title>Haul 1.3.1</title>
+      <pubDate>Thu, 10 Dec 2026 03:22:50 +0000</pubDate>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Parts: click Parts… beside Download and the video plays before anything is downloaded. Press I where a part starts and O where it ends, as many parts as you like (they can overlap), or use the chapters or lines from the transcript. Haul downloads only what the parts cover and saves each one as a video, an MP3 or a GIF, in a folder beside your downloads. Already downloaded something? Click the scissors to take more parts from it, or from one of its parts. In Chrome or Edge, ⌃⇧I and ⌃⇧O mark parts as a video plays. Haul is now signed by its developer and checked by Apple, so macOS may ask once more whether it can save into your Downloads folder or iCloud Drive, and whether it can add downloads to Music or TV: click Allow.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.3.0/Haul-1.3.0-update.zip" length="28883189" type="application/octet-stream" sparkle:edSignature="cyNDQmB3ejMfbETfEjkHhJSz9XUg1UAgC24ugQLkw+f7FPbvd3J/97Nklf9NUCsr3MTCL8pg7SrfXU9SvGqmBw=="/>
+      <description><![CDATA[<ul><li>Fixes Parts when the whole video was already in your downloads folder under the same name: Haul cut that file instead of the part you chose (you got the start of the video) and then deleted it. The part is now always downloaded into Haul's own folder, and Haul never deletes anything of yours. If you lost a video this way, download it again.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.3.1/Haul-1.3.1-update.zip" length="28884719" type="application/octet-stream" sparkle:edSignature="YLLqzdX9Pl2hqOoULCJdAbm2ltNmiYwE/AW3Qcz9IB43zmLGY/TtqsybFhkfH16LO8Vi6mUkUPEkpzrl9W5aBQ=="/>
     </item>
   </channel>
 </rss>
