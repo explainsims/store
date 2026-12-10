@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.10</title>
-      <pubDate>Thu, 10 Dec 2026 00:53:43 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.3.10</sparkle:shortVersionString>
+      <title>Boxroom 1.3.11</title>
+      <pubDate>Thu, 10 Dec 2026 01:29:08 +0000</pubDate>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>1.3.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball 3.0.2 builds Live from provider listings and opens the live menus for The Crew, The Loop and Mad Titan directly.</li><li>Signed with Developer ID and notarized by Apple.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.10/Boxroom-1.3.10-update.zip" length="13182232" type="application/octet-stream" sparkle:edSignature="gCvGW5bIiSKRI3J4y7iMlcbnai/2WT5G3MZJoESV1HScAoaF4eZMtT45o7aDxNtpvVTt4l+eUbfb6Zyu8MydBw=="/>
+      <description><![CDATA[<ul><li>Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.</li><li>Browse providers is now last, and the Mad Titan Live Sports menu link is fixed.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.11/Boxroom-1.3.11-update.zip" length="13185604" type="application/octet-stream" sparkle:edSignature="NIt8DfhHF3R8s0NMBQx0csyqjCueSxMovUtR9SgCKHzWvHJqzi9sGAY13I+tU91R3qYxfHehsPY6M2T0H9FJBA=="/>
     </item>
   </channel>
 </rss>
