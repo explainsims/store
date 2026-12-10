@@ -1,4 +1,4 @@
-Haul 1.3.1
+Haul 1.4.0
 Save video and audio from YouTube and well over a thousand other sites.
 Paste or drop a link, and Haul downloads it in the quality you like as
 a file that plays in QuickTime, Keynote, PowerPoint and on iPhones.
@@ -76,6 +76,26 @@ PARTS: JUST THE BITS YOU WANT
     File… (⇧⌘P) works on any video on your Mac.
   • In Chrome or Edge, press ⌃⇧I and ⌃⇧O as a video plays to mark parts,
     then click Haul's button and Send to Haul.
+
+
+RECORD LIVE: A STREAM AS IT HAPPENS
+
+  • Paste the link to a live stream, or to the page that plays it, and
+    click Record Live (or ⇧⌘R). Haul tries three ways in turn and shows
+    how far it got:
+      1. the link itself, for sites Haul's engine knows;
+      2. the stream on the page, as Chrome or Edge saw it (with the
+         extension) or as Haul's own browser finds it;
+      3. if neither works, it offers to record the screen.
+  • Record now or at a time. It stops when the stream ends, at a time you
+    choose, or when you click Stop. It can save hour-long files.
+  • In Chrome or Edge, Haul's button shows a red number when a page plays
+    a stream. Click it and choose Record in Haul.
+  • Record the Screen (⌥⇧⌘R) records just the video in a browser window,
+    with only that browser's sound, even with other windows over it.
+    macOS asks once to allow Screen & System Audio Recording. Pause and
+    Stop are in a small bar at the top of the screen. Protected video
+    (Netflix and the like) records as a black picture.
 
 
 PLAYING
