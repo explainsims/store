@@ -510,28 +510,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional)",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "24",
+        "build" : "28",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-05T07:11:23Z",
+        "date" : "2026-12-10T02:45:09Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A player: double-click a finished download and it plays in Haul, with captions and the words beside the video as a transcript you can search, click and copy. It carries on where you left off, and has chapters, speed, Picture in Picture and Show on a TV.",
-          "Get Captions now works when the site has none: Haul makes captions from the speech on your Mac (English and 24 European languages on any Mac; Tiếng Việt, 한국어, 中文, 日本語 and more on macOS 26). About 600 MB is downloaded the first time. For Class's Get Captions does the same.",
-          "Captions can have a second line in another language, and Save Captions Beside the Video gives IINA and VLC an .srt file.",
-          "Open With › Haul in the Finder plays any video or audio file. MKV and WebM play from a temporary copy; your file isn't changed."
+          "Parts: click Parts… beside Download and the video plays before anything is downloaded. Press I where a part starts and O where it ends, as many parts as you like (they can overlap), or use the chapters or lines from the transcript. Haul downloads only what the parts cover and saves each one as a video, an MP3 or a GIF, in a folder beside your downloads. Already downloaded something? Click the scissors to take more parts from it, or from one of its parts. In Chrome or Edge, ⌃⇧I and ⌃⇧O mark parts as a video plays. Haul is now signed by its developer and checked by Apple, so macOS may ask once more whether it can save into your Downloads folder or iCloud Drive, and whether it can add downloads to Music or TV: click Allow."
         ],
         "update" : {
-          "edSignature" : "PmUZbJeNxcFCxVbLU9EI4K2xOYfgcmX3KyEjEJ4o7usGZtuoUE9+9/2HWUQAFIqvGnzCtKIpcJ+CJC/6xKmbBQ==",
-          "length" : 28655355,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.2.0/Haul-1.2.0-update.zip"
+          "edSignature" : "cyNDQmB3ejMfbETfEjkHhJSz9XUg1UAgC24ugQLkw+f7FPbvd3J/97Nklf9NUCsr3MTCL8pg7SrfXU9SvGqmBw==",
+          "length" : 28883189,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.0/Haul-1.3.0-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "VCntLBW91I9P1SJ81mTEokXwLNTG9qbTnnhuWo981zMYjqwQgfGdIKUcBGDuXFgBqojozFgkNv9vitapZSvuCQ==",
-          "length" : 28662062,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.2.0/Haul-1.2.0.zip"
+          "edSignature" : "u1ODxz1ZSUlr/vYpAkSa1vrnVv4HGZWUDb/oqUYCgfeRBO84gDxlUvkPLBt+l7/Y0xWO2s50fgdTbP9kw6U+Cw==",
+          "length" : 28888853,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.3.0/Haul-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -574,9 +572,13 @@
         {
           "dark" : "https://store.explainsims.com/shots/haul/10-dark.jpg",
           "light" : "https://store.explainsims.com/shots/haul/10-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/haul/11-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/haul/11-light.jpg"
         }
       ],
-      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Cut out just the part you need, save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.2: a player. Downloads, and any video you open with Haul from the Finder, play with captions and the words beside the video as a transcript you can search, click and copy. When a video has no captions, Haul makes them from the speech on your Mac. For Class, for teachers: trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
+      "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.3: Parts. Click Parts… and the video plays before anything is downloaded: press I where a part starts and O where it ends, as many parts as you like, overlapping if you like, or use its chapters or pick lines from its transcript. Haul downloads only what the parts cover and saves each as a video, an MP3 or a GIF. Already downloaded it? Take more parts from the file, or from a part. Also in 1.2 and later: a player. Downloads, and any video you open with Haul from the Finder, play with captions and the words beside the video as a transcript you can search, click and copy. When a video has no captions, Haul makes them from the speech on your Mac. For Class, for teachers: trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
       "tagline" : "Save video and audio from YouTube and 1,800 other sites."
     },
     {
@@ -1633,5 +1635,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T01:29:27Z"
+  "updated" : "2026-12-10T02:45:09Z"
 }
