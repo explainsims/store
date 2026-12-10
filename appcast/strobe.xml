@@ -3,14 +3,14 @@
   <channel>
     <title>Strobe</title>
     <item>
-      <title>Strobe 1.1.1</title>
-      <pubDate>Fri, 04 Dec 2026 15:34:17 +0000</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <title>Strobe 1.2.0</title>
+      <pubDate>Thu, 10 Dec 2026 03:44:00 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/strobe-1.1.1/Strobe-1.1.1-update.zip" length="3142960" type="application/octet-stream" sparkle:edSignature="s4Xr+mR8w45xkcPv+mJ9Bu73Vszb4bLF9Hi9OdhF0/gA7zkif7CJXih/fBvK2/7Kz77Y80egodNIEBfywVJlDA=="/>
+      <description><![CDATA[<ul><li>Rotation: track dots turning round a centre for angles, ω, α, rω and centripetal acceleration; Compare Dots gives ω for a whole rigid body; rolling (v = Rω), tilted circles filmed from the side, and a warning when it spins too fast for the video. Click any panel, the video too, to bring it to the front. Now notarized by Apple: macOS asks once more before Bluetooth and Photos.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/strobe-1.2.0/Strobe-1.2.0-update.zip" length="3431781" type="application/octet-stream" sparkle:edSignature="hTmMGduqoRStbErruJrjOhYCTt6X7z0SN0Rt4ACBTBlVkfbscPp8HorTn4AVce692k5v4IMYRagwtoaXoIqrDw=="/>
     </item>
   </channel>
 </rss>

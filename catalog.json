@@ -1292,25 +1292,26 @@
       "privacyURL" : "https://store.explainsims.com/privacy/strobe.txt",
       "readmeURL" : "https://store.explainsims.com/readme/strobe.txt",
       "release" : {
-        "build" : "20",
+        "build" : "26",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:34:17Z",
+        "date" : "2026-12-10T03:44:00Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Rotation: track dots turning round a centre for angles, ω, α, rω and centripetal acceleration; Compare Dots gives ω for a whole rigid body; rolling (v = Rω), tilted circles filmed from the side, and a warning when it spins too fast for the video. Click any panel, the video too, to bring it to the front. Now notarized by Apple: macOS asks once more before Bluetooth and Photos."
         ],
         "update" : {
-          "edSignature" : "s4Xr+mR8w45xkcPv+mJ9Bu73Vszb4bLF9Hi9OdhF0/gA7zkif7CJXih/fBvK2/7Kz77Y80egodNIEBfywVJlDA==",
-          "length" : 3142960,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.1/Strobe-1.1.1-update.zip"
+          "edSignature" : "hTmMGduqoRStbErruJrjOhYCTt6X7z0SN0Rt4ACBTBlVkfbscPp8HorTn4AVce692k5v4IMYRagwtoaXoIqrDw==",
+          "length" : 3431781,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.2.0/Strobe-1.2.0-update.zip"
         },
-        "version" : "1.1.1",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "uvngeWxGXbC9LVmZHWgofpN4MDOwsi2f4zggxujhxhnaZXMRbN/sghDIp0QxdfqfZCeM12bmKzD2tZ3afhvsCQ==",
-          "length" : 5413735,
-          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.1.1/Strobe-1.1.1.zip"
+          "edSignature" : "UIE4QfhNifYlFyUFvQ01X/BZBPc1bGErtvIO7htfsEzONwiGhwE125OlxgO7D1YhUotF85/BBLZjLI7RKTQADQ==",
+          "length" : 6358367,
+          "url" : "https://github.com/explainsims/store/releases/download/strobe-1.2.0/Strobe-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1635,5 +1636,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T03:22:50Z"
+  "updated" : "2026-12-10T03:44:00Z"
 }
