@@ -1,16 +1,16 @@
-Strobe 1.1.1
+Strobe 1.2.0
 Motion analysis for physics labs, from video and from Vernier Go Direct
 sensors. Open a video of something moving, set the scale and the axes,
 click the object on each frame (or let Strobe track it), and get position,
 velocity and acceleration as a table and graphs, with fits, uncertainties
-and a strobe picture for worksheets. Or start a sensor experiment and
-collect from Go Direct sensors over Bluetooth or USB.
+and a strobe picture for worksheets. Track things turning round a centre
+for angles, ω, α and rω. Or start a sensor experiment and collect from Go
+Direct sensors over Bluetooth or USB.
 
 
 WHAT'S IN THIS FOLDER
 
   • Strobe.app: the app
-  • Install Strobe.command: installs it (run this)
   • Read Me.txt: this file
 
 
@@ -22,20 +22,15 @@ BEFORE YOU START
 
 INSTALL
 
-  1. Double-click "Install Strobe.command".
+  1. If you already have Strobe, quit it. Then drag Strobe into your
+     Applications folder, replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
+  2. Open Strobe from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
 
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install Strobe.command" into the Terminal window, and press Return.
-
-  2. The installer moves Strobe into Applications and opens it.
-
-  Prefer to do it by hand? Drag Strobe into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  Since 1.2, Strobe is signed with a new certificate and checked by Apple,
+  so macOS asks once more before it uses Bluetooth (Go Direct sensors) or
+  your Photos library. Click Allow, as before.
 
 
 USING Strobe
@@ -56,7 +51,7 @@ USING Strobe
 
   • Everything is a floating panel, the video too: drag one by its title
     bar, resize it from its corner, and show or hide panels in the View
-    menu. Auto Arrange (Option-Command-A, or the button beside the panels
+    menu. Click any panel, the video too, to bring it to the front. Auto Arrange (Option-Command-A, or the button beside the panels
     menu) puts each one in a recommended place and keeps them tidy as the
     window changes size, until you move one yourself. Tab hides all the
     panels so the video fills the window.
@@ -74,6 +69,38 @@ USING Strobe
     Strobe only sees the files it saves and the ones you pick.
 
   • Opening from Photos asks for access to your Photos library.
+
+
+ROTATION (NEW IN 1.2)
+
+  • Track the dots that turn (people in a human chain, a mark on a wheel, a
+    fan blade), then choose the Centre tool (C) and click the middle of the
+    rotation. The Rotation panel opens.
+  • The centre can be a fixed point, follow a tracked object (the person
+    in the middle, a rolling wheel's axle), or be fitted to a dot's path
+    when the axle can't be seen. Drag the end of the θ = 0 line to turn it;
+    choose which way is positive and degrees, radians or turns.
+  • Each dot gets r, θ (it keeps counting past 360°), turns, arc length, ω,
+    α, the period, rpm, vₜ = rω, vᵣ and a꜀ = ω²r, in the table (the Rotation
+    button), the graphs and formulas. The Inspector checks rω against the
+    speed it measures.
+  • Compare Dots (Track menu): one point per dot. For a rigid body vₜ
+    against r is a straight line through 0, and its gradient is ω, with
+    error bars and max/min gradients. Drag across a graph against time to
+    choose the range each dot is averaged over.
+  • A known radius can set the scale ("the mark is 8.5 cm from the axle").
+    "It rolls along a surface" checks v = Rω for a rolling wheel.
+  • Tilted Circle: filmed from the side, a circle looks like an ellipse.
+    Strobe fits the ellipse (or uses points you click, or the camera's
+    angle) and puts it back as if filmed from above. Up close, click the
+    four corners of a known rectangle on the ground for perspective too.
+  • Turning too far between frames (over 120°) shows a warning: film at
+    240 fps, track every frame, or tell Strobe how many turns it missed
+    and which way it turns.
+  • Spokes, the angle swept, an ω arrow, circles and arrows for vₜ and a꜀
+    can be drawn on the video, the strobe picture and exported movies.
+  • Try the samples: Human chain, from the side, Wheel down a ramp and
+    Fidget spinner.
 
 
 SENSOR EXPERIMENTS (NEW IN 1.1)
@@ -103,13 +130,13 @@ SENSOR EXPERIMENTS (NEW IN 1.1)
 
 GOOD TO KNOW
 
-  • To update: Strobe → Check for Updates…, or unzip a newer copy and run
-    its installer. It replaces the old one and keeps your settings.
+  • To update: Strobe → Check for Updates…, or unzip a newer copy and drag
+    it into Applications. It replaces the old one and keeps your settings.
 
   • To uninstall: quit Strobe and drag it from Applications to the Trash.
 
   • Strobe is free and open source (MIT), an open-source alternative to
     video-analysis tools such as Vernier Video Analysis and Tracker, and to
     Vernier Graphical Analysis for Go Direct sensors, and not affiliated
-    with Vernier or Tracker. It isn't from the App Store and isn't notarized
-    by Apple, which is why macOS asks you to confirm it the first time.
+    with Vernier or Tracker. It isn't from the App Store, but Apple has
+    checked it for harmful software (notarized).
