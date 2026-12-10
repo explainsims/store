@@ -3,14 +3,14 @@
   <channel>
     <title>Equate</title>
     <item>
-      <title>Equate 1.1.0</title>
-      <pubDate>Fri, 04 Dec 2026 14:04:30 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <title>Equate 1.1.1</title>
+      <pubDate>Thu, 10 Dec 2026 13:27:37 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Equate is now a small download: 6 MB instead of 273 MB. The first time it opens, it downloads its equation reader once (266 MB) and keeps it. Until it's there, Apple's model reads equations on Macs that have it, and the menu shows how the download is going.</li><li>If the download is interrupted, Equate carries on from where it stopped when the connection comes back.</li><li>Made for Macs with Apple silicon.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0-update.zip" length="5901027" type="application/octet-stream" sparkle:edSignature="w/Qsxu6WJOjA2SfbzykmimIfIrVAUQ97CWKhQT6j2d7Py5kyyBEeSR9Uk5HypfIagZvQ8nUvDRvCsNWcLg8cDA=="/>
+      <description><![CDATA[<ul><li>Equate is now checked by Apple (notarized), so it opens straight after download: no installer and no &quot;Open Anyway&quot;.</li><li>Because it is signed differently, macOS asks for Screen Recording once more. If Equate is already in System Settings › Privacy &amp; Security › Screen &amp; System Audio Recording, select it and click −, then click + and choose Equate in Applications. Switching it off and on isn't enough.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/equate-1.1.1/Equate-1.1.1-update.zip" length="5921580" type="application/octet-stream" sparkle:edSignature="uGOQFf7rg97LmED/CDLG+HanRmSCiCBHVFNQcHKV/bPMQsUpHvvM/tPi75EH3YRYHNs6/xMsr5fUC2c5ILQ8BA=="/>
     </item>
   </channel>
 </rss>

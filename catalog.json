@@ -281,27 +281,27 @@
       "needs" : "An internet connection the first time it opens, to download its equation reader (266 MB; until then Apple's model reads equations on Macs that have it). Screen Recording for snipping. Apple's second opinion needs macOS 27 with Apple Intelligence on; Equate works without it",
       "readmeURL" : "https://store.explainsims.com/readme/equate.txt",
       "release" : {
-        "build" : "12",
+        "build" : "14",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T14:04:30Z",
+        "date" : "2026-12-10T13:27:37Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "Equate is now a small download: 6 MB instead of 273 MB. The first time it opens, it downloads its equation reader once (266 MB) and keeps it. Until it's there, Apple's model reads equations on Macs that have it, and the menu shows how the download is going.",
-          "If the download is interrupted, Equate carries on from where it stopped when the connection comes back.",
-          "Made for Macs with Apple silicon."
+          "Equate is now checked by Apple (notarized), so it opens straight after download: no installer and no \"Open Anyway\".",
+          "Because it is signed differently, macOS asks for Screen Recording once more. If Equate is already in System Settings › Privacy & Security › Screen & System Audio Recording, select it and click −, then click + and choose Equate in Applications. Switching it off and on isn't enough."
         ],
         "update" : {
-          "edSignature" : "w/Qsxu6WJOjA2SfbzykmimIfIrVAUQ97CWKhQT6j2d7Py5kyyBEeSR9Uk5HypfIagZvQ8nUvDRvCsNWcLg8cDA==",
-          "length" : 5901027,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0-update.zip"
+          "edSignature" : "uGOQFf7rg97LmED/CDLG+HanRmSCiCBHVFNQcHKV/bPMQsUpHvvM/tPi75EH3YRYHNs6/xMsr5fUC2c5ILQ8BA==",
+          "length" : 5921580,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.1/Equate-1.1.1-update.zip"
         },
-        "version" : "1.1.0",
+        "version" : "1.1.1",
         "zip" : {
-          "edSignature" : "zeXQJEir7znLRhPwA4IeOAQxRWGPeQ7H/mpoGT2TD6DHaNgthvrDIijPWckhR21JnrLDJQacyY2UEaeHsaFpAA==",
-          "length" : 5907910,
-          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.0/Equate-1.1.0.zip"
+          "edSignature" : "3hLcBUApi5o6GWQis/u82G+Bqgy8OJIYa09/EhwhvzNIHXTTJRxhM4+tzWhFfzRA54n06R73NspQ7mA8r70XCQ==",
+          "length" : 5927020,
+          "url" : "https://github.com/explainsims/store/releases/download/equate-1.1.1/Equate-1.1.1.zip"
         }
       },
       "screenshots" : [
@@ -1641,5 +1641,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T13:27:21Z"
+  "updated" : "2026-12-10T13:27:37Z"
 }
