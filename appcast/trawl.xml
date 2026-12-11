@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Trawl</title>
+    <item>
+      <title>Trawl 1.1.0</title>
+      <pubDate>Fri, 11 Dec 2026 14:47:30 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>First release on the store. Trawl This Page lists every file on a page in groups, with full-size pictures, so you tick what you want and download it in one go or as one zip. Downloads split for speed, resume after a quit or a dropped connection, and Refresh Link gets a fresh one from your browser when a link has expired. Catch the browser's own downloads, file them by rule, and save straight to Google Drive. New in 1.1: the menu bar shows your last 5 downloads (open, show in Finder, or move to the Trash), Show All opens a searchable history beside it, and an optional panel under the browser's toolbar shows a download's progress with Pause and Stop. Chrome and Edge each keep their own downloads and settings.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.0/Trawl-1.1.0-update.zip" length="2179981" type="application/octet-stream" sparkle:edSignature="WGFJ7jIC8Pdn2DRtLtgtOu5X8rqf5uOOOC2PuHQwCByJSyI5foaaNZwtc+TDdi4uv+XVFINKhIjJKQDYXFF0Cg=="/>
+    </item>
+  </channel>
+</rss>

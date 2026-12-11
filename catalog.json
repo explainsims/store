@@ -1542,6 +1542,63 @@
       "tagline" : "AirPlay to TVs from the menu bar, then arrange them."
     },
     {
+      "added" : "2026-12-11T14:47:30Z",
+      "alternativeTo" : "Download Master",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.trawl",
+      "icon" : "https://store.explainsims.com/icons/trawl.png",
+      "id" : "trawl",
+      "internet" : "The sites you download from, Google Drive if you save files there, and update checks",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Trawl",
+      "needs" : "Chrome or Microsoft Edge for picking files from pages and catching downloads (Trawl carries the extension and shows how to add it). A Google account only for Save to Drive",
+      "readmeURL" : "https://store.explainsims.com/readme/trawl.txt",
+      "release" : {
+        "build" : "11",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-11T14:47:30Z",
+        "minimumSystemVersion" : "14.0",
+        "notarized" : true,
+        "notes" : [
+          "First release on the store. Trawl This Page lists every file on a page in groups, with full-size pictures, so you tick what you want and download it in one go or as one zip. Downloads split for speed, resume after a quit or a dropped connection, and Refresh Link gets a fresh one from your browser when a link has expired. Catch the browser's own downloads, file them by rule, and save straight to Google Drive. New in 1.1: the menu bar shows your last 5 downloads (open, show in Finder, or move to the Trash), Show All opens a searchable history beside it, and an optional panel under the browser's toolbar shows a download's progress with Pause and Stop. Chrome and Edge each keep their own downloads and settings."
+        ],
+        "update" : {
+          "edSignature" : "WGFJ7jIC8Pdn2DRtLtgtOu5X8rqf5uOOOC2PuHQwCByJSyI5foaaNZwtc+TDdi4uv+XVFINKhIjJKQDYXFF0Cg==",
+          "length" : 2179981,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.0/Trawl-1.1.0-update.zip"
+        },
+        "version" : "1.1.0",
+        "zip" : {
+          "edSignature" : "muCEfNlFDY1R9GJ3/F+VRVBpmdLmXLcL7j6tjchNbLbqUzdEo6NDhESnmNXM3yTjDoBual1SXaud5Jb/Kd6oDw==",
+          "length" : 2184064,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.0/Trawl-1.1.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/trawl/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/trawl/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/trawl/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/trawl/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/trawl/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/trawl/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/trawl/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/trawl/4-light.jpg"
+        }
+      ],
+      "summary" : "A download manager for Chrome and Edge. Trawl This Page lists every file on a page, full-size pictures included, so you tick what you want and get it in one go, or as one zip. Downloads split for speed, resume after a quit or a dropped connection, and refresh links that have expired. It can catch the browser's own downloads, file them by rule, and save straight to Google Drive. The menu bar shows your recent downloads, with a longer history beside it. Chrome and Edge each keep their own downloads and settings.",
+      "tagline" : "Every file on a page, downloaded properly."
+    },
+    {
       "added" : "2026-11-08T01:41:24Z",
       "alternativeTo" : "Bartender",
       "audience" : "everyone",
@@ -1644,5 +1701,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-11T14:37:38Z"
+  "updated" : "2026-12-11T14:47:30Z"
 }
