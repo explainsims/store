@@ -1,8 +1,9 @@
-Scrawl 1.3.0
+Scrawl 1.4.6
 Take a snapshot of any part of your screen, or a whole long page as one
-tall picture, mark it up with arrows, text, shapes and highlights, then
-copy or save it. Everything you take is kept in a library, so you can
-change it again later.
+tall picture, mark it up with arrows, numbered steps, text, shapes and
+highlights, then copy or save it. Copy the words out of any picture.
+Record your screen as a video that zooms in where you click. Everything
+you take is kept in a library, so you can change it again later.
 
 
 WHAT'S IN THIS FOLDER
@@ -36,6 +37,7 @@ USING Scrawl
     ⌃⇧⌘5    the same as ⇧⌘5, after a countdown
     ⇧⌘6     the whole screen
     ⇧⌘7     a scrolling snapshot: a whole long page as one tall picture
+    ⇧⌘8     record the screen as a video (press it again to stop)
 
   ⇧⌘5 and ⇧⌘6 are also macOS's own screenshot keys. To use them for
   Scrawl, turn those off in System Settings → Keyboard → Keyboard
@@ -72,16 +74,48 @@ USING Scrawl
   quick to edit and share. If the bar says it lost its place, scroll
   back up a little.
 
+  Recording the screen. Press ⇧⌘8 (or choose Record Screen in the menu
+  bar), then drag over what to record, click a window, or click the
+  desktop for the whole screen. In the bar under it, choose a
+  microphone if you want your voice, and whether to record the Mac's
+  sound, show clicks and show keys, then click Record (or press Return).
+  After a 3-second countdown the outline turns red. Pause and Stop are
+  in the bar; ⇧⌘8 also stops. Scrawl's own windows never appear in the
+  video.
+
+  The recording opens in its own window and is kept in the library.
+  There you can trim it, have it zoom in where you clicked, show a
+  ripple at each click and the shortcuts you pressed (like ⌘C), and set
+  the sound levels. Nothing changes until you export: Export MP4 (plays
+  everywhere), GIF, Copy (to paste into a message or a folder) or Share.
+
+  The first time you record with a microphone, macOS asks to let Scrawl
+  use it. Showing keys needs Accessibility (System Settings → Privacy &
+  Security → Accessibility). Only shortcuts are shown, never letters you
+  type, and nothing while you type a password.
+
   A picture you've copied. Copied a picture somewhere else (a
   screenshot, an image from a web page)? Click the Scrawl icon in the
   menu bar → Paste Image to mark it up. It's greyed out while there's
   no picture to paste.
 
-  Marking it up. Pick a tool in the side panel: arrow, text, rectangle,
+  Marking it up. Pick a tool in the side panel: arrow, text, step
+  numbers, rectangle,
   filled rectangle (to hide something), rounded rectangle, ellipse, line,
   marker, highlighter, pixelate (to blur something) or crop. Then pick a
   colour and one of five sizes. Click anything you've drawn to move,
   change or delete it. ⌘Z undoes.
+
+  Step numbers. With the Step tool (the circled 1, or ⌥⌘P), each click
+  adds the next number: 1, 2, 3… Drag instead of clicking to give it a
+  pointer. Type straight away to label it. Image → Renumber Steps puts
+  them back in order after you delete one, and double-clicking a number
+  lets you change it.
+
+  Copying the words. Edit → Copy Text (⌥⌘C) copies all the words in
+  the picture. To copy just some, click the Select Text button in the
+  toolbar (or right-click the picture), drag across the words and press
+  ⌘C. Press Escape to go back to drawing.
 
   Backdrops and frames. Click Backdrop in the editor's toolbar (or Image
   → Backdrop…) to put the picture on a gradient or a plain colour for
@@ -126,5 +160,5 @@ GOOD TO KNOW
     their annotations still editable. Scrawl is a separate app, not made
     by or connected to Skitch's makers.
 
-  • Scrawl is free. It isn't from the App Store and isn't notarized by
-    Apple, which is why macOS asks you to confirm it the first time.
+  • Scrawl is free. It isn't from the App Store, but it is signed and
+    checked by Apple, so it opens like any other app.
