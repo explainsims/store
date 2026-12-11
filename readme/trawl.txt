@@ -1,0 +1,96 @@
+Trawl 1.1.0
+A download manager for your Mac that works with Chrome and Edge. Pick files from any page,
+download them properly, keep them tidy, and put them in Google Drive.
+
+
+WHAT'S IN THIS FOLDER
+
+  • Trawl.app: the app
+  • Read Me.txt: this file
+
+
+BEFORE YOU START
+
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later. It was made and tested
+    on macOS 27.
+  • Chrome or Microsoft Edge, for picking files from pages and catching
+    downloads. Trawl's own window works without them.
+
+
+INSTALL
+
+  1. If you already have Trawl, quit it. Then drag Trawl into your
+     Applications folder, replacing the old copy.
+
+  2. Open Trawl from Applications. If macOS says it was downloaded from the
+     Internet, click Open.
+
+  3. Add the extension to your browser. Trawl opens Settings → Browsers the
+     first time, with the steps:
+       - Open chrome://extensions (or edge://extensions) and turn on
+         Developer mode.
+       - Click Load unpacked and choose Trawl's extension folder. It's in
+         the hidden Library: click Copy Path in Trawl, then in Load
+         unpacked's window press ⌘⇧G, ⌘V and Return, and click Select.
+       - Pin Trawl to the toolbar (the puzzle-piece button).
+
+
+USING Trawl
+
+  • Chrome and Edge each have their own Trawl: their own downloads,
+    settings, folders and Google sign-in. The switch at the top of Trawl's
+    window (and of Settings) picks which one you see. Add the extension to
+    each browser you use.
+
+  • On any page, click Trawl in the toolbar (or press ⌥⇧T) and choose Trawl
+    This Page. Trawl's Picker opens with every file on the page, in groups.
+    Tick what you want and click Download. Trawl ticks the same kinds of
+    files next time you trawl that site.
+
+  • Files get real names: the site's own, or the link's text when the site's
+    name is something like download.php?id=8812.
+
+  • Each trawl gets its own folder in Downloads, named after the page. Other
+    downloads go into Documents, Images, Archives… folders. Settings → Names
+    and Folders has rules for the rest.
+
+  • Catch downloads (on in the extension's menu): files you download in the
+    browser go to Trawl instead. Hold ⌥ (Option) while clicking a link to
+    let the browser keep one.
+
+  • Recent downloads: Trawl's menu-bar menu shows the last 5 files it
+    caught from the browser. Click a name to open it, the folder to show it
+    in the Finder, or the bin to move it to the Trash (Undo puts it back).
+    Show All opens the whole list beside the menu, with a search. The
+    extension's menu shows the same for its own browser.
+
+  • Live download panel: turn on "Show a download panel under the toolbar"
+    in Settings → General, and while Trawl downloads a file it caught, a
+    small panel under the browser's toolbar shows how far it's got, its
+    speed and the time left, with Pause and Stop.
+
+  • Right-click a link or picture for Download with Trawl or Save to Google
+    Drive.
+
+  • If a download stops, Trawl says why. It waits for the internet and
+    carries on by itself; if a link has expired, Refresh Link gets a fresh
+    one from the page.
+
+  • On a phone hotspot, Trawl asks before a big download: download now, or
+    wait for Wi-Fi.
+
+  • Google Drive: sign in under Settings → Google Drive. Trawl only sees the
+    files and folders it makes there.
+
+
+GOOD TO KNOW
+
+  • To update: choose Check for Updates… in the Trawl menu, or put a newer
+    copy in Applications. Your downloads and settings stay.
+
+  • To uninstall: quit Trawl, drag it from Applications to the Trash, and
+    remove the extension in chrome://extensions or edge://extensions.
+
+  • Trawl is free and open source. It isn't from the App Store, but
+    Apple has checked it for harmful software (notarized it). It isn't
+    made by Apple, Google or Microsoft.
