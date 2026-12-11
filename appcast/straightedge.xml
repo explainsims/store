@@ -3,14 +3,14 @@
   <channel>
     <title>Straightedge</title>
     <item>
-      <title>Straightedge 1.2.3</title>
-      <pubDate>Fri, 04 Dec 2026 15:34:05 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+      <title>Straightedge 1.3.0</title>
+      <pubDate>Fri, 11 Dec 2026 03:54:32 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/straightedge-1.2.3/Straightedge-1.2.3-update.zip" length="1198188" type="application/octet-stream" sparkle:edSignature="7DmplpXYagvRHpdB7VDASSEnnKMvoKddAUq6qmKPiZWjLClytUIlUxxDaqvNZT18Hq8Xi1q7NqdoYBEFiqg+Bw=="/>
+      <description><![CDATA[<ul><li>The extension is now on the Chrome Web Store: click Add to Chrome (or Add to Edge) in Straightedge's window, then Add extension. It updates itself from the store.</li><li>Added it with Load unpacked before? Remove that copy in chrome://extensions (the card marked Unpacked) so you don't get two Graph buttons. Load unpacked is still there, under &quot;Can't use the Chrome Web Store?&quot;, for browsers that block the store.</li><li>Straightedge is now checked by Apple (notarized), so it opens straight after download: no installer and no &quot;Open Anyway&quot;.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/straightedge-1.3.0/Straightedge-1.3.0-update.zip" length="1222359" type="application/octet-stream" sparkle:edSignature="1x4qI4cT9xGOD5jaqKnnUr7F782XGWuMT3+fEXVveZwqqvODGxSyqLzUjHZm9KXf5jWMTRZ04yWB9ifEpizXBg=="/>
     </item>
   </channel>
 </rss>

@@ -1232,29 +1232,32 @@
       "kind" : "tools",
       "licence" : "MIT",
       "name" : "Straightedge",
-      "needs" : "Google Chrome or Microsoft Edge, and Google Sheets. Add its extension once with Load unpacked: the app shows how",
+      "needs" : "Google Chrome or Microsoft Edge, and Google Sheets. The extension is on the Chrome Web Store: Add to Chrome in the app opens it (Load unpacked from the app if your browser blocks the store)",
       "privacyURL" : "https://store.explainsims.com/privacy/straightedge.txt",
       "readmeURL" : "https://store.explainsims.com/readme/straightedge.txt",
       "release" : {
-        "build" : "18",
+        "build" : "20",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:34:05Z",
+        "date" : "2026-12-11T03:54:32Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "The extension is now on the Chrome Web Store: click Add to Chrome (or Add to Edge) in Straightedge's window, then Add extension. It updates itself from the store.",
+          "Added it with Load unpacked before? Remove that copy in chrome://extensions (the card marked Unpacked) so you don't get two Graph buttons. Load unpacked is still there, under \"Can't use the Chrome Web Store?\", for browsers that block the store.",
+          "Straightedge is now checked by Apple (notarized), so it opens straight after download: no installer and no \"Open Anyway\"."
         ],
         "update" : {
-          "edSignature" : "7DmplpXYagvRHpdB7VDASSEnnKMvoKddAUq6qmKPiZWjLClytUIlUxxDaqvNZT18Hq8Xi1q7NqdoYBEFiqg+Bw==",
-          "length" : 1198188,
-          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.3/Straightedge-1.2.3-update.zip"
+          "edSignature" : "1x4qI4cT9xGOD5jaqKnnUr7F782XGWuMT3+fEXVveZwqqvODGxSyqLzUjHZm9KXf5jWMTRZ04yWB9ifEpizXBg==",
+          "length" : 1222359,
+          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.3.0/Straightedge-1.3.0-update.zip"
         },
-        "version" : "1.2.3",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "tBiL+Bs8xxmTdHOOGbkGHJHt3qTvdsZwnFqlUQagX6mnF3Gz2n7GSae11LtbpiINsbUM+qg4YzrGhp4dudmmCg==",
-          "length" : 3651024,
-          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.2.3/Straightedge-1.2.3.zip"
+          "edSignature" : "cIHgvkOo5EJPKgUe2pyrtBaYFPSPQ+rs9FQc126g5jjwhDVgYiSsmVxU0FgprUqXHXwt7PhVD0yUC9K8UYTYCw==",
+          "length" : 3655768,
+          "url" : "https://github.com/explainsims/store/releases/download/straightedge-1.3.0/Straightedge-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -1283,7 +1286,7 @@
           "light" : "https://store.explainsims.com/shots/straightedge/6-light.jpg"
         }
       ],
-      "summary" : "Select your lab data in a Google Sheet and click Graph: Straightedge draws it in a panel beside the sheet, with error bars from your uncertainty columns, a best-fit line, and the steepest and shallowest lines through every error bar, then gives the gradient and intercept with their uncertainties and units. Linearise in one click (y², x², √x, 1/x, log–log), work out g or k from the gradient, open the graph large for the board, and copy it into a lab report. Made for IB and AP physics; everything is worked out on your computer, and a 14-page guide comes in the zip.",
+      "summary" : "Select your lab data in a Google Sheet and click Graph: Straightedge draws it in a panel beside the sheet, with error bars from your uncertainty columns, a best-fit line, and the steepest and shallowest lines through every error bar, then gives the gradient and intercept with their uncertainties and units. Linearise in one click (y², x², √x, 1/x, log–log), work out g or k from the gradient, open the graph large for the board, and copy it into a lab report. Made for IB and AP physics; everything is worked out on your computer, and a 14-page guide comes in the zip. Add the extension from the Chrome Web Store, or from the app if your browser blocks the store.",
       "tagline" : "Physics graphs from Google Sheets, with error bars and max/min lines."
     },
     {
@@ -1641,5 +1644,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-10T13:27:37Z"
+  "updated" : "2026-12-11T03:54:32Z"
 }
