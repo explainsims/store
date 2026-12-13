@@ -1,4 +1,4 @@
-Trawl 1.1.0
+Trawl 1.1.2
 A download manager for your Mac that works with Chrome and Edge. Pick files from any page,
 download them properly, keep them tidy, and put them in Google Drive.
 
@@ -56,7 +56,10 @@ USING Trawl
 
   • Catch downloads (on in the extension's menu): files you download in the
     browser go to Trawl instead. Hold ⌥ (Option) while clicking a link to
-    let the browser keep one.
+    let the browser keep one. Some sites make the file in the page (a
+    "Download letter" button, say): the browser saves those itself in a
+    moment, then Trawl moves the file into its folder and lists it. The
+    first time, macOS may ask to let Trawl use your Downloads folder.
 
   • Recent downloads: Trawl's menu-bar menu shows the last 5 files it
     caught from the browser. Click a name to open it, the folder to show it
