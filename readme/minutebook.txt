@@ -1,0 +1,91 @@
+Minutebook 1.2.1
+Meeting notes made on your Mac. Record a meeting in the room, or transcribe a
+recording you already have (a file or a Voice Memos recording), and get a
+transcript with everyone's name on what they said, plus notes with a summary,
+decisions and action items. No account, and nothing leaves the Mac.
+
+
+WHAT'S IN THIS FOLDER
+
+  • Minutebook.app: the app
+  • Read Me.txt: this file
+
+
+BEFORE YOU START
+
+  • An Apple Silicon Mac (M1 or later) running macOS 14 or later. 16 GB of memory
+    is best for the notes model; with less, Apple's own model writes them
+    (macOS 26 or later).
+
+
+INSTALL
+
+  1. If you already have Minutebook, quit it (Minutebook → Quit Minutebook).
+     Then drag Minutebook into your Applications folder, replacing the old
+     copy.
+
+  2. Open Minutebook from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
+
+
+USING Minutebook
+
+  The sidebar has two halves: Record and Transcribe.
+
+  • Record: put the Mac on the table and click Record (Command-N). While
+    it records you can type your own notes and mark a moment
+    (Shift-Command-M). A recorder also sits in the menu bar. Click Stop
+    and Make Notes when the meeting ends.
+
+  • Transcribe: drop an audio or video file on the page, or click Choose
+    File. Your Voice Memos recordings are listed too: click Transcribe
+    beside one. Turn on "Transcribe new Voice Memos automatically" to have
+    new recordings done while Minutebook is open.
+
+  • When it's done you get a transcript with names. A sheet asks who each
+    voice is, with a line they said and a play button. Names come from
+    your calendar when the meeting is in it.
+
+  • Notes: a summary, decisions, what's still open, action items and
+    topics. Click a time to hear that moment.
+
+  • Edit anything before you share it: every part of the notes has an
+    Edit button, every line of the transcript has one (its words and who
+    said it), and so does the title.
+
+  • Compare (for a Voice Memos recording): Voice Memos' own transcript
+    beside Minutebook's, with the words that differ marked.
+
+  • Share: Export → Copy for Google Docs, Save as Word, PDF or Markdown,
+    or Email the Notes.
+
+  Permissions, each asked the first time it's needed:
+  • Microphone, to record.
+  • Calendars (optional), to name a recording after the meeting.
+  • Full Disk Access, only to read Voice Memos. Minutebook shows a button
+    that opens the right page: System Settings → Privacy & Security →
+    Full Disk Access, then turn on Minutebook (or click + and choose it
+    in Applications). Minutebook only reads Voice Memos, never changes it.
+
+  The first time, Minutebook downloads its speech models (about 0.6 GB)
+  and the notes model (about 6 GB, from Settings → Notes or the first
+  screen). After that it works with no internet.
+
+
+GOOD TO KNOW
+
+  • Parent conferences (Record → New Parent Conference) open with Touch ID,
+    their recording is deleted once the notes are made, and voices are
+    never remembered.
+
+  • Notes are a draft. Check them before you send them.
+
+  • To update: Minutebook → Check for Updates, or drag a newer copy into
+    Applications. Your meetings and settings are kept.
+
+  • To uninstall: quit Minutebook and drag it from Applications to the Trash.
+    Your meetings and the models stay in your Library: to remove them too,
+    delete the folder ~/Library/Application Support/Minutebook and
+    ~/Library/Application Support/FluidAudio.
+
+  • Minutebook is free and open source (MIT).

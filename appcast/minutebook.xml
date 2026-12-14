@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Minutebook</title>
+    <item>
+      <title>Minutebook 1.2.1</title>
+      <pubDate>Mon, 14 Dec 2026 15:55:01 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>New on the store: meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or a Voice Memos recording, compare with Voice Memos' transcript, and edit every part before you share it.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1-update.zip" length="12692387" type="application/octet-stream" sparkle:edSignature="SHWgdnBkK/1wzIYbozM99vRPlFvLu7DjsEl1aVy4t+bv/QxDvloA3jqhfHDMVTqvYGSPDPG/ysr2TpUKqpX4Ag=="/>
+    </item>
+  </channel>
+</rss>
