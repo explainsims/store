@@ -818,6 +818,71 @@
       "tagline" : "Reading help for students learning English."
     },
     {
+      "added" : "2026-12-14T15:55:01Z",
+      "alternativeTo" : "Google Meet's “Take notes for me”",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.minutebook",
+      "icon" : "https://store.explainsims.com/icons/minutebook.png",
+      "id" : "minutebook",
+      "internet" : "Only the first time, to download its speech models (about 0.6 GB) and notes model (about 6 GB), and update checks. Recordings, transcripts and notes never leave the Mac",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Minutebook",
+      "needs" : "16 GB of memory for the best notes (with less, Apple's model writes them on macOS 26 or later). The microphone to record. Full Disk Access only to transcribe Voice Memos recordings (the app shows how)",
+      "readmeURL" : "https://store.explainsims.com/readme/minutebook.txt",
+      "release" : {
+        "build" : "9",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-14T15:55:01Z",
+        "minimumSystemVersion" : "14.0",
+        "notarized" : true,
+        "notes" : [
+          "New on the store: meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or a Voice Memos recording, compare with Voice Memos' transcript, and edit every part before you share it."
+        ],
+        "update" : {
+          "edSignature" : "SHWgdnBkK/1wzIYbozM99vRPlFvLu7DjsEl1aVy4t+bv/QxDvloA3jqhfHDMVTqvYGSPDPG/ysr2TpUKqpX4Ag==",
+          "length" : 12692387,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1-update.zip"
+        },
+        "version" : "1.2.1",
+        "zip" : {
+          "edSignature" : "sV3atK0r5C2uxISW+2FnXNwDzNwt8dJyt67q9AgntPf2R302qVjmf+3ALxcqBzDk/Vnf/kZcsf063Ia8hzNWAA==",
+          "length" : 12698250,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/4-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/5-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/5-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/minutebook/6-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/minutebook/6-light.jpg"
+        }
+      ],
+      "summary" : "Put the Mac on the table and click Record. When the meeting ends you get a transcript with everyone's name on what they said, and notes with a summary, decisions, what's still open and action items, each linked to the moment it was said. Or transcribe a recording you already have: drop in a file, or pick a Voice Memos recording and see its transcript beside Voice Memos' own, with the differences marked. Every part of the notes and every line of the transcript can be edited before you copy it into Google Docs or save it as Word, PDF or Markdown. Parent conferences open with Touch ID and their audio is deleted once the notes are made. Everything is heard and written on the Mac.",
+      "tagline" : "Meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or Voice Memo."
+    },
+    {
       "added" : "2026-11-12T08:05:24Z",
       "alternativeTo" : "Workona",
       "audience" : "everyone",
@@ -1701,5 +1766,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-13T06:45:37Z"
+  "updated" : "2026-12-14T15:55:01Z"
 }
