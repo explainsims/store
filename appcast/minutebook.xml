@@ -3,14 +3,14 @@
   <channel>
     <title>Minutebook</title>
     <item>
-      <title>Minutebook 1.2.1</title>
-      <pubDate>Mon, 14 Dec 2026 15:55:01 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Minutebook 1.3.0</title>
+      <pubDate>Mon, 14 Dec 2026 17:07:21 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>New on the store: meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or a Voice Memos recording, compare with Voice Memos' transcript, and edit every part before you share it.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1-update.zip" length="12692387" type="application/octet-stream" sparkle:edSignature="SHWgdnBkK/1wzIYbozM99vRPlFvLu7DjsEl1aVy4t+bv/QxDvloA3jqhfHDMVTqvYGSPDPG/ysr2TpUKqpX4Ag=="/>
+      <description><![CDATA[<ul><li>Transcripts in English or Tiếng Việt. Minutebook now transcribes with Cohere Transcribe 2.0, which makes fewer mistakes in English and gets Vietnamese about three times as right as before. Choose the language in Settings › General (or let it detect each part); Meeting › Transcribe Again redoes a recording in another language. The new speech model (about 490 MB) downloads with your first recording. Also: names you give in the Who's Who sheet are no longer forgotten. Needs macOS 26.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0-update.zip" length="13103755" type="application/octet-stream" sparkle:edSignature="q/dY0S/Mgkxi6wVjX3a+3ikZ8DOj310qzJrTFPzzwmFURzr1jx19nXTi36ZVp4jUt3FEFpVqkjJ6qg5fsMhOCA=="/>
     </item>
   </channel>
 </rss>
