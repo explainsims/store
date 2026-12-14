@@ -824,33 +824,33 @@
       "bundleID" : "com.lennoxmeldrum.minutebook",
       "icon" : "https://store.explainsims.com/icons/minutebook.png",
       "id" : "minutebook",
-      "internet" : "Only the first time, to download its speech models (about 0.6 GB) and notes model (about 6 GB), and update checks. Recordings, transcripts and notes never leave the Mac",
+      "internet" : "Only the first time, to download its speech model (about 490 MB, from this store) and speaker model, and its notes model (about 6 GB), and update checks. Recordings, transcripts and notes never leave the Mac",
       "kind" : "tools",
       "licence" : "MIT",
       "name" : "Minutebook",
-      "needs" : "16 GB of memory for the best notes (with less, Apple's model writes them on macOS 26 or later). The microphone to record. Full Disk Access only to transcribe Voice Memos recordings (the app shows how)",
+      "needs" : "macOS 26 or later. 16 GB of memory for the best notes (with less, Apple's model writes them). The microphone to record. Full Disk Access only to transcribe Voice Memos recordings (the app shows how)",
       "readmeURL" : "https://store.explainsims.com/readme/minutebook.txt",
       "release" : {
-        "build" : "9",
+        "build" : "12",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-14T15:55:01Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-14T17:07:21Z",
+        "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "New on the store: meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or a Voice Memos recording, compare with Voice Memos' transcript, and edit every part before you share it."
+          "Transcripts in English or Tiếng Việt. Minutebook now transcribes with Cohere Transcribe 2.0, which makes fewer mistakes in English and gets Vietnamese about three times as right as before. Choose the language in Settings › General (or let it detect each part); Meeting › Transcribe Again redoes a recording in another language. The new speech model (about 490 MB) downloads with your first recording. Also: names you give in the Who's Who sheet are no longer forgotten. Needs macOS 26."
         ],
         "update" : {
-          "edSignature" : "SHWgdnBkK/1wzIYbozM99vRPlFvLu7DjsEl1aVy4t+bv/QxDvloA3jqhfHDMVTqvYGSPDPG/ysr2TpUKqpX4Ag==",
-          "length" : 12692387,
-          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1-update.zip"
+          "edSignature" : "q/dY0S/Mgkxi6wVjX3a+3ikZ8DOj310qzJrTFPzzwmFURzr1jx19nXTi36ZVp4jUt3FEFpVqkjJ6qg5fsMhOCA==",
+          "length" : 13103755,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0-update.zip"
         },
-        "version" : "1.2.1",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "sV3atK0r5C2uxISW+2FnXNwDzNwt8dJyt67q9AgntPf2R302qVjmf+3ALxcqBzDk/Vnf/kZcsf063Ia8hzNWAA==",
-          "length" : 12698250,
-          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.2.1/Minutebook-1.2.1.zip"
+          "edSignature" : "UPuiIKmc40ygyxlGUV1sPK6SBRE8hVNaJu5vRY1s9bs4W+MMmOfhHmBtuCsdORSmDhQH/lm6Mqunl6Xc2FaJAQ==",
+          "length" : 13109989,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -880,7 +880,7 @@
         }
       ],
       "summary" : "Put the Mac on the table and click Record. When the meeting ends you get a transcript with everyone's name on what they said, and notes with a summary, decisions, what's still open and action items, each linked to the moment it was said. Or transcribe a recording you already have: drop in a file, or pick a Voice Memos recording and see its transcript beside Voice Memos' own, with the differences marked. Every part of the notes and every line of the transcript can be edited before you copy it into Google Docs or save it as Word, PDF or Markdown. Parent conferences open with Touch ID and their audio is deleted once the notes are made. Everything is heard and written on the Mac.",
-      "tagline" : "Meeting notes and transcripts with names, made on your Mac. Record the room, or transcribe a file or Voice Memo."
+      "tagline" : "Meeting notes and transcripts with names, in English or Tiếng Việt, made on your Mac. Record the room, or transcribe a file or Voice Memo."
     },
     {
       "added" : "2026-11-12T08:05:24Z",
@@ -1766,5 +1766,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-14T15:55:01Z"
+  "updated" : "2026-12-14T17:07:21Z"
 }
