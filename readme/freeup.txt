@@ -1,4 +1,4 @@
-FreeUp 2.4.0
+FreeUp 2.5.0
 FreeUp shows what's taking up space on your Mac as a colourful map, and
 helps you free it up safely.
 
@@ -6,31 +6,27 @@ helps you free it up safely.
 WHAT'S IN THIS FOLDER
 
   • FreeUp.app: the app
-  • Install FreeUp.command: installs it (run this)
   • Read Me.txt: this file
 
 
 BEFORE YOU START
 
-  • An Apple Silicon Mac (M1 or later) running macOS 14 or later.
+  • An Apple Silicon Mac (M1 or later) running macOS 26 or later.
 
 
 INSTALL
 
-  1. Double-click "Install FreeUp.command".
+  1. If you already have FreeUp, quit it. Then drag FreeUp into your
+     Applications folder, replacing the old copy.
 
-     If macOS says it can't be opened ("Apple could not verify…"): click
-     Done, open System Settings → Privacy & Security, scroll down and click
-     "Open Anyway", then double-click the installer again.
+  2. Open FreeUp from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
 
-     Or open Terminal, type  bash  followed by a space, drag
-     "Install FreeUp.command" into the Terminal window, and press Return.
-
-  2. The installer moves FreeUp into Applications and opens it.
-
-  Prefer to do it by hand? Drag FreeUp into Applications and open it. The
-  first time, macOS blocks it: go to System Settings → Privacy & Security
-  and click "Open Anyway".
+  Coming from version 2.4 or earlier? From 2.5 FreeUp is signed by its
+  developer with Apple, so macOS sees it as new. If you gave it Full Disk
+  Access, open System Settings → Privacy & Security → Full Disk Access,
+  select FreeUp and click −, then click + and choose FreeUp in
+  Applications. Switching it off and on isn't enough.
 
 
 USING FreeUp
@@ -52,11 +48,22 @@ USING FreeUp
     look at.
 
   • Clean Up, on the start page: Cleaner (caches, logs, files of apps you
-    removed, old Claude Code and Codex sessions), Uninstaller (an app with all its files), Chat Downloads (old
-    Zalo, WhatsApp and Telegram photos and videos) and Old Installers
-    (disk images and packages in Downloads). You see what will move and
+    removed, old Claude Code and Codex sessions), Uninstaller (an app with
+    all its files), Chat Downloads (old Zalo, WhatsApp and Telegram photos
+    and videos), Old Installers (disk images and packages in Downloads) and
+    Build Folders (packages and build output in code projects you haven't
+    changed for a while; each says how it comes back). You see what will move and
     the total first, and everything goes to the Trash. Close a chat app
     before clearing its downloads.
+
+  • Changed your mind? Recently Removed, on the start page, lists what
+    FreeUp moved to the Trash in the last 90 days. Put Back returns it to
+    where it was, as long as you haven't emptied the Trash.
+
+  • Emptying the Trash can free less than the sizes shown. Copies made in
+    the Finder share their space with the original, a file with other links
+    stays until every link is gone, and Time Machine can keep a snapshot
+    for up to a day.
 
   • macOS may ask "FreeUp would like to access data from other apps".
     Click Allow so FreeUp can measure them (or give it Full Disk Access).
@@ -80,11 +87,10 @@ USING FreeUp
 
 GOOD TO KNOW
 
-  • To update: unzip a newer copy and run its installer. It replaces the
-    old one and keeps your settings.
+  • To update: FreeUp → Check for Updates…, or drag a newer copy into
+    Applications. Your settings stay.
 
   • To uninstall: quit FreeUp and drag it from Applications to the Trash.
 
-  • FreeUp is free and open source. It isn't from the App Store and isn't
-    notarized by Apple, which is why macOS asks you to confirm it the
-    first time.
+  • FreeUp is free and open source, signed by its developer and checked
+    by Apple.
