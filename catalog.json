@@ -459,25 +459,26 @@
       "name" : "FreeUp",
       "readmeURL" : "https://store.explainsims.com/readme/freeup.txt",
       "release" : {
-        "build" : "18",
+        "build" : "22",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-08T01:58:28Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-15T03:03:40Z",
+        "minimumSystemVersion" : "26.0",
+        "notarized" : true,
         "notes" : [
-          "The Cleaner has a new Coding agents section: old Claude Code and Codex sessions, finished Codex worktrees, scratch folders and half-written git files. Sessions and worktrees start unticked, everything goes to the Trash, and memory and settings are never touched."
+          "Build Folders finds packages and build output (node_modules, target and others) in code projects you haven't changed for a while, and says how each comes back. Recently Removed lists what FreeUp moved to the Trash in the last 90 days, with Put Back. Downloaded AI models never start ticked. FreeUp now needs macOS 26, and is signed by its developer with Apple. If you gave it Full Disk Access, macOS needs it allowed again: in System Settings › Privacy & Security › Full Disk Access, select FreeUp and click −, then click + and choose FreeUp in Applications. Switching it off and on isn't enough."
         ],
         "update" : {
-          "edSignature" : "CnPwBVXyq+L2osG2Om2SdrsrMF+Y8/PWDTB+e/gubuOmChAjOiAz50wfxxJR+5bDbh8r0vmbigWRKGcp31AGDw==",
-          "length" : 2288477,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.4.0/FreeUp-2.4.0-update.zip"
+          "edSignature" : "zTRuLO899mc+9Du9z2y33dHID1LYZWGNBcEcnoRkbGv749r1VuKwPZ8QcDxHtoMC2+6FtQABuXPqmTmyGQm8Dg==",
+          "length" : 2419505,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.0/FreeUp-2.5.0-update.zip"
         },
-        "version" : "2.4.0",
+        "version" : "2.5.0",
         "zip" : {
-          "edSignature" : "IgNuIZiAiR0fh9B34k88GkVyOrY8hrDB0PH1EulnYe0bf98DTn8wosI8PWPvcuad+n412QnKsOBdegsVzv2sDA==",
-          "length" : 2293762,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.4.0/FreeUp-2.4.0.zip"
+          "edSignature" : "ByzTvTJGZeIOZ4JJJxPLld3ufrJXAsdp6yDw1JtFQAJvCs2DTPKCCDeWfbANuDLKcmd3giUQoKebW0ODz1xRBA==",
+          "length" : 2423591,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.0/FreeUp-2.5.0.zip"
         }
       },
       "screenshots" : [
@@ -494,7 +495,7 @@
           "light" : "https://store.explainsims.com/shots/freeup/3-light.jpg"
         }
       ],
-      "summary" : "Scans a disk or folder and draws it as rings. Click to go in, drag what you don't need to be deleted, and see the space come back. Clean Up clears caches, old chat downloads and installers, and uninstalls apps with everything they left behind.",
+      "summary" : "Scans a disk or folder and draws it as rings. Click to go in, drag what you don't need to be deleted, and see the space come back. Clean Up clears caches, old chat downloads and installers, and the packages and build output in code projects you've stopped working on, and uninstalls apps with everything they left behind. Changed your mind? Recently Removed puts things back where they were, until you empty the Trash.",
       "tagline" : "See what fills your disk, on a sunburst map."
     },
     {
@@ -1766,5 +1767,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-14T17:07:21Z"
+  "updated" : "2026-12-15T03:03:40Z"
 }
