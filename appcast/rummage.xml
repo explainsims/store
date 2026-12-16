@@ -3,14 +3,14 @@
   <channel>
     <title>Rummage</title>
     <item>
-      <title>Rummage 2.1.0</title>
-      <pubDate>Wed, 09 Dec 2026 15:41:10 +0000</pubDate>
-      <sparkle:version>49</sparkle:version>
-      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Rummage 2.4.0</title>
+      <pubDate>Wed, 16 Dec 2026 07:59:42 +0000</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Find Duplicates: files with exactly the same contents in a folder, a disk or a search's results, biggest first. Keep the newest, the oldest or the copies in a folder, and move the rest to the Trash with Undo. Files only in iCloud can be downloaded to compare and removed again.</li><li>Now signed by its developer and notarized by Apple, so it opens without Open Anyway. macOS asks once more: in Full Disk Access select Rummage and click − then +, and Search as root needs Settings › Search › Update… (your password). Rummage says so the first time it opens.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.1.0/Rummage-2.1.0-update.zip" length="11776644" type="application/octet-stream" sparkle:edSignature="//RlY58RpI3z73imttgZoLwAFGDOJ6rvX52kz4L1nbcTlPoZM9qagAHaFWut44ksUXDnI9680D4GVRxY7VxiAQ=="/>
+      <description><![CDATA[<ul><li>New: Sync. Compare two folders, copy what’s new and changed, make an exact copy, or keep both the same. You see every change before it happens, files changed on both sides wait for you, and anything replaced or removed is kept for 30 days with Put Back. Syncs can run by themselves when a disk is connected, when files change, every hour or every day. Find it in the sidebar (⇧⌘Y). This version needs macOS 26 or later.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.4.0/Rummage-2.4.0-update.zip" length="12550073" type="application/octet-stream" sparkle:edSignature="0hfCmNeGO42ioGKWRm++xnHPD1u7b+HUE3+drslC/4JAZKJrePfCmOmFIjr74ZiJhBKkX53R8LtbWO6JF8t4Aw=="/>
     </item>
   </channel>
 </rss>

@@ -957,30 +957,29 @@
       "kind" : "tools",
       "licence" : "MIT",
       "name" : "Rummage",
-      "needs" : "Searching by meaning needs macOS 15 and an Apple Silicon Mac, and a one-time download of its reading model (about 0.9 GB)",
+      "needs" : "macOS 26 or later. Searching by meaning needs a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "49",
+        "build" : "53",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-09T15:41:10Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-16T07:59:42Z",
+        "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Find Duplicates: files with exactly the same contents in a folder, a disk or a search's results, biggest first. Keep the newest, the oldest or the copies in a folder, and move the rest to the Trash with Undo. Files only in iCloud can be downloaded to compare and removed again.",
-          "Now signed by its developer and notarized by Apple, so it opens without Open Anyway. macOS asks once more: in Full Disk Access select Rummage and click − then +, and Search as root needs Settings › Search › Update… (your password). Rummage says so the first time it opens."
+          "New: Sync. Compare two folders, copy what’s new and changed, make an exact copy, or keep both the same. You see every change before it happens, files changed on both sides wait for you, and anything replaced or removed is kept for 30 days with Put Back. Syncs can run by themselves when a disk is connected, when files change, every hour or every day. Find it in the sidebar (⇧⌘Y). This version needs macOS 26 or later."
         ],
         "update" : {
-          "edSignature" : "//RlY58RpI3z73imttgZoLwAFGDOJ6rvX52kz4L1nbcTlPoZM9qagAHaFWut44ksUXDnI9680D4GVRxY7VxiAQ==",
-          "length" : 11776644,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.1.0/Rummage-2.1.0-update.zip"
+          "edSignature" : "0hfCmNeGO42ioGKWRm++xnHPD1u7b+HUE3+drslC/4JAZKJrePfCmOmFIjr74ZiJhBKkX53R8LtbWO6JF8t4Aw==",
+          "length" : 12550073,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.0/Rummage-2.4.0-update.zip"
         },
-        "version" : "2.1.0",
+        "version" : "2.4.0",
         "zip" : {
-          "edSignature" : "0nB5oV5lF5d8Ih0ySM00W9VAFy3r6i1vwGHEUsXH8mXoQnbvndkpGp5p54fHdT3hTuUz+jpMKIlDdQUs87U8BQ==",
-          "length" : 11784050,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.1.0/Rummage-2.1.0.zip"
+          "edSignature" : "8DlfPF7hMDTmPk7ohwzw1+BL3Xyk/s2RRxexAJw/T8uzykMKz8/x+Lc4rQ5sJC4oo30oP3dP+iFAbW6I1PfQDQ==",
+          "length" : 12557916,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.0/Rummage-2.4.0.zip"
         }
       },
       "screenshots" : [
@@ -1015,10 +1014,18 @@
         {
           "dark" : "https://store.explainsims.com/shots/rummage/8-dark.jpg",
           "light" : "https://store.explainsims.com/shots/rummage/8-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/rummage/9-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/rummage/9-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/rummage/10-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/rummage/10-light.jpg"
         }
       ],
-      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. Opens Find Any File's saved searches.",
-      "tagline" : "Find any file, even by what's in it. Now a Finder too."
+      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. New in 2.4, Sync compares two folders, copies what's new onto a disk, makes an exact copy, or keeps both the same: you see every change first, files it replaces or removes are kept for 30 days with Put Back, and it can run by itself when a disk is connected, when files change or every day. Opens Find Any File's saved searches.",
+      "tagline" : "Find any file, even by what's in it. Browse and sync your folders too."
     },
     {
       "added" : "2026-11-08T01:40:46Z",
@@ -1767,5 +1774,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-16T06:50:52Z"
+  "updated" : "2026-12-16T07:59:42Z"
 }
