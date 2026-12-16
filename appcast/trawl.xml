@@ -3,14 +3,14 @@
   <channel>
     <title>Trawl</title>
     <item>
-      <title>Trawl 1.1.2</title>
-      <pubDate>Sun, 13 Dec 2026 06:45:37 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Trawl 1.1.3</title>
+      <pubDate>Wed, 16 Dec 2026 06:50:52 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Catches downloads that a web page makes itself, like a Download letter button: the browser saves the file, then Trawl moves it into your folder and lists it. The Recent downloads buttons in the toolbar menu (open, Show in Finder, Trash) work now. Settings opens fully on screen. After an update, the extension reloads itself.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.2/Trawl-1.1.2-update.zip" length="2189541" type="application/octet-stream" sparkle:edSignature="MWgVaQn0uTbgXtZCwAitCWYA4VUIfNfz9KT8lenzmJx9D4FQ6g/cUtmIgc84ARq7nV2aT2bdrfJ5DJBHBhSLCw=="/>
+      <description><![CDATA[<ul><li>Trawl’s window no longer opens by itself when a browser download starts it. Recent downloads in the toolbar menu no longer comes up blank after an update: the extension notices and reloads itself. A newly added extension catches downloads straight away. Files with very long names now save properly. Trawl now needs macOS 26 or later.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.3/Trawl-1.1.3-update.zip" length="2178644" type="application/octet-stream" sparkle:edSignature="6l6J5Swuf3WjPqmAAmRGRY4eMpkVmfMo5oQ+jLWZoVCJfYsO/2W+h5gaTbNXfKovrkp3CUjE3nLfRbCvUuibAw=="/>
     </item>
   </channel>
 </rss>
