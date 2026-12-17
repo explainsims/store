@@ -3,14 +3,14 @@
   <channel>
     <title>Trawl</title>
     <item>
-      <title>Trawl 1.1.3</title>
-      <pubDate>Wed, 16 Dec 2026 06:50:52 +0000</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <title>Trawl 1.1.4</title>
+      <pubDate>Thu, 17 Dec 2026 08:43:56 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Trawl’s window no longer opens by itself when a browser download starts it. Recent downloads in the toolbar menu no longer comes up blank after an update: the extension notices and reloads itself. A newly added extension catches downloads straight away. Files with very long names now save properly. Trawl now needs macOS 26 or later.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.3/Trawl-1.1.3-update.zip" length="2178644" type="application/octet-stream" sparkle:edSignature="6l6J5Swuf3WjPqmAAmRGRY4eMpkVmfMo5oQ+jLWZoVCJfYsO/2W+h5gaTbNXfKovrkp3CUjE3nLfRbCvUuibAw=="/>
+      <description><![CDATA[<ul><li>Big files that stopped with “Changed on the site”, such as PDFs over 8 MB in Google Chat, now download. Files from sites that only send to a web browser no longer fail with “Link expired”: your browser downloads them, then Trawl puts them in the right folder and lists them. After updating, click Trawl in your browser’s toolbar once so the extension updates too.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.4/Trawl-1.1.4-update.zip" length="2204502" type="application/octet-stream" sparkle:edSignature="EsUH2qrLs1G1J3rVa5oVNJOhfvg7QZ186ORWAUF+mmQNGEr7LvMDkcv9vnrpebR7JkqVLGjnomx2CU9bj0BcAQ=="/>
     </item>
   </channel>
 </rss>
