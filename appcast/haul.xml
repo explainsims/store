@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.4.0</title>
-      <pubDate>Thu, 10 Dec 2026 05:01:09 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Haul 1.4.1</title>
+      <pubDate>Thu, 17 Dec 2026 02:23:50 +0000</pubDate>
+      <sparkle:version>37</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Record Live: record a live stream from its link, from the stream on its page (the Chrome/Edge extension now spots streams), or from the screen with only the browser's sound. Start at a time, stop when it ends, at a time or when the picture stands still, hour-long files. Also fixes live links on sites other than YouTube.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.4.0/Haul-1.4.0-update.zip" length="29282484" type="application/octet-stream" sparkle:edSignature="RTZMzLmhF/4GiIT3jiTf8GHJISj0fswCI3ZvA0WwJvSKYAW9nLhhty8eg/uKfDURQ5jVhr1eQYWtCjlocvKhCA=="/>
+      <description><![CDATA[<ul><li>Vimeo videos download again without signing in, including ones shown on other sites' pages. They save as MP4, with their captions. If a video really is private, Haul now says which site wants the sign-in. File names no longer end in empty brackets when a site gives no date, and a download that carries on after a restart keeps its captions. Haul now needs macOS 26 or later, and has its look.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.4.1/Haul-1.4.1-update.zip" length="29284836" type="application/octet-stream" sparkle:edSignature="5EzlmC+R/ucQFy1DfV5x9d+VXIzrxjRGFaOhhYcLzUgeyEPtWwP8sk6OllILadaHhjOahwgIF+4XgCBeJRPMCQ=="/>
     </item>
   </channel>
 </rss>
