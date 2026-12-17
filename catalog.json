@@ -512,26 +512,26 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional). Screen & System Audio Recording permission only if you record the screen",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "33",
+        "build" : "37",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T05:01:09Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-17T02:23:50Z",
+        "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Record Live: record a live stream from its link, from the stream on its page (the Chrome/Edge extension now spots streams), or from the screen with only the browser's sound. Start at a time, stop when it ends, at a time or when the picture stands still, hour-long files. Also fixes live links on sites other than YouTube."
+          "Vimeo videos download again without signing in, including ones shown on other sites' pages. They save as MP4, with their captions. If a video really is private, Haul now says which site wants the sign-in. File names no longer end in empty brackets when a site gives no date, and a download that carries on after a restart keeps its captions. Haul now needs macOS 26 or later, and has its look."
         ],
         "update" : {
-          "edSignature" : "RTZMzLmhF/4GiIT3jiTf8GHJISj0fswCI3ZvA0WwJvSKYAW9nLhhty8eg/uKfDURQ5jVhr1eQYWtCjlocvKhCA==",
-          "length" : 29282484,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.4.0/Haul-1.4.0-update.zip"
+          "edSignature" : "5EzlmC+R/ucQFy1DfV5x9d+VXIzrxjRGFaOhhYcLzUgeyEPtWwP8sk6OllILadaHhjOahwgIF+4XgCBeJRPMCQ==",
+          "length" : 29284836,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.4.1/Haul-1.4.1-update.zip"
         },
-        "version" : "1.4.0",
+        "version" : "1.4.1",
         "zip" : {
-          "edSignature" : "YPj6XJX9Q8I4K1wSvwECDVVAJYi41C61UWPEO6BIe4R0k/fgs2npCk31ilZ756lCvEd4j3O4gbMZyEx5hQWLBQ==",
-          "length" : 29288584,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.4.0/Haul-1.4.0.zip"
+          "edSignature" : "G5SYRNj0ddvZqlP+Flokn3S4xNJv6NyDxLI5KbWNrwLzsbUrVPT8eRppg8zeEk7aHBmYUStTLqIKRouVJopGBw==",
+          "length" : 29290961,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.4.1/Haul-1.4.1.zip"
         }
       },
       "screenshots" : [
@@ -1774,5 +1774,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-16T07:59:42Z"
+  "updated" : "2026-12-17T02:23:50Z"
 }
