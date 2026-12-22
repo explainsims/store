@@ -1,4 +1,4 @@
-Pens Down 1.0.0
+Pens Down 1.0.1
 A clock and announcer for exam halls. It shows the time and when each
 paper finishes on the hall's screen, and says the announcements for you.
 
@@ -63,7 +63,11 @@ USING Pens Down
 
   • Say… says anything you type, or a line you've made ready in Settings.
 
-  • Finish the Exam keeps its record. Save it as a PDF or print it.
+  • Home (top left) goes back to your other exams. The exam that's on
+    keeps running, and a bar along the top takes you back to it.
+
+  • Finish… ends the exam and keeps its record. Save it as a PDF or print
+    it. The window's close button offers Home and Finish too.
 
 
 GOOD TO KNOW
