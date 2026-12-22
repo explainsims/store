@@ -885,6 +885,67 @@
       "tagline" : "Meeting notes and transcripts with names, in English or Tiếng Việt, made on your Mac. Record the room, or transcribe a file or Voice Memo."
     },
     {
+      "added" : "2026-12-22T15:07:01Z",
+      "alternativeTo" : "Speechify",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.mynah",
+      "icon" : "https://store.explainsims.com/icons/mynah.png",
+      "id" : "mynah",
+      "internet" : "To download its voices (342 MB; My Voice is another 3.1 GB, only if you make one), to open the web pages you ask for, and update checks. Your text, pictures and voice never leave the Mac",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Mynah",
+      "needs" : "macOS 26 or later. 16 GB of memory for My Voice. The microphone only to record My Voice. Accessibility only to read what you've selected in other apps (the app shows how)",
+      "readmeURL" : "https://store.explainsims.com/readme/mynah.txt",
+      "release" : {
+        "build" : "16",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-22T15:07:01Z",
+        "minimumSystemVersion" : "26.0",
+        "notarized" : true,
+        "notes" : [
+          "The first version. Reads web pages, PDFs, books, documents, scanned pages and photos of pages aloud, and whatever you select in any app with one shortcut. 28 natural voices, or one made from your own, all on your Mac."
+        ],
+        "update" : {
+          "edSignature" : "myyo4miegh4PZISrwcSXU3eScA7jy/6ZfhFaijMv4BiYhdwjvFpw0kOfkgb3tGkY5EEqRAGBSfK7N2CUapaKBg==",
+          "length" : 35022487,
+          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.0/Mynah-1.0.0-update.zip"
+        },
+        "version" : "1.0.0",
+        "zip" : {
+          "edSignature" : "2hAXufJD5VrgVvP3vgQC07ooe3U/dD1TAjsmhTNdK+YH3nVaECt2Ku0n2HxaH79mXkkuZghb/KRz2sCS65EUDg==",
+          "length" : 35026955,
+          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.0/Mynah-1.0.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/mynah/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/mynah/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/mynah/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/mynah/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/mynah/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/mynah/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/mynah/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/mynah/4-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/mynah/5-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/mynah/5-light.jpg"
+        }
+      ],
+      "summary" : "Open a PDF, a book, a web page or a Word or Pages document, and Mynah reads it in a natural voice, lighting up each word as it goes. It finds the words in scanned pages and photos of pages too, and skips page numbers, running headers and citations. Or select text in any app and press one shortcut: a small player reads it, with buttons to pause and move a sentence. Choose from 28 English voices, American and British, or one of your Mac's own for other languages. Teach it how to say a name, line up what's next, set a sleep timer, or save anything as an audio file. You can also make a voice that sounds like you from a short recording. It's made on your Mac and stays there. No account, no subscription and no word limit.",
+      "tagline" : "Reads web pages, PDFs, books and scanned pages aloud in natural voices, all on your Mac."
+    },
+    {
       "added" : "2026-12-22T12:50:12Z",
       "audience" : "everyone",
       "bundleID" : "com.lennoxmeldrum.pensdown",
@@ -1845,5 +1906,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-22T14:44:30Z"
+  "updated" : "2026-12-22T15:07:01Z"
 }
