@@ -1574,25 +1574,28 @@
       "needs" : "Accessibility for Quit on close, Clean keyboard and Do Not Disturb; your Mac's password once, to set up keeping awake with the lid closed; permission to control Finder (Empty Trash) and System Events (Hide Dock); for the Deck, Accessibility for its Slides buttons and Screen Recording only for Freeze the TV",
       "readmeURL" : "https://store.explainsims.com/readme/switchplate.txt",
       "release" : {
-        "build" : "50",
+        "build" : "54",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-05T16:21:31Z",
+        "date" : "2026-12-22T13:38:38Z",
         "minimumSystemVersion" : "14.0",
+        "notarized" : true,
         "notes" : [
-          "New Clipboard job: cut and paste files in the Finder (⌘X, then ⌘V in another folder moves them, with the Finder's own Replace / Keep Both and ⌘Z), and a clipboard history you can switch on (⇧⌘C at the pointer, search, pins, pasting several copies in turn, text read in copied pictures; password-manager copies, card numbers and codes are never kept). Quick toggles now open in a window beside the menu, and the menu shows your last 5 copies."
+          "Change a copy before you paste it: press Tab in the clipboard history for capitals, sorted lines, no extra spaces and more.",
+          "Now signed with our Apple Developer ID, so macOS asks for its permissions once more. In System Settings › Privacy & Security › Accessibility, remove Switchplate with −, then add it again with +. Do the same in Screen Recording if you use the deck's Freeze.",
+          "If you keep the Mac awake with the lid closed, open Settings › General and click Update… beside the lid-closed helper."
         ],
         "update" : {
-          "edSignature" : "56gEM+iaFylC9Rsjaly+4btpG1PLq5XPEMPw8Zg5tnxWdoKW1FvJkaWl1FZv3be1RAn9VicRTWBn/MdkYohmBg==",
-          "length" : 3467531,
-          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.2.0/Switchplate-1.2.0-update.zip"
+          "edSignature" : "zwumjZxC7apMgOLqzKiQl+MNFbeiguKNB5wDVXwcJUBdG8ubafhVvEocTQFwqHS7IvwsIM2xSxF0UDVp+pfVCw==",
+          "length" : 3576517,
+          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.3.0/Switchplate-1.3.0-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.3.0",
         "zip" : {
-          "edSignature" : "PJbhsuZ4K2B211TresbJMSx7KpbTpBqbLGpv4tuTnowbbuFzZ1LG/yl0nuH8EpcSBLAkoDmEsFhFfpXlGWAaBA==",
-          "length" : 3477440,
-          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.2.0/Switchplate-1.2.0.zip"
+          "edSignature" : "/ySN6x0vrXbs6IoHI2EKL4WWILc4PoeI8EMuUtS4WlAI22O/ihOl8t1r5rwomEFWnFBGmPFrBH3kKadmnnoEAQ==",
+          "length" : 3585236,
+          "url" : "https://github.com/explainsims/store/releases/download/switchplate-1.3.0/Switchplate-1.3.0.zip"
         }
       },
       "screenshots" : [
@@ -1623,9 +1626,13 @@
         {
           "dark" : "https://store.explainsims.com/shots/switchplate/7-dark.jpg",
           "light" : "https://store.explainsims.com/shots/switchplate/7-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/switchplate/8-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/switchplate/8-light.jpg"
         }
       ],
-      "summary" : "Keep the Mac awake for a while, always, or by itself while chosen apps are open, on power or with a TV, and with the lid closed too, even on battery, so whatever is running carries on while you carry the Mac; it stops at a battery level you choose or if the Mac gets hot. One-click switches for dark mode, hiding desktop icons, ejecting disks, emptying the Trash (it always asks first), locking the screen, Night Shift, Do Not Disturb and more. Chosen apps quit when you close their last window, and the keyboard and trackpad lock while you wipe them clean. New in 1.1: Deck, your iPhone or iPad as big buttons for the Mac on the same Wi-Fi (Keep awake, quick toggles, slides, sound, the TV through Throw, and buttons of your own), paired with a code and off until you switch it on.",
+      "summary" : "Keep the Mac awake for a while, always, or by itself while chosen apps are open, on power or with a TV, and with the lid closed too, even on battery, so whatever is running carries on while you carry the Mac; it stops at a battery level you choose or if the Mac gets hot. One-click switches for dark mode, hiding desktop icons, ejecting disks, emptying the Trash (it always asks first), locking the screen, Night Shift, Do Not Disturb and more. Chosen apps quit when you close their last window, and the keyboard and trackpad lock while you wipe them clean. New in 1.3: change a copy before you paste it. Press Tab in the clipboard history to paste text in capitals or lowercase, sorted, or without extra spaces, repeated lines or formatting. Also in 1.2 and later: Clipboard, with cut and paste for files in the Finder and, if you switch it on, a history of what you've copied that you can search and pin. Also in 1.1 and later: Deck, your iPhone or iPad as big buttons for the Mac on the same Wi-Fi (Keep awake, quick toggles, slides, sound, the TV through Throw, and buttons of your own), paired with a code and off until you switch it on.",
       "tagline" : "Keep awake (even with the lid closed), quick switches, quit on close and a cleaning lock, in one menu."
     },
     {
@@ -1838,5 +1845,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-22T13:37:55Z"
+  "updated" : "2026-12-22T13:38:38Z"
 }
