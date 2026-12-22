@@ -1,4 +1,4 @@
-Haul 1.4.1
+Haul 1.5.0
 Save video and audio from YouTube and well over a thousand other sites.
 Paste or drop a link, and Haul downloads it in the quality you like as
 a file that plays in QuickTime, Keynote, PowerPoint and on iPhones.
@@ -78,6 +78,23 @@ PARTS: JUST THE BITS YOU WANT
     File… (⇧⌘P) works on any video on your Mac.
   • In Chrome or Edge, press ⌃⇧I and ⌃⇧O as a video plays to mark parts,
     then click Haul's button and Send to Haul.
+
+
+SOUND AND PICTURE SEPARATELY
+
+  • Right-click a finished download, or one in History, and choose Split
+    Sound and Picture. Beside the video you get a silent copy of it
+    "(picture only)" and its sound on its own "(sound only)". The video
+    itself stays as it is.
+  • File › Split Sound and Picture of a File… does the same for any video
+    on your Mac, several at once if you like.
+  • To have every download split as it finishes, turn on Settings › Video
+    and Audio › Also save the sound and picture separately, or tick Sound
+    and Picture Separately in the quality menu. Turn off Keep the full
+    video too if you only want the two files.
+  • The picture is copied as it is, with no loss. The sound is saved in
+    the Audio only format (MP3 unless you change it; Original copies it
+    as it is).
 
 
 RECORD LIVE: A STREAM AS IT HAPPENS
