@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Mynah</title>
+    <item>
+      <title>Mynah 1.0.0</title>
+      <pubDate>Tue, 22 Dec 2026 15:07:01 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>The first version. Reads web pages, PDFs, books, documents, scanned pages and photos of pages aloud, and whatever you select in any app with one shortcut. 28 natural voices, or one made from your own, all on your Mac.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/mynah-1.0.0/Mynah-1.0.0-update.zip" length="35022487" type="application/octet-stream" sparkle:edSignature="myyo4miegh4PZISrwcSXU3eScA7jy/6ZfhFaijMv4BiYhdwjvFpw0kOfkgb3tGkY5EEqRAGBSfK7N2CUapaKBg=="/>
+    </item>
+  </channel>
+</rss>
