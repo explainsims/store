@@ -1699,26 +1699,26 @@
       "needs" : "Chrome or Microsoft Edge for picking files from pages and catching downloads (Trawl carries the extension and shows how to add it). A Google account only for Save to Drive",
       "readmeURL" : "https://store.explainsims.com/readme/trawl.txt",
       "release" : {
-        "build" : "17",
+        "build" : "18",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-17T08:43:56Z",
+        "date" : "2026-12-22T14:44:30Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Big files that stopped with “Changed on the site”, such as PDFs over 8 MB in Google Chat, now download. Files from sites that only send to a web browser no longer fail with “Link expired”: your browser downloads them, then Trawl puts them in the right folder and lists them. After updating, click Trawl in your browser’s toolbar once so the extension updates too."
+          "Downloads from sites that send one connection at a time, such as Filespace, now finish instead of stopping with a message about a secure connection. Links that start with http:// download too. If a site sends a web page instead of your file, Trawl says so and never saves the page as the file. After updating, click Trawl in your browser’s toolbar once so the extension updates too."
         ],
         "update" : {
-          "edSignature" : "EsUH2qrLs1G1J3rVa5oVNJOhfvg7QZ186ORWAUF+mmQNGEr7LvMDkcv9vnrpebR7JkqVLGjnomx2CU9bj0BcAQ==",
-          "length" : 2204502,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.4/Trawl-1.1.4-update.zip"
+          "edSignature" : "8efPrQe5pb35loW4FG3PZWheL4qpgHmvP0IUwEMolTO3rl1QQOyfctelL11MwnkHNgHpEWMit24SzHAA1fMiBQ==",
+          "length" : 2217381,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.5/Trawl-1.1.5-update.zip"
         },
-        "version" : "1.1.4",
+        "version" : "1.1.5",
         "zip" : {
-          "edSignature" : "kNeGBz3kToW8LL7VCzDxe9FtNxg5NuZi/IHx8DbAmdPbvIn8FlKn8VjOEmInPhw/Ugr7fJIJBPoLxxO2gVk8Aw==",
-          "length" : 2208744,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.4/Trawl-1.1.4.zip"
+          "edSignature" : "HuGAyALrYiMU6M979WWH1NpyJYbacrNuD/4u58ppt3qpt0K9pUg+0jpalxWJ4yqtei4WxiBGkC3zovOI9allBA==",
+          "length" : 2221623,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.5/Trawl-1.1.5.zip"
         }
       },
       "screenshots" : [
@@ -1845,5 +1845,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-22T13:38:38Z"
+  "updated" : "2026-12-22T14:44:30Z"
 }

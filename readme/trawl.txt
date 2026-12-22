@@ -1,4 +1,4 @@
-Trawl 1.1.4
+Trawl 1.1.5
 A download manager for your Mac that works with Chrome and Edge. Pick files from any page,
 download them properly, keep them tidy, and put them in Google Drive.
 
