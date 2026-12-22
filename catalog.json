@@ -884,6 +884,66 @@
       "tagline" : "Meeting notes and transcripts with names, in English or Tiếng Việt, made on your Mac. Record the room, or transcribe a file or Voice Memo."
     },
     {
+      "added" : "2026-12-22T12:50:12Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.pensdown",
+      "icon" : "https://store.explainsims.com/icons/pensdown.png",
+      "id" : "pensdown",
+      "internet" : "Only to check for updates. Exams and records stay on the Mac",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Pens Down",
+      "needs" : "macOS 26 or later. A projector, TV or second screen for the hall, and speakers (it also works in a window on the Mac alone)",
+      "readmeURL" : "https://store.explainsims.com/readme/pensdown.txt",
+      "release" : {
+        "build" : "2",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-22T12:50:12Z",
+        "minimumSystemVersion" : "26.0",
+        "notarized" : true,
+        "notes" : [
+          "The first version: a clock and every paper's finish time on the hall screen, announcements said on the minute, stops, added time and late arrivals, and a record as a PDF."
+        ],
+        "update" : {
+          "edSignature" : "ogy9Md9+qJMUvYaTdl78nd+fs1oGOoB2jz2STCS8pvBMnGwx2t5zq/kWfcdsTo+CVXW0WDFvKWtqSVrWoNYdCQ==",
+          "length" : 1436728,
+          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.0/Pens-Down-1.0.0-update.zip"
+        },
+        "version" : "1.0.0",
+        "zip" : {
+          "edSignature" : "J8KERizINVr7jn62tOM3lLDK+kJWslJMdRYIi+ez8a31gkXS/IsSZmGWCxpbsq6wexJLqksjNHVofFT2HrKUCA==",
+          "length" : 1441633,
+          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.0/Pens-Down-1.0.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/pensdown/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/pensdown/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/pensdown/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/pensdown/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/pensdown/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/pensdown/3-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/pensdown/4-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/pensdown/4-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/pensdown/5-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/pensdown/5-light.jpg"
+        }
+      ],
+      "summary" : "Runs the clock for an exam room. The hall screen shows the time, when each paper finishes, the finish times with extra time, and when people may leave. Announcements are said for you on the minute, with the paper's name when others are still working: reading time, start writing, 30 and 5 minutes remaining, stop writing. Choose which ones, and change the words. For a fire alarm, stop the clock: every paper stops, and the finish times move when it starts again. Add time to one paper, write down late arrivals and notes, and save a record of the exam as a PDF. If the Mac restarts, it carries on at the right time. A short practice exam lets you hear and see it all in the hall first. Pens Down isn't made or approved by any exam board.",
+      "tagline" : "A clock and announcer for exam halls, with every paper's finish time on the screen."
+    },
+    {
       "added" : "2026-11-12T08:05:24Z",
       "alternativeTo" : "Workona",
       "audience" : "everyone",
@@ -1774,5 +1834,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-17T08:43:56Z"
+  "updated" : "2026-12-22T12:50:12Z"
 }

@@ -1,0 +1,94 @@
+Pens Down 1.0.0
+A clock and announcer for exam halls. It shows the time and when each
+paper finishes on the hall's screen, and says the announcements for you.
+
+
+WHAT'S IN THIS FOLDER
+
+  • Pens Down.app: the app
+  • Read Me.txt: this file
+
+
+BEFORE YOU START
+
+  • An Apple Silicon Mac (M1 or later) running macOS 26 or later.
+  • A projector, TV or second screen for the hall, and speakers. It also
+    works on the Mac alone, in a window you can make full screen.
+
+
+INSTALL
+
+  1. If you already have Pens Down, quit it. Then drag Pens Down into your
+     Applications folder, replacing the old copy.
+  2. Open Pens Down from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
+
+
+BEFORE YOUR FIRST EXAM
+
+  • Try it in the hall. Click Try a Short Exam (also in the File menu): two
+    made-up papers finish in a few minutes, so you hear and see everything.
+  • Connect the hall's screen and set it to extend, not mirror. If the hall
+    shows a copy of your Mac's screen, Pens Down offers to stop mirroring.
+  • In Settings, Voice, choose the hall's speakers and click Hear It from
+    the back of the room.
+
+
+USING Pens Down
+
+  • New Exam: add each paper with its writing time. Tick 25% or 50% extra
+    time, or add another amount, and the finish times are worked out.
+
+  • Said as: how a paper's name is spoken. "Physics SL" is said as "Physics
+    standard level" unless you type something else.
+
+  • Show on the Hall Screen shows the papers while people come in.
+
+  • Start Reading Time at 9:00: it starts by itself, exactly then. You can
+    cancel until it starts. If the planned time has passed, it starts at
+    the next whole minute.
+
+  • While it's on, the window shows what's said next. Say It Now says a
+    "minutes remaining" line early, with the minutes that are really left.
+    Skip leaves one out. "Stop writing" is never said early.
+
+  • Stop the Clock, for a fire alarm: every paper stops, and the hall
+    screen says so. Start it again and every finish time moves by the whole
+    minutes it was stopped, rounded up, so nobody loses a second.
+
+  • Add Time gives more minutes to one paper.
+
+  • Late Arrival and Note go in the record. Use seat or candidate numbers,
+    not names.
+
+  • Say… says anything you type, or a line you've made ready in Settings.
+
+  • Finish the Exam keeps its record. Save it as a PDF or print it.
+
+
+GOOD TO KNOW
+
+  • The Mac and the hall screen stay awake while an exam is on. Use the
+    charger, and don't close the lid.
+
+  • If the Mac restarts, open Pens Down again. It carries on at the right
+    time. Anything that should have been said meanwhile is written in the
+    record as not said.
+
+  • The Mac's own voice says the announcements. The words can be changed
+    in Settings, Words.
+
+  • The leaving and late arrival times start from an older IB notice, and
+    the 30 and 5 minute announcements are only a common choice. Check them
+    against your exam board's current rules. They can all be changed.
+
+  • Exams and records stay on this Mac. Pens Down uses the internet only to
+    check for updates.
+
+  • To update: choose Check for Updates… in the Pens Down menu.
+
+  • To uninstall: quit Pens Down and drag it from Applications to the Trash.
+
+  • Pens Down is free and open source. It isn't from the App Store, but Apple
+    has checked it for harmful software (notarized it). It isn't made or
+    approved by the IB or any exam board.
