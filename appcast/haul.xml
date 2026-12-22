@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.4.1</title>
-      <pubDate>Thu, 17 Dec 2026 02:23:50 +0000</pubDate>
-      <sparkle:version>37</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <title>Haul 1.5.0</title>
+      <pubDate>Tue, 22 Dec 2026 13:37:55 +0000</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Vimeo videos download again without signing in, including ones shown on other sites' pages. They save as MP4, with their captions. If a video really is private, Haul now says which site wants the sign-in. File names no longer end in empty brackets when a site gives no date, and a download that carries on after a restart keeps its captions. Haul now needs macOS 26 or later, and has its look.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.4.1/Haul-1.4.1-update.zip" length="29284836" type="application/octet-stream" sparkle:edSignature="5EzlmC+R/ucQFy1DfV5x9d+VXIzrxjRGFaOhhYcLzUgeyEPtWwP8sk6OllILadaHhjOahwgIF+4XgCBeJRPMCQ=="/>
+      <description><![CDATA[<ul><li>Split Sound and Picture: save any download, or a video on your Mac, as a silent copy and its sound on its own.</li><li>To do it for every download, turn on “Also save the sound and picture separately” in Settings › Video and Audio.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.5.0/Haul-1.5.0-update.zip" length="29310737" type="application/octet-stream" sparkle:edSignature="oRFKbz0uEx8qH+XqgWtKwkesDoqb0a7QMQ5GGGkS+9sU4jdRPWZUC56eIqzb/WsmHv3dxC8R8g3U9g/WxVU1CA=="/>
     </item>
   </channel>
 </rss>
