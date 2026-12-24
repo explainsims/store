@@ -3,14 +3,14 @@
   <channel>
     <title>Hem</title>
     <item>
-      <title>Hem 1.1.2</title>
-      <pubDate>Fri, 04 Dec 2026 15:32:04 +0000</pubDate>
-      <sparkle:version>17</sparkle:version>
-      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Hem 1.2.0</title>
+      <pubDate>Thu, 24 Dec 2026 13:34:30 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A smaller download: this version is made for Macs with Apple silicon. Nothing else changes.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.1.2/Hem-1.1.2-update.zip" length="1486390" type="application/octet-stream" sparkle:edSignature="VSn5mWZwV/4FuAhvUse0xB157oBsDyhlVrJ0WeJZz/PNerZR4O6XTZJyo8kWYuCtYvieAvRqGj0hH+Tp5tm+AQ=="/>
+      <description><![CDATA[<ul><li>Ticks on the left and right edges are stronger, because they're harder to feel there, and you get a double bump at 0% and 100%. Hem now needs macOS 26, and is signed by its developer with Apple. macOS needs Accessibility allowed again: in System Settings › Privacy &amp; Security › Accessibility, select Hem and click −, then click + and choose Hem in Applications. Switching it off and on isn't enough.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/hem-1.2.0/Hem-1.2.0-update.zip" length="1503455" type="application/octet-stream" sparkle:edSignature="gI4MD1ZNoAsEvQMQOd96kZO/aEMwAwvBMYGiACeR2fhUsC2+4OcINU3dHZFjBG3hsYAuc9x/9YXD8oNRzMUrBA=="/>
     </item>
   </channel>
 </rss>
