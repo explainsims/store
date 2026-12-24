@@ -657,25 +657,26 @@
       "name" : "Hem",
       "readmeURL" : "https://store.explainsims.com/readme/hem.txt",
       "release" : {
-        "build" : "17",
+        "build" : "18",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-04T15:32:04Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-24T13:34:30Z",
+        "minimumSystemVersion" : "26.0",
+        "notarized" : true,
         "notes" : [
-          "A smaller download: this version is made for Macs with Apple silicon. Nothing else changes."
+          "Ticks on the left and right edges are stronger, because they're harder to feel there, and you get a double bump at 0% and 100%. Hem now needs macOS 26, and is signed by its developer with Apple. macOS needs Accessibility allowed again: in System Settings › Privacy & Security › Accessibility, select Hem and click −, then click + and choose Hem in Applications. Switching it off and on isn't enough."
         ],
         "update" : {
-          "edSignature" : "VSn5mWZwV/4FuAhvUse0xB157oBsDyhlVrJ0WeJZz/PNerZR4O6XTZJyo8kWYuCtYvieAvRqGj0hH+Tp5tm+AQ==",
-          "length" : 1486390,
-          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.2/Hem-1.1.2-update.zip"
+          "edSignature" : "gI4MD1ZNoAsEvQMQOd96kZO/aEMwAwvBMYGiACeR2fhUsC2+4OcINU3dHZFjBG3hsYAuc9x/9YXD8oNRzMUrBA==",
+          "length" : 1503455,
+          "url" : "https://github.com/explainsims/store/releases/download/hem-1.2.0/Hem-1.2.0-update.zip"
         },
-        "version" : "1.1.2",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "vk0iSzmNTCM1sRrKkzjbHn4y2ZsUBzVyV4H5q12rfGDc7s7CcJ43vlJhp7ftNJgzbFMOleySKc9fyaU655vRDw==",
-          "length" : 1491268,
-          "url" : "https://github.com/explainsims/store/releases/download/hem-1.1.2/Hem-1.1.2.zip"
+          "edSignature" : "OghSu90oalSowP8mnHAe9AXEozNS5uoGDcR71t9xMoAcXX8uBMKi5DH+koAh9GMb2rsUj3vfkNBX66T/krKWCg==",
+          "length" : 1506926,
+          "url" : "https://github.com/explainsims/store/releases/download/hem-1.2.0/Hem-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1906,5 +1907,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-22T15:07:01Z"
+  "updated" : "2026-12-24T13:34:30Z"
 }
