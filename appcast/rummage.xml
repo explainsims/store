@@ -3,16 +3,14 @@
   <channel>
     <title>Rummage</title>
     <item>
-      <title>Rummage 2.4.1</title>
-      <pubDate>Fri, 25 Dec 2026 05:22:46 +0000</pubDate>
-      <sparkle:version>57</sparkle:version>
-      <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+      <title>Rummage 2.5.0</title>
+      <pubDate>Fri, 25 Dec 2026 08:59:19 +0000</pubDate>
+      <sparkle:version>63</sparkle:version>
+      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>New: Share… in the right-click menu and the Items menu, for AirDrop, Messages, Mail, Notes and more. It works on several files at once, and on files inside a zip.
-Columns view now has the full right-click menu.
-In Columns, New Folder, Paste and Make Zip work in the column you're in, and every open column stays up to date.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.4.1/Rummage-2.4.1-update.zip" length="12583174" type="application/octet-stream" sparkle:edSignature="QuNJVl9WBQKGSAO3mlgSgUO11VLrvkXhZ62xuDAvIoFiCXBIYmuktJMlHnrfaVNkjsBWfn/20VN/LyngzkGjDg=="/>
+      <description><![CDATA[<ul><li>Press Space on an Excel, CSV or OpenDocument file to see it in a clean grid, with every sheet, Find, and the sum and average of the cells you select.</li><li>New: Open in Google Drive in the right-click menu. It uploads a copy and opens it in your browser; Word, Excel, PowerPoint, CSV and text files become Google Docs, Sheets and Slides. You sign in to Google the first time.</li><li>Password-protected RAR and 7-Zip archives open, and so do RARs in parts and .zst files. Make Zip with Password… locks files in a new zip, and Check Archive looks for damage.</li><li>Work on archives shows its progress, with Pause and Cancel.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.5.0/Rummage-2.5.0-update.zip" length="13976537" type="application/octet-stream" sparkle:edSignature="qB9vMaI6j/e84FrtSieA+HmPds+alBVOOw01qf7fOih3psQ2uQSDUEiabZfxwcGQ4Lj6CEutoI9xqHjR9JeFAQ=="/>
     </item>
   </channel>
 </rss>

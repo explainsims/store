@@ -1,4 +1,4 @@
-Rummage 2.4.1
+Rummage 2.5.0
 Find any file on your Mac by its name, dates, size, kind or anything else, straight
 from the disk. Find files by what's in them: Rummage reads your documents and
 pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
@@ -53,6 +53,20 @@ USING Rummage AS A FINDER
 
   • Zips, 7-Zip, RAR, tar and disk images (ISO) open like folders: look
     inside, Quick Look a file, drag it out, or right-click → Extract Here.
+    If one has a password, Rummage asks for it. Right-click → Check Archive
+    looks for damage, and Make Zip with Password… locks files in a new zip.
+
+  • Spreadsheets: press Space on an Excel, CSV or OpenDocument file to see
+    it in a clean grid, with every sheet, Find (⌘F) and the sum and average
+    of the cells you select. Space or Esc closes it. Prefer macOS's Quick
+    Look? Turn the grid off in Settings → Browsing.
+
+  • Open in Google Drive: right-click a file. Rummage uploads a copy to your
+    Google Drive and opens it in your browser; Word, Excel, PowerPoint, CSV
+    and text files become Google Docs, Sheets and Slides. The first time, you
+    sign in to Google. Settings → Browsing → Google Drive has your accounts
+    and which browser each one opens in. Rummage can only see the files it
+    uploads, nothing else in your Drive.
 
   • Drag files to copy or move them (⌘ moves, ⌥ copies). The
     queue at the bottom shows progress, can pause, and asks what to do when a

@@ -1080,32 +1080,36 @@
       "bundleID" : "com.lennoxmeldrum.rummage",
       "icon" : "https://store.explainsims.com/icons/rummage.png",
       "id" : "rummage",
+      "internet" : "Its reading model, once, if you turn on searching by meaning; Google Drive if you use Open in Google Drive; and update checks",
       "kind" : "tools",
       "licence" : "MIT",
       "name" : "Rummage",
-      "needs" : "macOS 26 or later. Searching by meaning needs a one-time download of its reading model (about 0.9 GB)",
+      "needs" : "macOS 26 or later. Searching by meaning needs a one-time download of its reading model (about 0.9 GB). A Google account only for Open in Google Drive",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "57",
+        "build" : "63",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-25T05:22:46Z",
+        "date" : "2026-12-25T08:59:19Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "New: Share… in the right-click menu and the Items menu, for AirDrop, Messages, Mail, Notes and more. It works on several files at once, and on files inside a zip.\nColumns view now has the full right-click menu.\nIn Columns, New Folder, Paste and Make Zip work in the column you're in, and every open column stays up to date."
+          "Press Space on an Excel, CSV or OpenDocument file to see it in a clean grid, with every sheet, Find, and the sum and average of the cells you select.",
+          "New: Open in Google Drive in the right-click menu. It uploads a copy and opens it in your browser; Word, Excel, PowerPoint, CSV and text files become Google Docs, Sheets and Slides. You sign in to Google the first time.",
+          "Password-protected RAR and 7-Zip archives open, and so do RARs in parts and .zst files. Make Zip with Password… locks files in a new zip, and Check Archive looks for damage.",
+          "Work on archives shows its progress, with Pause and Cancel."
         ],
         "update" : {
-          "edSignature" : "QuNJVl9WBQKGSAO3mlgSgUO11VLrvkXhZ62xuDAvIoFiCXBIYmuktJMlHnrfaVNkjsBWfn/20VN/LyngzkGjDg==",
-          "length" : 12583174,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.1/Rummage-2.4.1-update.zip"
+          "edSignature" : "qB9vMaI6j/e84FrtSieA+HmPds+alBVOOw01qf7fOih3psQ2uQSDUEiabZfxwcGQ4Lj6CEutoI9xqHjR9JeFAQ==",
+          "length" : 13976537,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.0/Rummage-2.5.0-update.zip"
         },
-        "version" : "2.4.1",
+        "version" : "2.5.0",
         "zip" : {
-          "edSignature" : "PEeWNM9mGQN6htOI8aoexrNaQ6TgrhLtGh7KA9QDj1qIowl7oed0ZOTmpPH8ZZ4JvMA4OXfuZRo7Eu2oH5UhAA==",
-          "length" : 12591031,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.1/Rummage-2.4.1.zip"
+          "edSignature" : "jvLgxFGDJD3faz53lSeYSBFMuuo0MwYM8+zXpTzegY8EaBX3jKmdU/fdToM8VqStblkuGxsAju4ryhaBhDa5Cg==",
+          "length" : 13984765,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.0/Rummage-2.5.0.zip"
         }
       },
       "screenshots" : [
@@ -1150,7 +1154,7 @@
           "light" : "https://store.explainsims.com/shots/rummage/10-light.jpg"
         }
       ],
-      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. New in 2.4, Sync compares two folders, copies what's new onto a disk, makes an exact copy, or keeps both the same: you see every change first, files it replaces or removes are kept for 30 days with Put Back, and it can run by itself when a disk is connected, when files change or every day. Opens Find Any File's saved searches.",
+      "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. New in 2.4, Sync compares two folders, copies what's new onto a disk, makes an exact copy, or keeps both the same: you see every change first, files it replaces or removes are kept for 30 days with Put Back, and it can run by itself when a disk is connected, when files change or every day. New in 2.5, Space opens Excel, CSV and OpenDocument files in a clean grid, Open in Google Drive turns a file into a Google Doc, Sheet or Slides, and archives with passwords open, get checked and get made. Opens Find Any File's saved searches.",
       "tagline" : "Find any file, even by what's in it. Browse and sync your folders too."
     },
     {
@@ -1908,5 +1912,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-25T08:58:42Z"
+  "updated" : "2026-12-25T08:59:19Z"
 }
