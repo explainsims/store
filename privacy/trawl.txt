@@ -5,10 +5,10 @@ covers signing in to Google from Rummage, which uses the same sign-in
 (Google calls it Keys4Apps). Last updated 25 December 2026.
 
 
-SIGNING IN TO GOOGLE (TRAWL AND RUMMAGE)
+SIGNING IN TO GOOGLE
 
-  • You only need it to put files in Google Drive. Everything else works
-    without it.
+  • In Trawl and in Rummage, you only need it to put files in Google
+    Drive. Everything else works without it.
   • The apps ask Google for your name and email address, to show which
     account you're using, and for permission to work with the files you
     put in Google Drive with these apps. They can't see anything else in
