@@ -1766,20 +1766,20 @@
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-25T08:56:38Z",
+        "date" : "2026-12-25T08:58:42Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Signing in to Google Drive with a personal Google account works again: an update on 10 December's side broke it. If you had signed in with a personal account, sign in once more under Settings → Google Drive. SSIS accounts carry on as before."
+          "Signing in to Google Drive with a personal Google account works again. If you signed in with one before, sign in once more under Settings → Google Drive. SSIS accounts carry on as before."
         ],
         "update" : {
-          "edSignature" : "RsrveCZgrSrkfFwKVUnhDJdrRJ4nclcQTfYFXGANgWb/6WijLbWTD38PBRBvATB/9Vk3q6QCKISWDHrxMqbJBQ==",
+          "edSignature" : "9j4t8MiU2eYk3k1wrH2dDNtX2IMStbyN33NVNxP5f9RaGbZ2261gSeSB+QHRwExuMcoQ9dwieX9YcRq7Y8uaBA==",
           "length" : 2217410,
           "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6-update.zip"
         },
         "version" : "1.1.6",
         "zip" : {
-          "edSignature" : "HcAHl84jGHAX+7RZbGZ1INm2a0NsZ6ku2yJEiqhLr6fsDjjQnl1pAQKP2pIsgHCpdRwFig09YkudeIG2naxUAg==",
+          "edSignature" : "KBaFN6NNeM0Og4C4brg3IeMMX7/H9Wu88trDCkQmmApp8LuR0dkT35JLlNN2yV72/ZEBtHQW5MAk4Vl8jdhXAA==",
           "length" : 2221652,
           "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6.zip"
         }
@@ -1908,5 +1908,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-25T08:56:38Z"
+  "updated" : "2026-12-25T08:58:42Z"
 }
