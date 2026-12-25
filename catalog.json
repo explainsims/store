@@ -1086,26 +1086,26 @@
       "needs" : "macOS 26 or later. Searching by meaning needs a one-time download of its reading model (about 0.9 GB)",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "53",
+        "build" : "57",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-16T07:59:42Z",
+        "date" : "2026-12-25T05:22:46Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "New: Sync. Compare two folders, copy what’s new and changed, make an exact copy, or keep both the same. You see every change before it happens, files changed on both sides wait for you, and anything replaced or removed is kept for 30 days with Put Back. Syncs can run by themselves when a disk is connected, when files change, every hour or every day. Find it in the sidebar (⇧⌘Y). This version needs macOS 26 or later."
+          "New: Share… in the right-click menu and the Items menu, for AirDrop, Messages, Mail, Notes and more. It works on several files at once, and on files inside a zip.\nColumns view now has the full right-click menu.\nIn Columns, New Folder, Paste and Make Zip work in the column you're in, and every open column stays up to date."
         ],
         "update" : {
-          "edSignature" : "0hfCmNeGO42ioGKWRm++xnHPD1u7b+HUE3+drslC/4JAZKJrePfCmOmFIjr74ZiJhBKkX53R8LtbWO6JF8t4Aw==",
-          "length" : 12550073,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.0/Rummage-2.4.0-update.zip"
+          "edSignature" : "QuNJVl9WBQKGSAO3mlgSgUO11VLrvkXhZ62xuDAvIoFiCXBIYmuktJMlHnrfaVNkjsBWfn/20VN/LyngzkGjDg==",
+          "length" : 12583174,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.1/Rummage-2.4.1-update.zip"
         },
-        "version" : "2.4.0",
+        "version" : "2.4.1",
         "zip" : {
-          "edSignature" : "8DlfPF7hMDTmPk7ohwzw1+BL3Xyk/s2RRxexAJw/T8uzykMKz8/x+Lc4rQ5sJC4oo30oP3dP+iFAbW6I1PfQDQ==",
-          "length" : 12557916,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.0/Rummage-2.4.0.zip"
+          "edSignature" : "PEeWNM9mGQN6htOI8aoexrNaQ6TgrhLtGh7KA9QDj1qIowl7oed0ZOTmpPH8ZZ4JvMA4OXfuZRo7Eu2oH5UhAA==",
+          "length" : 12591031,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.4.1/Rummage-2.4.1.zip"
         }
       },
       "screenshots" : [
@@ -1907,5 +1907,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-24T13:34:30Z"
+  "updated" : "2026-12-25T05:22:46Z"
 }

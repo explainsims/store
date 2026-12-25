@@ -1,4 +1,4 @@
-Rummage 2.4.0
+Rummage 2.4.1
 Find any file on your Mac by its name, dates, size, kind or anything else, straight
 from the disk. Find files by what's in them: Rummage reads your documents and
 pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
@@ -48,8 +48,8 @@ USING Rummage AS A FINDER
 
   • Views: List (⌘1), Tree (⌘2), Icons (⌘3) and Columns (⌘4). ⇧⌘P shows the
     preview beside the list, ⌥⌘2 shows two folders side by side (Tab switches
-    between them), ⇧⌘. shows hidden files. In a Git project a Git column shows
-    what's changed.
+    between them), ⇧⌘. shows hidden files. Right-click works in all of them.
+    In a Git project a Git column shows what's changed.
 
   • Zips, 7-Zip, RAR, tar and disk images (ISO) open like folders: look
     inside, Quick Look a file, drag it out, or right-click → Extract Here.
@@ -92,8 +92,8 @@ USING Rummage TO SEARCH
   • Results show as a List (⌘1), a Tree of folders (⌘2) or Icons (⌘3). Set "Inside
     archives" under the rules to look in zips too. Space shows Quick Look, ⌘R
     shows a file in the Finder, ⌘O opens it, ⌘⌫ moves it to the Trash. Right-click
-    for everything else (Open With, Copy Path, Get Info, Rename, Label…). The
-    filter field narrows the list.
+    for everything else (Open With, Share, Copy Path, Get Info, Rename,
+    Label…). The filter field narrows the list.
 
   • Recent and saved searches are in the sidebar. Save a search with ⌘S.
     Find Any File's saved searches (.faf) open too. To clear recent
