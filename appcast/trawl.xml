@@ -3,14 +3,14 @@
   <channel>
     <title>Trawl</title>
     <item>
-      <title>Trawl 1.1.5</title>
-      <pubDate>Tue, 22 Dec 2026 14:44:30 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+      <title>Trawl 1.1.6</title>
+      <pubDate>Fri, 25 Dec 2026 08:56:38 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Downloads from sites that send one connection at a time, such as Filespace, now finish instead of stopping with a message about a secure connection. Links that start with http:// download too. If a site sends a web page instead of your file, Trawl says so and never saves the page as the file. After updating, click Trawl in your browser’s toolbar once so the extension updates too.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.5/Trawl-1.1.5-update.zip" length="2217381" type="application/octet-stream" sparkle:edSignature="8efPrQe5pb35loW4FG3PZWheL4qpgHmvP0IUwEMolTO3rl1QQOyfctelL11MwnkHNgHpEWMit24SzHAA1fMiBQ=="/>
+      <description><![CDATA[<ul><li>Signing in to Google Drive with a personal Google account works again: an update on 10 December's side broke it. If you had signed in with a personal account, sign in once more under Settings → Google Drive. SSIS accounts carry on as before.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6-update.zip" length="2217410" type="application/octet-stream" sparkle:edSignature="RsrveCZgrSrkfFwKVUnhDJdrRJ4nclcQTfYFXGANgWb/6WijLbWTD38PBRBvATB/9Vk3q6QCKISWDHrxMqbJBQ=="/>
     </item>
   </channel>
 </rss>

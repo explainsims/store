@@ -1,0 +1,56 @@
+Trawl privacy
+Trawl has no ads and no analytics, and there's no Trawl server: nothing
+about you, your browsing or your files is ever sent to us. This page also
+covers signing in to Google from Rummage, which uses the same sign-in
+(Google calls it Keys4Apps). Last updated 25 December 2026.
+
+
+SIGNING IN TO GOOGLE (TRAWL AND RUMMAGE)
+
+  • You only need it to put files in Google Drive. Everything else works
+    without it.
+  • The apps ask Google for your name and email address, to show which
+    account you're using, and for permission to work with the files you
+    put in Google Drive with these apps. They can't see anything else in
+    your Drive.
+  • A file goes to Google Drive only when you ask for it, or when you've
+    set Trawl to put downloads there. It goes straight from your Mac to
+    Google.
+  • Your sign-in is kept in a file on your Mac that only your account can
+    read. It's never sent to anyone but Google.
+  • What the apps get from Google is used only to do this. It's never
+    sold, shared, used for ads or used to train AI.
+  • To stop: sign out in the app's settings, which deletes the sign-in
+    from your Mac and asks Google to cancel it. You can also remove
+    Keys4Apps at myaccount.google.com, under Security, Your connections
+    to third-party apps and services.
+
+
+WHAT TRAWL'S EXTENSION USES
+
+  • The links and pictures on a page, when you ask Trawl to look at it.
+  • The downloads you start, so Trawl can take them over.
+  • A site's cookies, so Trawl can download files from sites you're
+    signed in to. Each cookie goes only to the site it belongs to.
+  • All of this goes to Trawl on your own Mac, and nowhere else.
+
+
+WHAT TRAWL KEEPS ON YOUR MAC
+
+  • Your settings and your list of downloads.
+  • Finished downloads, in a history for 90 days (up to 1,000 of them).
+  • The cookies a download needs, in a file only your account can read,
+    until that download is done.
+
+
+THE INTERNET
+
+  • Trawl goes online to download what you pick, to use Google Drive if
+    you've signed in, and to check for updates on store.explainsims.com.
+    The update check sends nothing about you or your downloads.
+
+
+GOOD TO KNOW
+
+  • Trawl is free and open source.
+  • Questions: use Feedback on Trawl's page in Storefront.
