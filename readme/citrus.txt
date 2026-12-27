@@ -18,7 +18,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • An Apple Silicon Mac (M1 or later) running macOS 14 Sonoma or newer.
+  • An Apple Silicon Mac (M1 or later) running macOS 26 Tahoe or newer.
   • For the tools in step 3: an internet connection, a few GB of free
     space and your Mac password. Allow 10–20 minutes the first time.
 
@@ -49,14 +49,17 @@ USING CITRUS
                     images  Medium (1280 px), Small (640 px), compress,
                             rotate, remove background, copy text (reads
                             text in the picture), strip metadata
-                      More  Remove white (a signature or logo on white
+                      More  Straighten page (a photo or crooked scan of a
+                            page made flat, level and evenly lit),
+                            Remove white (a signature or logo on white
                             becomes see-through), favicon set; and with
                             several pictures: One PDF, Stack, Side by side,
                             Contact sheet, Animated GIF
                     PDFs    split (or merge several), compress, rotate,
                             Protect with a password (Unlock on a protected
                             PDF), copy text, strip metadata
-                      More  2 or 4 per sheet (handouts), Booklet, Page
+                      More  Straighten page (for scans), 2 or 4 per sheet
+                            (handouts), Booklet, Page
                             numbers, Odd pages, Even pages, Pictures (saves
                             the pictures inside); and with two PDFs:
                             Fronts + backs (two one-sided scans in order)
@@ -98,6 +101,10 @@ USING CITRUS
     symbols only: a password with accents makes a PDF that Preview can't
     open. Citrus can't get a forgotten password back. Unlock saves a copy
     with no password, and needs the password that allows changes.
+
+  • Straighten page works best when the whole page is in the photo, on a
+    darker surface. A hand's shadow with a hard edge can leave a faint line.
+    In a scanned PDF, text that could be selected no longer can.
 
   • Booklet: print the result double-sided, flipping on the short edge,
     then fold the stack in half.

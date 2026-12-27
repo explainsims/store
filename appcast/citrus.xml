@@ -3,14 +3,14 @@
   <channel>
     <title>Citrus</title>
     <item>
-      <title>Citrus 1.3.1</title>
-      <pubDate>Wed, 09 Dec 2026 15:51:30 +0000</pubDate>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Citrus 1.4.0</title>
+      <pubDate>Sun, 27 Dec 2026 16:34:33 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Two small fixes. On a new install, the window that offers to install Citrus's tools now lands on top of your other windows instead of sometimes opening behind them. And when something can't be done, the message on the wheel no longer starts with &quot;error:&quot;.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.3.1/Citrus-1.3.1-update.zip" length="24313315" type="application/octet-stream" sparkle:edSignature="FOEugB7qEejGppyZlw4KcZ+r+9HF3kB2uCgXbsQivRl15tYDdP2XSSEB3pHQMJJiyQ4Uq1MQW6G69Bx8KditBQ=="/>
+      <description><![CDATA[<ul><li>New: Straighten page, under More on the Tools wheel. Drop a photo of a page and it's squared up, cropped to the page and its shadows taken off; a crooked scan is levelled, and a scanned PDF is done page by page. GIFs made from videos and pictures are smaller and at least as sharp. Citrus now needs macOS 26 or later.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.4.0/Citrus-1.4.0-update.zip" length="24678716" type="application/octet-stream" sparkle:edSignature="lVC3ApH3ZqoU9deWFT1KfT1kfljFFvkE6Q3yc4mpdb9G0PmjzMLzzJHlk8fmb9fe2y2+vAe2lTcgoqWuN4fJDA=="/>
     </item>
   </channel>
 </rss>
