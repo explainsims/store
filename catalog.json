@@ -1171,26 +1171,26 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "32",
+        "build" : "33",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-11T14:37:38Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-27T16:35:15Z",
+        "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Step numbers: click to drop 1, 2, 3 badges, drag for a pointer, and Renumber Steps after deleting one. Copy Text copies the words in a picture, and Select Text lets you drag across just some. Record Screen (⇧⌘8) records an area, a window or the whole screen with your microphone, the Mac's sound, clicks and shortcuts; then trim it, let it zoom in where you clicked, and export an MP4 or GIF. Text now shows outlined as you type, and clicking with the Text tool works again (a click starts the text; typing alone no longer does). The first time you record with a microphone, macOS asks to let Scrawl use it."
+          "GIFs of your screen recordings are smaller: a little on a plain screen, about half the size when a video or photos are in the picture. They take a bit longer to make. Scrawl now needs macOS 26 or later."
         ],
         "update" : {
-          "edSignature" : "KxdckTVCOsQZydQuW1gwyjxVKdMLNqwusIqsSmsoxO46N3qP9t0r6uPU/XA8D/7kQiQ0ZXj4v+oorW/hwYpPAg==",
-          "length" : 2102686,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.4.6/Scrawl-1.4.6-update.zip"
+          "edSignature" : "WKWZqv/YM5i549QUslbTbsxYF5RJDGAztSWYn6ocm62hMa5wNmZvJmPZi6sB9yDeu3iLIb15Hd6p4MGfZZGwCw==",
+          "length" : 2420293,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.0/Scrawl-1.5.0-update.zip"
         },
-        "version" : "1.4.6",
+        "version" : "1.5.0",
         "zip" : {
-          "edSignature" : "MKvz2ECNhAwplZO3n42sUGdcnUpO96SMrOH850n2FHiSAfgrpWgd5mvblDCrDljs2hrxKMM8K0pYoq8RQUgoAA==",
-          "length" : 2107861,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.4.6/Scrawl-1.4.6.zip"
+          "edSignature" : "obiCTFbkr7aieSJ/IrJIMwjdnoe1BXZeb2isQoCZ2YMVteI3kkUsRXVOHnJv07DIf6Bjb3ezpz2KkI0+6EdWBg==",
+          "length" : 2425510,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.0/Scrawl-1.5.0.zip"
         }
       },
       "screenshots" : [
@@ -1915,5 +1915,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-27T16:34:33Z"
+  "updated" : "2026-12-27T16:35:15Z"
 }
