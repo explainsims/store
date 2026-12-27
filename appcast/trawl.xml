@@ -3,14 +3,14 @@
   <channel>
     <title>Trawl</title>
     <item>
-      <title>Trawl 1.1.6</title>
-      <pubDate>Fri, 25 Dec 2026 09:12:19 +0000</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <title>Trawl 1.2.0</title>
+      <pubDate>Sun, 27 Dec 2026 15:54:15 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Signing in to Google Drive with a personal Google account works again. If you signed in with one before, sign in once more under Settings → Google Drive. SSIS accounts carry on as before.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6-update.zip" length="2217410" type="application/octet-stream" sparkle:edSignature="7DqTswliugTJwQzK3rRNU7OTB/pH6AXBIVK55BLDjOSY1T2mtEjquESedygjApXBwJAaxRz2hd/wo+fH25/eAA=="/>
+      <description><![CDATA[<ul><li>Big files finish sooner when some connections are slow: a connection that's done helps the slowest one, and one that gets stuck is replaced after a few seconds. The Mac stays awake while Trawl downloads (there's a switch in Settings → General). A file that won't fit on the disk says so at the start. The browser extension hasn't changed.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0-update.zip" length="2260037" type="application/octet-stream" sparkle:edSignature="8Pd/G1gudw2bBt51Q+8JPyP5AS5ehjqkOyqE4oG69ELdyarjLHW5tgk9+LU49Nyrs9LlekQFm0eEwLUF8n3HAw=="/>
     </item>
   </channel>
 </rss>

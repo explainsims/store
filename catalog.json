@@ -1766,26 +1766,26 @@
       "privacyURL" : "https://store.explainsims.com/privacy/trawl.txt",
       "readmeURL" : "https://store.explainsims.com/readme/trawl.txt",
       "release" : {
-        "build" : "19",
+        "build" : "22",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-25T09:12:19Z",
+        "date" : "2026-12-27T15:54:15Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Signing in to Google Drive with a personal Google account works again. If you signed in with one before, sign in once more under Settings → Google Drive. SSIS accounts carry on as before."
+          "Big files finish sooner when some connections are slow: a connection that's done helps the slowest one, and one that gets stuck is replaced after a few seconds. The Mac stays awake while Trawl downloads (there's a switch in Settings → General). A file that won't fit on the disk says so at the start. The browser extension hasn't changed."
         ],
         "update" : {
-          "edSignature" : "7DqTswliugTJwQzK3rRNU7OTB/pH6AXBIVK55BLDjOSY1T2mtEjquESedygjApXBwJAaxRz2hd/wo+fH25/eAA==",
-          "length" : 2217410,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6-update.zip"
+          "edSignature" : "8Pd/G1gudw2bBt51Q+8JPyP5AS5ehjqkOyqE4oG69ELdyarjLHW5tgk9+LU49Nyrs9LlekQFm0eEwLUF8n3HAw==",
+          "length" : 2260037,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0-update.zip"
         },
-        "version" : "1.1.6",
+        "version" : "1.2.0",
         "zip" : {
-          "edSignature" : "7oPcEYL0kGSZwDkaz0jwWxzQZmpdXYjbvyz8VG6SyDSwpmtFywMdj41fuE4bNjdVF63P8rPneoJbprQUgy7iBg==",
-          "length" : 2221652,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.1.6/Trawl-1.1.6.zip"
+          "edSignature" : "Xq88W4jOmOjnO51pTLhYveG/XN8GuCphzdc5xELiqhEb/OHKXWhOCEt2kjt7K38BxSg/WEAxPIyOwYpm+pTKDQ==",
+          "length" : 2264386,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0.zip"
         }
       },
       "screenshots" : [
@@ -1912,5 +1912,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-25T09:12:19Z"
+  "updated" : "2026-12-27T15:54:15Z"
 }

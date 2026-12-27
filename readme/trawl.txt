@@ -1,4 +1,4 @@
-Trawl 1.1.6
+Trawl 1.2.0
 A download manager for your Mac that works with Chrome and Edge. Pick files from any page,
 download them properly, keep them tidy, and put them in Google Drive.
 
@@ -82,6 +82,13 @@ USING Trawl
   • If a download stops, Trawl says why. It waits for the internet and
     carries on by itself; if a link has expired, Refresh Link gets a fresh
     one from the page.
+
+  • The Mac stays awake while Trawl downloads; the screen can still turn
+    off, and closing the lid still puts it to sleep. Settings → General has
+    a switch for it.
+
+  • If a file won't fit on the disk, Trawl says so at the start. Make some
+    space, then click Retry.
 
   • On a phone hotspot, Trawl asks before a big download: download now, or
     wait for Wi-Fi.
