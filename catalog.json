@@ -45,7 +45,8 @@
         }
       ],
       "summary" : "Sets your wallpaper to NASA's Astronomy Picture of the Day, the latest whole-Earth satellite picture, a star chart drawn for where you are, or a solid colour.",
-      "tagline" : "NASA's picture of the day, Live Earth or the night sky, as your wallpaper."
+      "tagline" : "NASA's picture of the day, Live Earth or the night sky, as your wallpaper.",
+      "videoURL" : "https://store.explainsims.com/videos/apodwallpaper.mp4"
     },
     {
       "added" : "2026-11-29T15:39:05Z",
@@ -106,7 +107,8 @@
         }
       ],
       "summary" : "Boxroom finds the TV boxes on your Wi-Fi and walks you through cleaning one up: it turns off the adverts and tracking, keeps the apps you use, and puts in a clean Home screen with your dock, NASA's picture of the day and a clock screensaver. It can add Kodi, ready to use, and Faraway for free live TV from around the world. Afterwards each box has its own page to change it, and with two boxes Keep in Sync copies apps, the dock and saved Kodi shows either way. Everything it changes can be put back as it was.",
-      "tagline" : "Set up a Mi Box or Android TV box from your Mac: no adverts, your apps, a clean Home screen."
+      "tagline" : "Set up a Mi Box or Android TV box from your Mac: no adverts, your apps, a clean Home screen.",
+      "videoURL" : "https://store.explainsims.com/videos/boxroom.mp4"
     },
     {
       "added" : "2026-11-08T01:39:44Z",
@@ -158,7 +160,8 @@
         }
       ],
       "summary" : "A word of the day in the menu bar, coloured by tone. Say it and see your pitch against the tone, practise with cards and tone drills, and keep a phrase sheet handy.",
-      "tagline" : "A Southern Vietnamese word a day, with tone practice."
+      "tagline" : "A Southern Vietnamese word a day, with tone practice.",
+      "videoURL" : "https://store.explainsims.com/videos/chao.mp4"
     },
     {
       "added" : "2026-11-08T01:39:57Z",
@@ -216,7 +219,8 @@
         }
       ],
       "summary" : "Drag files with a modifier key held to convert them: images, documents, audio, video, JSON and YAML. Its Tools wheel does the small jobs: straightening a photo or scan of a page, handouts and booklets, PDF passwords, joining pictures, smaller videos, even volume. Install Tools… in its menu adds the free tools it uses.",
-      "tagline" : "Convert files by dragging onto a pop-up wheel."
+      "tagline" : "Convert files by dragging onto a pop-up wheel.",
+      "videoURL" : "https://store.explainsims.com/videos/citrus.mp4"
     },
     {
       "added" : "2026-12-04T01:42:52Z",
@@ -268,7 +272,8 @@
         }
       ],
       "summary" : "Pages sometimes fail for reasons that have nothing to do with the site: a filter that blocks it, a provider that hasn't caught up with the site's new address, a route that's down for a while. When a page won't load in Chrome or Edge, Detour's button shows a green Go. Click it and the same page opens through Google's page proxy, pictures and all; click again to go back. Right-click for the text only, a saved copy from the Wayback Machine or archive.today, or Always for a site that's often out of reach. Nothing is sent until you click.",
-      "tagline" : "Open a page that won't load, in one click."
+      "tagline" : "Open a page that won't load, in one click.",
+      "videoURL" : "https://store.explainsims.com/videos/detour.mp4"
     },
     {
       "added" : "2026-11-13T23:24:23Z",
@@ -330,7 +335,8 @@
         }
       ],
       "summary" : "Press ⌃⌥E and drag round an equation in a PDF, a web page or a picture. Equate reads it on your Mac and puts it on the clipboard in the best form for the app you're in: a real equation in Word and Google Docs, a sharp picture in Pages and Keynote, LaTeX everywhere else. It also reads PDFs, iPhone photos of the whiteboard and equations you write on the trackpad, and keeps a history. No account, no limit, nothing uploaded.",
-      "tagline" : "Snip any equation, paste it as LaTeX, Word or Google Docs maths."
+      "tagline" : "Snip any equation, paste it as LaTeX, Word or Google Docs maths.",
+      "videoURL" : "https://store.explainsims.com/videos/equate.mp4"
     },
     {
       "added" : "2026-11-08T14:07:22Z",
@@ -387,7 +393,8 @@
         }
       ],
       "summary" : "96 figures for Physics, Chemistry, Biology, Maths and Economics, nuclear equations among them. Change the numbers and labels, make a student copy and an answer key, make versions A, B and C, then drag the figure into Pages, Keynote or Google Docs.",
-      "tagline" : "Figures for tests and worksheets, with student copies and answer keys."
+      "tagline" : "Figures for tests and worksheets, with student copies and answer keys.",
+      "videoURL" : "https://store.explainsims.com/videos/figureit.mp4"
     },
     {
       "added" : "2026-11-14T14:13:58Z",
@@ -449,7 +456,8 @@
         }
       ],
       "summary" : "Open any Google Doc you can edit and click the Footprints button: watch the doc write itself again, with typed text, pastes from outside, moved text and text another student’s doc had first all marked, and see when the writer worked. Make a one-page PDF report, or check every doc linked on a Toddle assignment or Drive folder at once, so a paragraph that turns up in two students’ docs shows who had it first. Everything is worked out on your computer; nothing is sent anywhere.",
-      "tagline" : "See how a Google Doc was written."
+      "tagline" : "See how a Google Doc was written.",
+      "videoURL" : "https://store.explainsims.com/videos/footprints.mp4"
     },
     {
       "added" : "2026-11-08T01:40:07Z",
@@ -499,7 +507,8 @@
         }
       ],
       "summary" : "Scans a disk or folder and draws it as rings. Click to go in, drag what you don't need to be deleted, and see the space come back. Clean Up clears caches, old chat downloads and installers, and the packages and build output in code projects you've stopped working on, and uninstalls apps with everything they left behind. Changed your mind? Recently Removed puts things back where they were, until you empty the Trash.",
-      "tagline" : "See what fills your disk, on a sunburst map."
+      "tagline" : "See what fills your disk, on a sunburst map.",
+      "videoURL" : "https://store.explainsims.com/videos/freeup.mp4"
     },
     {
       "added" : "2026-11-25T01:07:52Z",
@@ -593,7 +602,8 @@
         }
       ],
       "summary" : "Paste or drop a link, or send it from Chrome or Edge, and Haul downloads the video or song in the quality you like, as a file that plays in QuickTime, Keynote and on iPhones. Save a transcript, skip sponsor segments, or keep only the sound. Pages it can't read open in Find on a Page, which lists every video they play. New in 1.5: Split Sound and Picture. Any download, or a video already on your Mac, can also be saved as a silent copy of the picture and the sound on its own. Also in 1.4 and later: Record Live. Paste the link to a live stream, or the page that plays it, and Haul records it: from the link when the site is one it knows, from the stream on the page (seen by the extension in Chrome or Edge, or found by Haul's own browser), and when neither works, from the screen: just the video in the browser window, with only that browser's sound. Start now or at a time, stop when it ends or at a time, save hour-long files. Also in 1.3 and later: Parts. Click Parts… and the video plays before anything is downloaded: mark as many parts as you like, or use its chapters or transcript, and Haul downloads only what they cover, as videos, MP3s or GIFs. Also in 1.2 and later: a player. Downloads, and any video you open with Haul from the Finder, play with captions and the words beside the video as a transcript you can search, click and copy. When a video has no captions, Haul makes them from the speech on your Mac. For Class, for teachers: trim a video to the part you need, add pauses that stop it with a question and a think timer, show big captions with a second line in another language, and play it full screen on the TV. Copy for Slides puts a picture with a link on your slide that opens it ready to play.",
-      "tagline" : "Save video and audio from YouTube and 1,800 other sites."
+      "tagline" : "Save video and audio from YouTube and 1,800 other sites.",
+      "videoURL" : "https://store.explainsims.com/videos/haul.mp4"
     },
     {
       "added" : "2026-11-08T01:40:23Z",
@@ -647,7 +657,8 @@
         }
       ],
       "summary" : "Plays DSF, DFF, SACD ISOs, Blu-ray audio and hi-res files bit-perfect, with a signal path and converter, an EQ that corrects your headphones (from AutoEQ's measurements) and can work on every app's sound, a library for local drives and NAS shares, internet radio and the Internet Archive.",
-      "tagline" : "Hi-res and DSD player, with a library, radio and EQ."
+      "tagline" : "Hi-res and DSD player, with a library, radio and EQ.",
+      "videoURL" : "https://store.explainsims.com/videos/hdmusic.mp4"
     },
     {
       "added" : "2026-11-08T01:40:35Z",
@@ -697,7 +708,8 @@
         }
       ],
       "summary" : "Slide along an edge of the trackpad to change the volume, the screen or keyboard brightness, or scrub what's playing. Tap then slide for a second action.",
-      "tagline" : "Volume and brightness sliders on your trackpad's edges."
+      "tagline" : "Volume and brightness sliders on your trackpad's edges.",
+      "videoURL" : "https://store.explainsims.com/videos/hem.mp4"
     },
     {
       "added" : "2026-12-02T04:39:33Z",
@@ -757,7 +769,8 @@
         }
       ],
       "summary" : "Install the official Kodi app in Applications with Copacetic, AutoWidget and optional community add-ons. KViewer finds existing copies and lets you update them or start with a clean installation. Choose which AutoWidget items, add-ons, repositories and library data to carry forward, then review every planned change before applying it. KViewer makes a rollback backup when it replaces existing files.",
-      "tagline" : "Install or update Kodi on your Apple Silicon Mac."
+      "tagline" : "Install or update Kodi on your Apple Silicon Mac.",
+      "videoURL" : "https://store.explainsims.com/videos/boxroom-home.mp4"
     },
     {
       "added" : "2026-11-16T23:27:32Z",
@@ -821,7 +834,8 @@
         }
       ],
       "summary" : "Lamplight reads any web page, Google Doc or PDF aloud in Chrome or Edge, lighting up each word as it goes. Double-click a word for its picture, pronunciation, a simple meaning and the word in Vietnamese, Korean, Chinese or Japanese; translate a sentence or a whole page; open it in a calm reader with the translation under each paragraph; and keep words in a word bank to practise. With the app running, students can talk and type in English or their own language. Reading, translating and talk and type all happen on the computer, with no account.",
-      "tagline" : "Reading help for students learning English."
+      "tagline" : "Reading help for students learning English.",
+      "videoURL" : "https://store.explainsims.com/videos/lamplight.mp4"
     },
     {
       "added" : "2026-12-14T15:55:01Z",
@@ -886,7 +900,8 @@
         }
       ],
       "summary" : "Put the Mac on the table and click Record. When the meeting ends you get a transcript with everyone's name on what they said, and notes with a summary, decisions, what's still open and action items, each linked to the moment it was said. Or transcribe a recording you already have: drop in a file, or pick a Voice Memos recording and see its transcript beside Voice Memos' own, with the differences marked. Every part of the notes and every line of the transcript can be edited before you copy it into Google Docs or save it as Word, PDF or Markdown. Parent conferences open with Touch ID and their audio is deleted once the notes are made. Everything is heard and written on the Mac.",
-      "tagline" : "Meeting notes and transcripts with names, in English or Tiếng Việt, made on your Mac. Record the room, or transcribe a file or Voice Memo."
+      "tagline" : "Meeting notes and transcripts with names, in English or Tiếng Việt, made on your Mac. Record the room, or transcribe a file or Voice Memo.",
+      "videoURL" : "https://store.explainsims.com/videos/minutebook.mp4"
     },
     {
       "added" : "2026-12-22T15:07:01Z",
@@ -947,7 +962,8 @@
         }
       ],
       "summary" : "Open a PDF, a book, a web page or a Word or Pages document, and Mynah reads it in a natural voice, lighting up each word as it goes. It finds the words in scanned pages and photos of pages too, and skips page numbers, running headers and citations. Or select text in any app and press one shortcut: a small player reads it, with buttons to pause and move a sentence. Choose from 28 English voices, American and British, or one of your Mac's own for other languages. Teach it how to say a name, line up what's next, set a sleep timer, or save anything as an audio file. You can also make a voice that sounds like you from a short recording. It's made on your Mac and stays there. No account, no subscription and no word limit.",
-      "tagline" : "Reads web pages, PDFs, books and scanned pages aloud in natural voices, all on your Mac."
+      "tagline" : "Reads web pages, PDFs, books and scanned pages aloud in natural voices, all on your Mac.",
+      "videoURL" : "https://store.explainsims.com/videos/mynah.mp4"
     },
     {
       "added" : "2026-12-22T12:50:12Z",
@@ -1010,7 +1026,8 @@
         }
       ],
       "summary" : "Runs the clock for an exam room. The hall screen shows the time, when each paper finishes, the finish times with extra time, and when people may leave. Announcements are said for you on the minute, with the paper's name when others are still working: reading time, start writing, 30 and 5 minutes remaining, stop writing. Choose which ones, and change the words. For a fire alarm, stop the clock: every paper stops, and the finish times move when it starts again. Add time to one paper, write down late arrivals and notes, and save a record of the exam as a PDF. If the Mac restarts, it carries on at the right time. A short practice exam lets you hear and see it all in the hall first. Pens Down isn't made or approved by any exam board.",
-      "tagline" : "A clock and announcer for exam halls, with every paper's finish time on the screen."
+      "tagline" : "A clock and announcer for exam halls, with every paper's finish time on the screen.",
+      "videoURL" : "https://store.explainsims.com/videos/pensdown.mp4"
     },
     {
       "added" : "2026-11-12T08:05:24Z",
@@ -1074,7 +1091,8 @@
         }
       ],
       "summary" : "Give each project its own space of tabs in Chrome and Edge. Switch a window to a space and its tabs come back as you left them; everything is saved as you browse, with history. Pigeonhole's page, the first tab of every window, lists all your spaces and their tabs. Chrome and Edge each keep their own spaces (work and personal, say), or share them. Spaces follow you to your other Mac through iCloud Drive.",
-      "tagline" : "Spaces of tabs for Chrome and Edge."
+      "tagline" : "Spaces of tabs for Chrome and Edge.",
+      "videoURL" : "https://store.explainsims.com/videos/pigeonhole.mp4"
     },
     {
       "added" : "2026-11-13T23:30:01Z",
@@ -1158,7 +1176,8 @@
         }
       ],
       "summary" : "Find any file by its name, dates, size, kind, tags, contents and more, straight from the disk, several times faster than a one-folder-at-a-time search in your home folder. Turn on Rummage and it also finds files by what they're about: a sentence like “the worksheet with the skateboard on the ramp” finds the PDF, the scan or the photo, read on your Mac and never uploaded. Since 2.0 it's a Finder too: folders and archives (zip, 7-Zip, RAR, tar, ISO) in one window with back and forward, Columns, two panes, a preview and a Git column; names from the whole Mac as you type; Rename many with a preview, a Shelf, a copy queue and Undo; and folder rules that tidy Downloads for you. Find Duplicates lists files with exactly the same contents, biggest first, keeps one copy of each and moves the rest to the Trash with Undo. New in 2.4, Sync compares two folders, copies what's new onto a disk, makes an exact copy, or keeps both the same: you see every change first, files it replaces or removes are kept for 30 days with Put Back, and it can run by itself when a disk is connected, when files change or every day. New in 2.5, Space opens Excel, CSV and OpenDocument files in a clean grid, Open in Google Drive turns a file into a Google Doc, Sheet or Slides, and archives with passwords open, get checked and get made. Opens Find Any File's saved searches.",
-      "tagline" : "Find any file, even by what's in it. Browse and sync your folders too."
+      "tagline" : "Find any file, even by what's in it. Browse and sync your folders too.",
+      "videoURL" : "https://store.explainsims.com/videos/rummage.mp4"
     },
     {
       "added" : "2026-11-08T01:40:46Z",
@@ -1205,7 +1224,8 @@
         }
       ],
       "summary" : "Capture an area, a window or the whole screen from the menu bar, then mark it up with arrows, numbered steps, shapes, text, highlights and blur. Copy the words out of any picture, put it on a backdrop or in a frame, and share it. Since 1.4, record your screen as a video that zooms in where you click, with your voice, the Mac's sound and the keys you press.",
-      "tagline" : "Screenshots and screen recordings, marked up."
+      "tagline" : "Screenshots and screen recordings, marked up.",
+      "videoURL" : "https://store.explainsims.com/videos/scrawl.mp4"
     },
     {
       "added" : "2026-11-17T16:28:02Z",
@@ -1264,7 +1284,8 @@
         }
       ],
       "summary" : "Press ⌃⌘→ and the window you’re using slides to the next Space with you; ⌃⌘↑ puts it on another screen or an AirPlay TV, and ⌃⌘↓ brings it back. Add ⇧ to move just the browser tab (or every tab you’ve selected), or ⌥⇧ to move it on its own, without any pinned tabs. A small map shows where it went, and ⌃⌘Z puts it back.",
-      "tagline" : "Send a window, or just a tab, to another Space or screen with one key."
+      "tagline" : "Send a window, or just a tab, to another Space or screen with one key.",
+      "videoURL" : "https://store.explainsims.com/videos/shunt.mp4"
     },
     {
       "added" : "2026-11-11T15:13:43Z",
@@ -1317,7 +1338,8 @@
         }
       ],
       "summary" : "Each time you open a link or an HTML file, choose the browser and the profile from a list right by the pointer. Tracking tags come out and redirect links are unwrapped, in links you open and links you copy, and the menu keeps your recent links.",
-      "tagline" : "Choose the browser and profile for every link."
+      "tagline" : "Choose the browser and profile for every link.",
+      "videoURL" : "https://store.explainsims.com/videos/signpost.mp4"
     },
     {
       "added" : "2026-11-08T01:40:56Z",
@@ -1375,7 +1397,8 @@
         }
       ],
       "summary" : "Hold ⌘ and a panel lists the front app's keyboard shortcuts, including Google Docs, Sheets, Slides and Gmail in your browser. Tap ⌘ twice for a command bar: run any command, open apps, switch windows and tabs, find files, and work out sums, conversions, rates like 100 km in 2 h, time zones, currency, dates like days until 20 Jan and times like 1h 30m + 2:20. Find hotkeys that clash too.",
-      "tagline" : "Hold ⌘ to see every shortcut in the app you're using."
+      "tagline" : "Hold ⌘ to see every shortcut in the app you're using.",
+      "videoURL" : "https://store.explainsims.com/videos/smartcut.mp4"
     },
     {
       "added" : "2026-11-08T01:39:22Z",
@@ -1493,7 +1516,8 @@
         }
       ],
       "summary" : "Select your lab data in a Google Sheet and click Graph: Straightedge draws it in a panel beside the sheet, with error bars from your uncertainty columns, a best-fit line, and the steepest and shallowest lines through every error bar, then gives the gradient and intercept with their uncertainties and units. Linearise in one click (y², x², √x, 1/x, log–log), work out g or k from the gradient, open the graph large for the board, and copy it into a lab report. Made for IB and AP physics; everything is worked out on your computer, and a 14-page guide comes in the zip. Add the extension from the Chrome Web Store, or from the app if your browser blocks the store.",
-      "tagline" : "Physics graphs from Google Sheets, with error bars and max/min lines."
+      "tagline" : "Physics graphs from Google Sheets, with error bars and max/min lines.",
+      "videoURL" : "https://store.explainsims.com/videos/straightedge.mp4"
     },
     {
       "added" : "2026-11-13T23:24:40Z",
@@ -1555,7 +1579,8 @@
         }
       ],
       "summary" : "Open a video of something moving, set the scale and the axes, and click the object on each frame, or draw a box round it and let Strobe track it. You get position, velocity and acceleration in a table and on graphs, with fits, uncertainties and max/min gradient lines, energy and momentum for collisions, and a strobe-picture worksheet with an answer key. Sensor experiments collect data from Vernier Go Direct sensors over Bluetooth or USB: time-based runs with a trigger, events with typed values such as masses or volumes, and photogate timing, with integrals, statistics, tangents and fits. Projects are .strobe files you open and save like any other file. No account or sign-in.",
-      "tagline" : "Track motion in video or collect Vernier sensor data, then graph and fit it."
+      "tagline" : "Track motion in video or collect Vernier sensor data, then graph and fit it.",
+      "videoURL" : "https://store.explainsims.com/videos/strobe.mp4"
     },
     {
       "added" : "2026-12-03T05:32:53Z",
@@ -1628,7 +1653,8 @@
         }
       ],
       "summary" : "Live captions made on your Mac, with up to three translated lines under each sentence: the teacher's voice in class through the microphone, or any video or meeting the Mac plays. The captions float in a bar over everything, or move to the TV over whatever is playing there, or fill the TV with big captions. Subject words for Physics, Chemistry and Maths (or lists of your own, from a sheet) keep terms spelt right, use the school's term in each translation and show the key words. People on the same Wi-Fi scan a QR code and read along on their phones in their own language, in class or at a parents' meeting. Every lesson keeps a transcript with all its translations, appearing as it's spoken, to search or export as PDF, Word, text or subtitles, starting with the key words for students who were away. In a meeting in two languages (English and Tiếng Việt, say), it hears both and translates the other language into yours, just for you, in a window you can keep on top of everything, left out when you share your screen. Your subject words work there too, in both languages. Heard and translated on this Mac, and nothing is recorded.",
-      "tagline" : "Live captions with translations, over anything on your Mac, on the TV, on phones and in meetings."
+      "tagline" : "Live captions with translations, over anything on your Mac, on the TV, on phones and in meetings.",
+      "videoURL" : "https://store.explainsims.com/videos/surtitle.mp4"
     },
     {
       "added" : "2026-11-24T15:26:51Z",
@@ -1702,7 +1728,8 @@
         }
       ],
       "summary" : "Keep the Mac awake for a while, always, or by itself while chosen apps are open, on power or with a TV, and with the lid closed too, even on battery, so whatever is running carries on while you carry the Mac; it stops at a battery level you choose or if the Mac gets hot. One-click switches for dark mode, hiding desktop icons, ejecting disks, emptying the Trash (it always asks first), locking the screen, Night Shift, Do Not Disturb and more. Chosen apps quit when you close their last window, and the keyboard and trackpad lock while you wipe them clean. New in 1.3: change a copy before you paste it. Press Tab in the clipboard history to paste text in capitals or lowercase, sorted, or without extra spaces, repeated lines or formatting. Also in 1.2 and later: Clipboard, with cut and paste for files in the Finder and, if you switch it on, a history of what you've copied that you can search and pin. Also in 1.1 and later: Deck, your iPhone or iPad as big buttons for the Mac on the same Wi-Fi (Keep awake, quick toggles, slides, sound, the TV through Throw, and buttons of your own), paired with a code and off until you switch it on.",
-      "tagline" : "Keep awake (even with the lid closed), quick switches, quit on close and a cleaning lock, in one menu."
+      "tagline" : "Keep awake (even with the lid closed), quick switches, quit on close and a cleaning lock, in one menu.",
+      "videoURL" : "https://store.explainsims.com/videos/switchplate.mp4"
     },
     {
       "added" : "2026-11-08T01:41:10Z",
@@ -1752,7 +1779,8 @@
         }
       ],
       "summary" : "Connect to nearby TVs, and to Apple TVs over direct Wi-Fi where the network keeps them apart, as a mirror, an extra screen or a window. Drag the TV around an arrangement map, pick a resolution, and remember each room. Since 1.2, Switchplate's Deck can connect the TV and switch Mirror, Extend and Presenting from your phone.",
-      "tagline" : "AirPlay to TVs from the menu bar, then arrange them."
+      "tagline" : "AirPlay to TVs from the menu bar, then arrange them.",
+      "videoURL" : "https://store.explainsims.com/videos/throw.mp4"
     },
     {
       "added" : "2026-12-11T14:47:30Z",
@@ -1810,7 +1838,8 @@
         }
       ],
       "summary" : "A download manager for Chrome and Edge. Trawl This Page lists every file on a page, full-size pictures included, so you tick what you want and get it in one go, or as one zip. Downloads split for speed, resume after a quit or a dropped connection, and refresh links that have expired. It can catch the browser's own downloads, file them by rule, and save straight to Google Drive. The menu bar shows your recent downloads, with a longer history beside it. Chrome and Edge each keep their own downloads and settings.",
-      "tagline" : "Every file on a page, downloaded properly."
+      "tagline" : "Every file on a page, downloaded properly.",
+      "videoURL" : "https://store.explainsims.com/videos/trawl.mp4"
     },
     {
       "added" : "2026-11-08T01:41:24Z",
@@ -1855,7 +1884,8 @@
         }
       ],
       "summary" : "Choose which apps' icons to tuck away; the arrow (click, hover or a shortcut) shows everything for a moment. Search opens any icon's menu. Needs macOS 27.",
-      "tagline" : "Tidy the menu bar. Tuck icons away behind an arrow."
+      "tagline" : "Tidy the menu bar. Tuck icons away behind an arrow.",
+      "videoURL" : "https://store.explainsims.com/videos/tuck.mp4"
     },
     {
       "added" : "2026-11-08T01:42:09Z",
@@ -1910,7 +1940,8 @@
         }
       ],
       "summary" : "Word, Grid and Deck tabs in one window, saved together in one file.",
-      "tagline" : "Documents, spreadsheets and slides in one app."
+      "tagline" : "Documents, spreadsheets and slides in one app.",
+      "videoURL" : "https://store.explainsims.com/videos/wordcell.mp4"
     }
   ],
   "format" : 1,
