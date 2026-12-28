@@ -37,6 +37,8 @@ a svg,button svg{vertical-align:-2px;margin-right:5px}
 .app .tag{margin:2px 0 4px;color:var(--text2);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.app small{color:var(--text3);font-size:12px}
 .cover::after{content:"";position:absolute;inset:0;border-radius:12px}.app:hover{background:var(--fill);border-radius:12px}.app:hover h3 a{text-decoration:none}
 .app .get{position:relative;z-index:1;flex:none;margin:0}
+.film{position:fixed;z-index:5;left:0;top:0;width:min(480px,calc(100vw - 24px));aspect-ratio:16/9;border-radius:14px;background:#121c24;box-shadow:0 0 0 .5px var(--sep),0 18px 50px rgba(0,0,0,.32);pointer-events:none;opacity:0;visibility:hidden;transform:scale(.97);transition:opacity .16s,transform .16s,visibility .16s}
+.film.on{opacity:1;visibility:visible;transform:none}@media not all and (hover:hover) and (pointer:fine){.vid{display:none}}@media (prefers-reduced-motion:reduce){.vid{display:none}}
 .page{max-width:1000px;margin:0 auto;padding:0 8px}
 .back{display:inline-flex;align-items:center;gap:4px;font-size:14px;margin:6px 0 16px}
 .apphead{display:flex;gap:28px;align-items:center;margin-bottom:22px}.apphead .icon{flex:none;width:128px;height:128px}
@@ -254,6 +256,7 @@ ol.rm .n{flex:none;width:24px;height:24px;border-radius:12px;display:grid;place-
   for (const p of document.querySelectorAll(".upd[data-updated]")) p.hidden = !recent(p.dataset.updated) || recent(p.dataset.added);
 }
 </script>
+
 <script>
 for (const b of document.querySelectorAll("button.copy")) b.addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; }
