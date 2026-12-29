@@ -69,7 +69,7 @@
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Boxroom no longer installs or updates Play Ball. Keep in Sync and Put Back leave it out of copied setups and keep the original backups intact.",
+          "Boxroom no longer installs or updates the retired Play Ball add-on for Kodi. Keep in Sync and Put Back skip that add-on and preserve the original backups. The standalone Play Ball app is separate.",
           "Manage TV apps and their automatic updates from the Apps tab.",
           "Requires macOS 26 or later on Apple silicon."
         ],

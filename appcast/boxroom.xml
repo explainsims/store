@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Boxroom no longer installs or updates Play Ball. Keep in Sync and Put Back leave it out of copied setups and keep the original backups intact.</li><li>Manage TV apps and their automatic updates from the Apps tab.</li><li>Requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
+      <description><![CDATA[<ul><li>Boxroom no longer installs or updates the retired Play Ball add-on for Kodi. Keep in Sync and Put Back skip that add-on and preserve the original backups. The standalone Play Ball app is separate.</li><li>Manage TV apps and their automatic updates from the Apps tab.</li><li>Requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
       <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1-update.zip" length="13238592" type="application/octet-stream" sparkle:edSignature="BIdwDmFBGSF/jeX7ELgKlLOO6bniYJ9xP6cM8R5SG1GysufpiLks6GywjRfd6ocdiNoljopuEDFIM5HFLeNsDQ=="/>
     </item>
   </channel>
