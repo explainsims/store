@@ -1157,29 +1157,26 @@
       "needs" : "macOS 26 or later. Searching by meaning needs a one-time download of its reading model (about 0.9 GB). A Google account only for Open in Google Drive",
       "readmeURL" : "https://store.explainsims.com/readme/rummage.txt",
       "release" : {
-        "build" : "63",
+        "build" : "65",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-25T08:59:19Z",
+        "date" : "2026-12-29T06:39:12Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Press Space on an Excel, CSV or OpenDocument file to see it in a clean grid, with every sheet, Find, and the sum and average of the cells you select.",
-          "New: Open in Google Drive in the right-click menu. It uploads a copy and opens it in your browser; Word, Excel, PowerPoint, CSV and text files become Google Docs, Sheets and Slides. You sign in to Google the first time.",
-          "Password-protected RAR and 7-Zip archives open, and so do RARs in parts and .zst files. Make Zip with Password… locks files in a new zip, and Check Archive looks for damage.",
-          "Work on archives shows its progress, with Pause and Cancel."
+          "Folder rules that rename, zip or copy by themselves do each file once, instead of again and again.\nMoving to another disk: if a file is saved again while it's moving, or its copy doesn't match, the original stays where it is and Rummage says so.\nA sync that runs out of space no longer deletes the replaced files it kept, unless that makes enough room."
         ],
         "update" : {
-          "edSignature" : "qB9vMaI6j/e84FrtSieA+HmPds+alBVOOw01qf7fOih3psQ2uQSDUEiabZfxwcGQ4Lj6CEutoI9xqHjR9JeFAQ==",
-          "length" : 13976537,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.0/Rummage-2.5.0-update.zip"
+          "edSignature" : "VzfAvsjOnXTW/+SAId+QF5+tT9KpDtHHX5gif2lahiHLTiMJJ4RF8U+LECnWSHezSsJcoSvj0jwk397YjPDoDg==",
+          "length" : 14043781,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1-update.zip"
         },
-        "version" : "2.5.0",
+        "version" : "2.5.1",
         "zip" : {
-          "edSignature" : "jvLgxFGDJD3faz53lSeYSBFMuuo0MwYM8+zXpTzegY8EaBX3jKmdU/fdToM8VqStblkuGxsAju4ryhaBhDa5Cg==",
-          "length" : 13984765,
-          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.0/Rummage-2.5.0.zip"
+          "edSignature" : "QwDMOQSmqAv/b7YY9clOc+bBbtwPVTeIsTahV8L+WWCxCS+eN4jbhnfkUNH/8NgtOK4amDZ8w3Ba4tHYGieJDw==",
+          "length" : 14052010,
+          "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1.zip"
         }
       },
       "screenshots" : [
@@ -1997,5 +1994,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T04:59:24Z"
+  "updated" : "2026-12-29T06:39:12Z"
 }

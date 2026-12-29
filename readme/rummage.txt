@@ -1,4 +1,4 @@
-Rummage 2.5.0
+Rummage 2.5.1
 Find any file on your Mac by its name, dates, size, kind or anything else, straight
 from the disk. Find files by what's in them: Rummage reads your documents and
 pictures on your Mac, so "the worksheet with the skateboard on the ramp" finds it.
