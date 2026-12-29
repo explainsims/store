@@ -3,14 +3,16 @@
   <channel>
     <title>Minutebook</title>
     <item>
-      <title>Minutebook 1.3.0</title>
-      <pubDate>Mon, 14 Dec 2026 17:07:21 +0000</pubDate>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+      <title>Minutebook 1.3.1</title>
+      <pubDate>Tue, 29 Dec 2026 12:52:23 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Transcripts in English or Tiếng Việt. Minutebook now transcribes with Cohere Transcribe 2.0, which makes fewer mistakes in English and gets Vietnamese about three times as right as before. Choose the language in Settings › General (or let it detect each part); Meeting › Transcribe Again redoes a recording in another language. The new speech model (about 490 MB) downloads with your first recording. Also: names you give in the Who's Who sheet are no longer forgotten. Needs macOS 26.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0-update.zip" length="13103755" type="application/octet-stream" sparkle:edSignature="q/dY0S/Mgkxi6wVjX3a+3ikZ8DOj310qzJrTFPzzwmFURzr1jx19nXTi36ZVp4jUt3FEFpVqkjJ6qg5fsMhOCA=="/>
+      <description><![CDATA[<ul><li>A recording now survives a crash, a force quit or a flat battery: Minutebook finishes it the next time you open it. (Recordings already cut off by an older version can't be brought back.)
+A locked parent conference now asks for Touch ID before anything in it is copied, saved, emailed or played. Search finds it only by its title or folder.
+Marks you make while recording are saved straight away.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/minutebook-1.3.1/Minutebook-1.3.1-update.zip" length="13142684" type="application/octet-stream" sparkle:edSignature="BrfsgtONOQyjtHPsmB/oLpENK+Pt3CReOqI0qOngQy6WimBS+4S+vjIDC98GX3pGd0U6BCtjK/Sp+gONWL9zCA=="/>
     </item>
   </channel>
 </rss>

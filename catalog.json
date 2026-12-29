@@ -852,26 +852,26 @@
       "needs" : "macOS 26 or later. 16 GB of memory for the best notes (with less, Apple's model writes them). The microphone to record. Full Disk Access only to transcribe Voice Memos recordings (the app shows how)",
       "readmeURL" : "https://store.explainsims.com/readme/minutebook.txt",
       "release" : {
-        "build" : "12",
+        "build" : "13",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-14T17:07:21Z",
+        "date" : "2026-12-29T12:52:23Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Transcripts in English or Tiếng Việt. Minutebook now transcribes with Cohere Transcribe 2.0, which makes fewer mistakes in English and gets Vietnamese about three times as right as before. Choose the language in Settings › General (or let it detect each part); Meeting › Transcribe Again redoes a recording in another language. The new speech model (about 490 MB) downloads with your first recording. Also: names you give in the Who's Who sheet are no longer forgotten. Needs macOS 26."
+          "A recording now survives a crash, a force quit or a flat battery: Minutebook finishes it the next time you open it. (Recordings already cut off by an older version can't be brought back.)\nA locked parent conference now asks for Touch ID before anything in it is copied, saved, emailed or played. Search finds it only by its title or folder.\nMarks you make while recording are saved straight away."
         ],
         "update" : {
-          "edSignature" : "q/dY0S/Mgkxi6wVjX3a+3ikZ8DOj310qzJrTFPzzwmFURzr1jx19nXTi36ZVp4jUt3FEFpVqkjJ6qg5fsMhOCA==",
-          "length" : 13103755,
-          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0-update.zip"
+          "edSignature" : "BrfsgtONOQyjtHPsmB/oLpENK+Pt3CReOqI0qOngQy6WimBS+4S+vjIDC98GX3pGd0U6BCtjK/Sp+gONWL9zCA==",
+          "length" : 13142684,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.1/Minutebook-1.3.1-update.zip"
         },
-        "version" : "1.3.0",
+        "version" : "1.3.1",
         "zip" : {
-          "edSignature" : "UPuiIKmc40ygyxlGUV1sPK6SBRE8hVNaJu5vRY1s9bs4W+MMmOfhHmBtuCsdORSmDhQH/lm6Mqunl6Xc2FaJAQ==",
-          "length" : 13109989,
-          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.0/Minutebook-1.3.0.zip"
+          "edSignature" : "cTH4ucj8OuFK6brd8HApAULHOC+zURufvuPyQGctjENplYgdvFdnA/H7F93cXhcr7KLEgszm/MKOYrgtD+41CA==",
+          "length" : 13148917,
+          "url" : "https://github.com/explainsims/store/releases/download/minutebook-1.3.1/Minutebook-1.3.1.zip"
         }
       },
       "screenshots" : [
@@ -1999,5 +1999,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T12:40:18Z"
+  "updated" : "2026-12-29T12:52:23Z"
 }
