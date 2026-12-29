@@ -528,27 +528,29 @@
       "needs" : "An internet connection the first time it opens, to fetch its download engine (about 55 MB). Chrome or Edge for the extension (optional). Screen & System Audio Recording permission only if you record the screen",
       "readmeURL" : "https://store.explainsims.com/readme/haul.txt",
       "release" : {
-        "build" : "38",
+        "build" : "39",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-22T13:37:55Z",
+        "date" : "2026-12-29T15:22:25Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Split Sound and Picture: save any download, or a video on your Mac, as a silent copy and its sound on its own.",
-          "To do it for every download, turn on “Also save the sound and picture separately” in Settings › Video and Audio."
+          "A new download never replaces a file you already have. It gets a number instead, like \"Lecture 2\".",
+          "Audio Only, clips and conversions no longer delete or replace a video you saved earlier.",
+          "Recordings are saved if Haul or the Mac stops part-way, and Haul stops recording before the disk is full.",
+          "Paused downloads carry on after you quit Haul."
         ],
         "update" : {
-          "edSignature" : "oRFKbz0uEx8qH+XqgWtKwkesDoqb0a7QMQ5GGGkS+9sU4jdRPWZUC56eIqzb/WsmHv3dxC8R8g3U9g/WxVU1CA==",
-          "length" : 29310737,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.5.0/Haul-1.5.0-update.zip"
+          "edSignature" : "1ovB5K5g5r6Vqp9MXr8iR/laQOgT79ugQZFOzbVWt0MiGaf7pthA2gT92p5b2IH2+457qxY1zpJC8QptNS+nDA==",
+          "length" : 29371781,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.5.1/Haul-1.5.1-update.zip"
         },
-        "version" : "1.5.0",
+        "version" : "1.5.1",
         "zip" : {
-          "edSignature" : "K9DjIjxgfueo/AXSbMmdDxgSK+UT0/EByrTx8HCMi+5zzpFdWTPHMApySws4ZKWJtGuyYrjikH2ym6gQ5V+9Aw==",
-          "length" : 29317181,
-          "url" : "https://github.com/explainsims/store/releases/download/haul-1.5.0/Haul-1.5.0.zip"
+          "edSignature" : "zcHLA+vNdGBH07v10L+k9/tFeN7qORxYrkCvbtl2nSPoRYRGNRcw5hFG9Slm8AnF0CMeCgjFRlABOlDXpyUuCg==",
+          "length" : 29378306,
+          "url" : "https://github.com/explainsims/store/releases/download/haul-1.5.1/Haul-1.5.1.zip"
         }
       },
       "screenshots" : [
@@ -1997,5 +1999,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T13:27:26Z"
+  "updated" : "2026-12-29T15:22:25Z"
 }

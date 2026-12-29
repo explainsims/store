@@ -1,4 +1,4 @@
-Haul 1.5.0
+Haul 1.5.1
 Save video and audio from YouTube and well over a thousand other sites.
 Paste or drop a link, and Haul downloads it in the quality you like as
 a file that plays in QuickTime, Keynote, PowerPoint and on iPhones.
@@ -49,6 +49,8 @@ USING Haul
   • A playlist link asks which videos you want.
   • Pause, resume and cancel with the buttons on each row. Downloads carry
     on after you quit and reopen, and wait by themselves when Wi-Fi drops.
+  • A new file never replaces one you have: it gets a number, like
+    "Lecture 2".
   • When a page won't download, Find on a Page (⌘E) opens it in a browser
     window: press play and pick what it found.
   • For private, members-only or age-restricted videos, Sign In… (⌥⌘L) once
@@ -108,6 +110,8 @@ RECORD LIVE: A STREAM AS IT HAPPENS
       3. if neither works, it offers to record the screen.
   • Record now or at a time. It stops when the stream ends, at a time you
     choose, or when you click Stop. It can save hour-long files.
+    If the Mac crashes or Haul is quit, what was recorded is saved, and
+    it stops by itself before the disk is full.
   • In Chrome or Edge, Haul's button shows a red number when a page plays
     a stream. Click it and choose Record in Haul.
   • Record the Screen (⌥⇧⌘R) records just the video in a browser window,

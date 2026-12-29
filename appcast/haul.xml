@@ -3,14 +3,14 @@
   <channel>
     <title>Haul</title>
     <item>
-      <title>Haul 1.5.0</title>
-      <pubDate>Tue, 22 Dec 2026 13:37:55 +0000</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <title>Haul 1.5.1</title>
+      <pubDate>Tue, 29 Dec 2026 15:22:25 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Split Sound and Picture: save any download, or a video on your Mac, as a silent copy and its sound on its own.</li><li>To do it for every download, turn on “Also save the sound and picture separately” in Settings › Video and Audio.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.5.0/Haul-1.5.0-update.zip" length="29310737" type="application/octet-stream" sparkle:edSignature="oRFKbz0uEx8qH+XqgWtKwkesDoqb0a7QMQ5GGGkS+9sU4jdRPWZUC56eIqzb/WsmHv3dxC8R8g3U9g/WxVU1CA=="/>
+      <description><![CDATA[<ul><li>A new download never replaces a file you already have. It gets a number instead, like &quot;Lecture 2&quot;.</li><li>Audio Only, clips and conversions no longer delete or replace a video you saved earlier.</li><li>Recordings are saved if Haul or the Mac stops part-way, and Haul stops recording before the disk is full.</li><li>Paused downloads carry on after you quit Haul.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/haul-1.5.1/Haul-1.5.1-update.zip" length="29371781" type="application/octet-stream" sparkle:edSignature="1ovB5K5g5r6Vqp9MXr8iR/laQOgT79ugQZFOzbVWt0MiGaf7pthA2gT92p5b2IH2+457qxY1zpJC8QptNS+nDA=="/>
     </item>
   </channel>
 </rss>
