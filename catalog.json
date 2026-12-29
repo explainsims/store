@@ -1161,20 +1161,22 @@
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-29T06:39:12Z",
+        "date" : "2026-12-29T06:42:31Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Folder rules that rename, zip or copy by themselves do each file once, instead of again and again.\nMoving to another disk: if a file is saved again while it's moving, or its copy doesn't match, the original stays where it is and Rummage says so.\nA sync that runs out of space no longer deletes the replaced files it kept, unless that makes enough room."
+          "Folder rules that rename, zip or copy by themselves do each file once, instead of again and again.",
+          "Moving to another disk: if a file is saved again while it's moving, or its copy doesn't match, the original stays where it is and Rummage says so.",
+          "A sync that runs out of space no longer deletes the replaced files it kept, unless that makes enough room."
         ],
         "update" : {
-          "edSignature" : "VzfAvsjOnXTW/+SAId+QF5+tT9KpDtHHX5gif2lahiHLTiMJJ4RF8U+LECnWSHezSsJcoSvj0jwk397YjPDoDg==",
+          "edSignature" : "q5PQH+ygORD/Pj8NV+uVJSbn6exJn90gmbA/FErLOocRShoxx4aYGrySz0Pxo8eRZ6LojakN6hgqow0IgAoKDQ==",
           "length" : 14043781,
           "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1-update.zip"
         },
         "version" : "2.5.1",
         "zip" : {
-          "edSignature" : "QwDMOQSmqAv/b7YY9clOc+bBbtwPVTeIsTahV8L+WWCxCS+eN4jbhnfkUNH/8NgtOK4amDZ8w3Ba4tHYGieJDw==",
+          "edSignature" : "LShJoVR3+9yqEtw3w7qJvvAgXFR6R006QyCk5ovQN4V/cO1Kuibwy1e3sSxclPMRhL7MkC6IJgYl0YG0df8/Dg==",
           "length" : 14052010,
           "url" : "https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1.zip"
         }
@@ -1994,5 +1996,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T06:39:12Z"
+  "updated" : "2026-12-29T06:42:31Z"
 }

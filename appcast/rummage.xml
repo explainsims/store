@@ -4,15 +4,13 @@
     <title>Rummage</title>
     <item>
       <title>Rummage 2.5.1</title>
-      <pubDate>Tue, 29 Dec 2026 06:39:12 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 06:42:31 +0000</pubDate>
       <sparkle:version>65</sparkle:version>
       <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Folder rules that rename, zip or copy by themselves do each file once, instead of again and again.
-Moving to another disk: if a file is saved again while it's moving, or its copy doesn't match, the original stays where it is and Rummage says so.
-A sync that runs out of space no longer deletes the replaced files it kept, unless that makes enough room.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1-update.zip" length="14043781" type="application/octet-stream" sparkle:edSignature="VzfAvsjOnXTW/+SAId+QF5+tT9KpDtHHX5gif2lahiHLTiMJJ4RF8U+LECnWSHezSsJcoSvj0jwk397YjPDoDg=="/>
+      <description><![CDATA[<ul><li>Folder rules that rename, zip or copy by themselves do each file once, instead of again and again.</li><li>Moving to another disk: if a file is saved again while it's moving, or its copy doesn't match, the original stays where it is and Rummage says so.</li><li>A sync that runs out of space no longer deletes the replaced files it kept, unless that makes enough room.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/rummage-2.5.1/Rummage-2.5.1-update.zip" length="14043781" type="application/octet-stream" sparkle:edSignature="q5PQH+ygORD/Pj8NV+uVJSbn6exJn90gmbA/FErLOocRShoxx4aYGrySz0Pxo8eRZ6LojakN6hgqow0IgAoKDQ=="/>
     </item>
   </channel>
 </rss>
