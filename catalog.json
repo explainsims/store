@@ -921,26 +921,26 @@
       "needs" : "macOS 26 or later. 16 GB of memory for My Voice. The microphone only to record My Voice. Accessibility only to read what you've selected in other apps (the app shows how)",
       "readmeURL" : "https://store.explainsims.com/readme/mynah.txt",
       "release" : {
-        "build" : "16",
+        "build" : "18",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-22T15:07:01Z",
+        "date" : "2026-12-29T15:25:21Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "The first version. Reads web pages, PDFs, books, documents, scanned pages and photos of pages aloud, and whatever you select in any app with one shortcut. 28 natural voices, or one made from your own, all on your Mac."
+          "If My Voice is chosen, Mynah asks before it reads something a web page or another app sent it."
         ],
         "update" : {
-          "edSignature" : "myyo4miegh4PZISrwcSXU3eScA7jy/6ZfhFaijMv4BiYhdwjvFpw0kOfkgb3tGkY5EEqRAGBSfK7N2CUapaKBg==",
-          "length" : 35022487,
-          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.0/Mynah-1.0.0-update.zip"
+          "edSignature" : "Eo5HSYWv0WKUNFBnpHZpw+wZ5e/fa3oGtTV6xUcteb+yxbNP2pBrmaE1aiLznAosSk+1n6VzGfEHnpPT7CO1CQ==",
+          "length" : 35043073,
+          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.1/Mynah-1.0.1-update.zip"
         },
-        "version" : "1.0.0",
+        "version" : "1.0.1",
         "zip" : {
-          "edSignature" : "2hAXufJD5VrgVvP3vgQC07ooe3U/dD1TAjsmhTNdK+YH3nVaECt2Ku0n2HxaH79mXkkuZghb/KRz2sCS65EUDg==",
-          "length" : 35026955,
-          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.0/Mynah-1.0.0.zip"
+          "edSignature" : "nO2IlD6cb5g/LkkevCAnEjlVQ4NtAOu5GwKaZHYgf2+c64IHzTVrEcfOvN78CMR+heoWq8+F7dOnlIbG3YU3Cg==",
+          "length" : 35047539,
+          "url" : "https://github.com/explainsims/store/releases/download/mynah-1.0.1/Mynah-1.0.1.zip"
         }
       },
       "screenshots" : [
@@ -2002,5 +2002,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T15:25:05Z"
+  "updated" : "2026-12-29T15:25:21Z"
 }

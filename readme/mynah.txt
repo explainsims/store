@@ -1,4 +1,4 @@
-Mynah 1.0.0
+Mynah 1.0.1
 Reads things aloud: web pages, PDFs, books, documents, scanned pages, and
 the words you select in any app. The voices run on your Mac.
 
