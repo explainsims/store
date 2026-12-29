@@ -3,14 +3,14 @@
   <channel>
     <title>Storefront</title>
     <item>
-      <title>Storefront 1.3.9</title>
-      <pubDate>Tue, 08 Dec 2026 06:48:44 +0000</pubDate>
-      <sparkle:version>101</sparkle:version>
-      <sparkle:shortVersionString>1.3.9</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Storefront 1.4.0</title>
+      <pubDate>Tue, 29 Dec 2026 02:06:17 +0000</pubDate>
+      <sparkle:version>128</sparkle:version>
+      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Storefront is now notarized by Apple, so it opens without the &quot;Open Anyway&quot; step.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.3.9/Storefront-1.3.9-update.zip" length="2321740" type="application/octet-stream" sparkle:edSignature="0L5ZyztFv8kGlXi8zJb+9Nw35+BBfmo1V8MP/p3lXQCqDPjLzsercV1ngn6KPwPqN4ozbyNn8baoIXmOYgUPBA=="/>
+      <description><![CDATA[<ul><li>Every app now has a short, silent video. It plays on the app's page, and when you rest the pointer on an app in the list.</li><li>With Reduce Motion turned on in System Settings, videos wait for you to click Play Video.</li><li>Storefront now needs macOS 26 or later.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/storefront-1.4.0/Storefront-1.4.0-update.zip" length="2393967" type="application/octet-stream" sparkle:edSignature="QCB2Dc9JvEHBLLVJNP1ZMM0SRuZKkyWzCUgmL7Q2FlQjGEyNyTL+dtUBFPAbDKX+RlTmolo89yNMXnt1rHkTDQ=="/>
     </item>
   </channel>
 </rss>
