@@ -81,7 +81,7 @@
         "version" : "1.4.1",
         "zip" : {
           "edSignature" : "LSnhbCqiTpNlS/58fH08XO5RwArobCoQGggAZZP9LCmxyibQ9xGmoper2NFYOnJ5WAoW59ngHzEiIKE5TVu1Ag==",
-          "length" : 54,
+          "length" : 13308827,
           "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1.zip"
         }
       },
@@ -744,7 +744,7 @@
         "version" : "2.0.5",
         "zip" : {
           "edSignature" : "qHHWH5rykDTsVWHHUNpqu5DxU8x0uGNLUxtb35MGkjH0x8+tqM8tlyZHsgJhhryDkxq/TlGhOOpdSKlf6C2hBg==",
-          "length" : 54,
+          "length" : 6492851,
           "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.5/KViewer-2.0.5.zip"
         }
       },
@@ -1946,5 +1946,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T02:13:01Z"
+  "updated" : "2026-12-29T02:14:35Z"
 }
