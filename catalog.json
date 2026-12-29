@@ -176,26 +176,28 @@
       "needs" : "Free tools for its conversions (ffmpeg, LibreOffice and others): choose Install Tools… from Citrus's lemon menu once",
       "readmeURL" : "https://store.explainsims.com/readme/citrus.txt",
       "release" : {
-        "build" : "9",
+        "build" : "10",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-27T16:34:33Z",
+        "date" : "2026-12-29T06:55:29Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "New: Straighten page, under More on the Tools wheel. Drop a photo of a page and it's squared up, cropped to the page and its shadows taken off; a crooked scan is levelled, and a scanned PDF is done page by page. GIFs made from videos and pictures are smaller and at least as sharp. Citrus now needs macOS 26 or later."
+          "TIFFs with several pages keep every page when you convert, resize, rotate, compress or join them, and Copy text reads them all.",
+          "ZIP and TAR files open with the right file names, accents included, and keep permissions and links. A ZIP with a password says so.",
+          "Safer unpacking: an archive can't write files outside its own folder."
         ],
         "update" : {
-          "edSignature" : "lVC3ApH3ZqoU9deWFT1KfT1kfljFFvkE6Q3yc4mpdb9G0PmjzMLzzJHlk8fmb9fe2y2+vAe2lTcgoqWuN4fJDA==",
-          "length" : 24678716,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.0/Citrus-1.4.0-update.zip"
+          "edSignature" : "IywByM8+UsH0MuEie4tLM3GjlqQONJwIXEnIQFK9Hgy8EgVmoFsY43mawYLXX6JJfkKpnj0F/eLGK5Zn6wM6Cg==",
+          "length" : 24685750,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.1/Citrus-1.4.1-update.zip"
         },
-        "version" : "1.4.0",
+        "version" : "1.4.1",
         "zip" : {
-          "edSignature" : "bjgRf8yo6UP6SQCWUSS56RkicUL+9cisqZik1XaWf8ilws/zzGLlmWO2I84+T0b1p9VmvYBQjILmem5j/DXhAA==",
-          "length" : 24684270,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.0/Citrus-1.4.0.zip"
+          "edSignature" : "DdE2ZEl75yflAayXbTn6a+oNjBolj9nRX2kz0UJI3J2SOJxm9WAya+gsAteZy/3gyabd3JjrTuKcSq7qy5eZCg==",
+          "length" : 24691304,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.1/Citrus-1.4.1.zip"
         }
       },
       "screenshots" : [
@@ -1996,5 +1998,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T06:42:31Z"
+  "updated" : "2026-12-29T06:55:29Z"
 }
