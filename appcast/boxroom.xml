@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.4.2</title>
-      <pubDate>Tue, 29 Dec 2026 04:59:24 +0000</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
+      <title>Boxroom 1.4.3</title>
+      <pubDate>Tue, 29 Dec 2026 15:23:01 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball TV 1.0 is included. Select your box, open Apps, choose Install next to Play Ball, then Apply. For an existing copy, choose Update.</li><li>Play Ball needs Android 8 or later with 32-bit ARM support. Aim for 1 GB free on the box. If Android reports low storage, Boxroom now explains the problem and pauses automatic retries for that version during this session.</li><li>Boxroom requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.2/Boxroom-1.4.2-update.zip" length="108433035" type="application/octet-stream" sparkle:edSignature="wQ5L2bm/BV2LRWoX8aFplU8rcmhi0DR8So3m3MtCKxN9sg9vH2BGn3MeGy/Tt8ALlJbn4wtYqk+flnBCSUv0Dw=="/>
+      <description><![CDATA[<ul><li>Keep in Sync always copies the way you chose, whichever box's page you open it from.</li><li>Put Back checks the box after every step. If the connection drops it says so, and you can run it again.</li><li>The saved copy of Kodi is checked to be complete, and Put Back uses the first one made.</li><li>Turn Off Debugging checks that it worked, and a box's tabs unlock when it answers again.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.3/Boxroom-1.4.3-update.zip" length="108449871" type="application/octet-stream" sparkle:edSignature="R8iXXdc6auZSWai6X0+61g/95skcbKb66iJXAAaITzh/upT/FuYneCNsVqk5LuuoT5wEWKPo34wFftSoL/B0BA=="/>
     </item>
   </channel>
 </rss>
