@@ -2,7 +2,7 @@ Trawl privacy
 Trawl has no ads and no analytics, and there's no Trawl server: nothing
 about you, your browsing or your files is ever sent to us. This page also
 covers signing in to Google from Rummage, which uses the same sign-in
-(Google calls it Keys4Apps). Last updated 25 December 2026.
+(Google calls it Keys4Apps). Last updated 29 December 2026.
 
 
 SIGNING IN TO GOOGLE
@@ -29,7 +29,8 @@ SIGNING IN TO GOOGLE
 WHAT TRAWL'S EXTENSION USES
 
   • The links and pictures on a page, when you ask Trawl to look at it.
-  • The downloads you start, so Trawl can take them over.
+  • The downloads you start, so Trawl can take them over, and whether
+    one came from sending a form (never what you typed in it).
   • A site's cookies, so Trawl can download files from sites you're
     signed in to. Each cookie goes only to the site it belongs to.
   • All of this goes to Trawl on your own Mac, and nowhere else.

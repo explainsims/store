@@ -1850,26 +1850,26 @@
       "privacyURL" : "https://store.explainsims.com/privacy/trawl.txt",
       "readmeURL" : "https://store.explainsims.com/readme/trawl.txt",
       "release" : {
-        "build" : "22",
+        "build" : "23",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-27T15:54:15Z",
+        "date" : "2026-12-29T12:40:18Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Big files finish sooner when some connections are slow: a connection that's done helps the slowest one, and one that gets stuck is replaced after a few seconds. The Mac stays awake while Trawl downloads (there's a switch in Settings → General). A file that won't fit on the disk says so at the start. The browser extension hasn't changed."
+          "Trawl only takes a download from the browser once the site has sent it the same file. If the site sends something else, like a sign-in page, the browser finishes the download and Trawl files it afterwards.\nFiles from Export buttons and other forms now always come through properly.\nA download caught while Trawl is busy with others stays with the browser instead of waiting its turn.\nThe browser extension changed: it updates itself, and has one more permission, to tell when a file came from a form. It never reads what you typed."
         ],
         "update" : {
-          "edSignature" : "8Pd/G1gudw2bBt51Q+8JPyP5AS5ehjqkOyqE4oG69ELdyarjLHW5tgk9+LU49Nyrs9LlekQFm0eEwLUF8n3HAw==",
-          "length" : 2260037,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0-update.zip"
+          "edSignature" : "aJoXx00cVhTt1YdW6U4do5WCM3jtbygJMy5Ygw2i35VmquhywUdsqz3kkd6MqUWabs1VYV/syMSeXW7PNk3JCA==",
+          "length" : 2274726,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.1/Trawl-1.2.1-update.zip"
         },
-        "version" : "1.2.0",
+        "version" : "1.2.1",
         "zip" : {
-          "edSignature" : "Xq88W4jOmOjnO51pTLhYveG/XN8GuCphzdc5xELiqhEb/OHKXWhOCEt2kjt7K38BxSg/WEAxPIyOwYpm+pTKDQ==",
-          "length" : 2264386,
-          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0.zip"
+          "edSignature" : "T6Z4k0HT2gEZxCJvOwAoOSjdbMpr2KPtEIJuTz5Um9X9f5j/T40QD2rp/MVtlHozCGJAqayZC43ab8sPdxpGCQ==",
+          "length" : 2279099,
+          "url" : "https://github.com/explainsims/store/releases/download/trawl-1.2.1/Trawl-1.2.1.zip"
         }
       },
       "screenshots" : [
@@ -1999,5 +1999,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T06:56:12Z"
+  "updated" : "2026-12-29T12:40:18Z"
 }

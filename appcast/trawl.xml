@@ -3,14 +3,17 @@
   <channel>
     <title>Trawl</title>
     <item>
-      <title>Trawl 1.2.0</title>
-      <pubDate>Sun, 27 Dec 2026 15:54:15 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <title>Trawl 1.2.1</title>
+      <pubDate>Tue, 29 Dec 2026 12:40:18 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Big files finish sooner when some connections are slow: a connection that's done helps the slowest one, and one that gets stuck is replaced after a few seconds. The Mac stays awake while Trawl downloads (there's a switch in Settings → General). A file that won't fit on the disk says so at the start. The browser extension hasn't changed.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.2.0/Trawl-1.2.0-update.zip" length="2260037" type="application/octet-stream" sparkle:edSignature="8Pd/G1gudw2bBt51Q+8JPyP5AS5ehjqkOyqE4oG69ELdyarjLHW5tgk9+LU49Nyrs9LlekQFm0eEwLUF8n3HAw=="/>
+      <description><![CDATA[<ul><li>Trawl only takes a download from the browser once the site has sent it the same file. If the site sends something else, like a sign-in page, the browser finishes the download and Trawl files it afterwards.
+Files from Export buttons and other forms now always come through properly.
+A download caught while Trawl is busy with others stays with the browser instead of waiting its turn.
+The browser extension changed: it updates itself, and has one more permission, to tell when a file came from a form. It never reads what you typed.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/trawl-1.2.1/Trawl-1.2.1-update.zip" length="2274726" type="application/octet-stream" sparkle:edSignature="aJoXx00cVhTt1YdW6U4do5WCM3jtbygJMy5Ygw2i35VmquhywUdsqz3kkd6MqUWabs1VYV/syMSeXW7PNk3JCA=="/>
     </item>
   </channel>
 </rss>
