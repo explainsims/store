@@ -1,4 +1,4 @@
-KViewer 2.0.4
+KViewer 2.0.5
 Install and update Kodi on your Mac. Open Kodi directly from Applications for everyday use.
 
 
@@ -17,7 +17,7 @@ INSTALL KVIEWER
 
 INSTALL KODI
 
-  1. Choose whether to include community add-ons. This adds Elementum, LookMovie, Play Ball and the related repositories.
+  1. Choose whether to include community add-ons. This adds Elementum, LookMovie, sports add-ons and the related repositories.
   2. Click "Install Kodi". If KViewer finds Kodi, select the copy and choose "Update Existing Kodi" or "Clean Install".
   3. Review the changes. A clean installation starts with empty settings, library and AutoWidget groups. Confirm before replacing the old setup.
 
@@ -27,13 +27,6 @@ UPDATE KODI
   1. Click "Update Kodi" and select the copy to update.
   2. Leave the items you want to keep checked. Expand the add-on or repository lists to choose individual items, then click "Review Changes".
   3. Check the list and click "Apply Update". Open Kodi from Applications when it’s ready.
-
-
-UPDATE PLAY BALL
-
-  1. Quit Kodi and click "Update Play Ball" under Existing setup in KViewer.
-  2. Review the version change and click "Apply Update". KViewer keeps a backup of the previous version.
-  3. Open Kodi and find Play Ball under Video add-ons. If you need to add Play Ball for the first time, use "Update Kodi" and select "Install or update community add-ons".
 
 
 GOOD TO KNOW

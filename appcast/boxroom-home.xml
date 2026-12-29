@@ -3,14 +3,14 @@
   <channel>
     <title>KViewer</title>
     <item>
-      <title>KViewer 2.0.4</title>
-      <pubDate>Thu, 10 Dec 2026 01:29:27 +0000</pubDate>
-      <sparkle:version>9</sparkle:version>
-      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+      <title>KViewer 2.0.5</title>
+      <pubDate>Tue, 29 Dec 2026 02:13:01 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.</li><li>Browse providers is now last, and the Mad Titan Live Sports menu link is fixed.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4-update.zip" length="6520570" type="application/octet-stream" sparkle:edSignature="Gns+sa34ewXgxTnASRpwp66BzFOoMqW08Muh5PDnwQ6fs29fHs3qnKuLqONKFwMwUAGmCL/rJD7mntkDw8K9Cg=="/>
+      <description><![CDATA[<ul><li>KViewer no longer includes Play Ball in community add-ons or offers a separate update for it.</li><li>If an existing Kodi setup contains Play Ball, KViewer shows the removal for confirmation and saves a rollback backup before applying it.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-home-2.0.5/KViewer-2.0.5-update.zip" length="6489229" type="application/octet-stream" sparkle:edSignature="9AqigU+JHYYMS466YCpflQOMiSdUN9gIoVodbsQvJ3FYhKSXWYKlZPsPTucftFdzpNUMbAm3VWRyPoIn/1qeAw=="/>
     </item>
   </channel>
 </rss>

@@ -725,27 +725,27 @@
       "needs" : "An Apple Silicon Mac on macOS 14 or later, write access to Applications, and an internet connection for downloads.",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom-home.txt",
       "release" : {
-        "build" : "9",
+        "build" : "10",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T01:29:27Z",
+        "date" : "2026-12-29T02:13:01Z",
         "minimumSystemVersion" : "14.0",
         "notarized" : true,
         "notes" : [
-          "Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.",
-          "Browse providers is now last, and the Mad Titan Live Sports menu link is fixed."
+          "KViewer no longer includes Play Ball in community add-ons or offers a separate update for it.",
+          "If an existing Kodi setup contains Play Ball, KViewer shows the removal for confirmation and saves a rollback backup before applying it."
         ],
         "update" : {
-          "edSignature" : "Gns+sa34ewXgxTnASRpwp66BzFOoMqW08Muh5PDnwQ6fs29fHs3qnKuLqONKFwMwUAGmCL/rJD7mntkDw8K9Cg==",
-          "length" : 6520570,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4-update.zip"
+          "edSignature" : "9AqigU+JHYYMS466YCpflQOMiSdUN9gIoVodbsQvJ3FYhKSXWYKlZPsPTucftFdzpNUMbAm3VWRyPoIn/1qeAw==",
+          "length" : 6489229,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.5/KViewer-2.0.5-update.zip"
         },
-        "version" : "2.0.4",
+        "version" : "2.0.5",
         "zip" : {
-          "edSignature" : "k4IN4FsPWvfOm6j+KX+5kEccK1JwGruDGPgrgm45vqUmLubtDZ+leGijXAFc1cdgNmhQZaTGMIICv+O5jpifAQ==",
-          "length" : 6524320,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.4/KViewer-2.0.4.zip"
+          "edSignature" : "qHHWH5rykDTsVWHHUNpqu5DxU8x0uGNLUxtb35MGkjH0x8+tqM8tlyZHsgJhhryDkxq/TlGhOOpdSKlf6C2hBg==",
+          "length" : 54,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-home-2.0.5/KViewer-2.0.5.zip"
         }
       },
       "screenshots" : [
@@ -764,9 +764,6 @@
         {
           "dark" : "https://store.explainsims.com/shots/boxroom-home/4-dark.jpg",
           "light" : "https://store.explainsims.com/shots/boxroom-home/4-light.jpg"
-        },
-        {
-          "light" : "https://store.explainsims.com/shots/boxroom-home/5-light.jpg"
         }
       ],
       "summary" : "Install the official Kodi app in Applications with Copacetic, AutoWidget and optional community add-ons. KViewer finds existing copies and lets you update them or start with a clean installation. Choose which AutoWidget items, add-ons, repositories and library data to carry forward, then review every planned change before applying it. KViewer makes a rollback backup when it replaces existing files.",
@@ -1949,5 +1946,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T02:06:25Z"
+  "updated" : "2026-12-29T02:13:01Z"
 }
