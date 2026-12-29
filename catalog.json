@@ -61,28 +61,28 @@
       "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
       "release" : {
-        "build" : "36",
+        "build" : "38",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-29T02:06:25Z",
+        "date" : "2026-12-29T04:59:24Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Boxroom no longer installs or updates the retired Play Ball add-on for Kodi. Keep in Sync and Put Back skip that add-on and preserve the original backups. The standalone Play Ball app is separate.",
-          "Manage TV apps and their automatic updates from the Apps tab.",
-          "Requires macOS 26 or later on Apple silicon."
+          "Play Ball TV 1.0 is included. Select your box, open Apps, choose Install next to Play Ball, then Apply. For an existing copy, choose Update.",
+          "Play Ball needs Android 8 or later with 32-bit ARM support. Aim for 1 GB free on the box. If Android reports low storage, Boxroom now explains the problem and pauses automatic retries for that version during this session.",
+          "Boxroom requires macOS 26 or later on Apple silicon."
         ],
         "update" : {
-          "edSignature" : "BIdwDmFBGSF/jeX7ELgKlLOO6bniYJ9xP6cM8R5SG1GysufpiLks6GywjRfd6ocdiNoljopuEDFIM5HFLeNsDQ==",
-          "length" : 13238592,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1-update.zip"
+          "edSignature" : "wQ5L2bm/BV2LRWoX8aFplU8rcmhi0DR8So3m3MtCKxN9sg9vH2BGn3MeGy/Tt8ALlJbn4wtYqk+flnBCSUv0Dw==",
+          "length" : 108433035,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.2/Boxroom-1.4.2-update.zip"
         },
-        "version" : "1.4.1",
+        "version" : "1.4.2",
         "zip" : {
-          "edSignature" : "LSnhbCqiTpNlS/58fH08XO5RwArobCoQGggAZZP9LCmxyibQ9xGmoper2NFYOnJ5WAoW59ngHzEiIKE5TVu1Ag==",
-          "length" : 13308827,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1.zip"
+          "edSignature" : "jB4ZOZJfaVWQ8CiHxgKZ3tI6D/aDkK3+ay8ulxkkG0QColyyOamJRKyQJaKelhudZ2RH7fMNeLltKzhSJklzDQ==",
+          "length" : 108503471,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.2/Boxroom-1.4.2.zip"
         }
       },
       "screenshots" : [
@@ -107,7 +107,7 @@
           "light" : "https://store.explainsims.com/shots/boxroom/5-light.jpg"
         }
       ],
-      "summary" : "Boxroom finds the TV boxes on your Wi-Fi and walks you through cleaning one up: it turns off the adverts and tracking, keeps the apps you use, and puts in a clean Home screen with your dock, NASA's picture of the day and a clock screensaver. It can add Kodi, ready to use, and Faraway for free live TV from around the world. Afterwards each box has its own page to change it, and with two boxes Keep in Sync copies apps, the dock and saved Kodi shows either way. Everything it changes can be put back as it was.",
+      "summary" : "Boxroom finds the TV boxes on your Wi-Fi and walks you through cleaning one up: it turns off the adverts and tracking, keeps the apps you use, and puts in a clean Home screen with your dock, NASA's picture of the day and a clock screensaver. It can add Kodi, Faraway for live TV and Play Ball TV for sports. For Play Ball, open Apps, choose Install and then Apply. It needs Android 8 or later with 32-bit ARM support. Aim for 1 GB free on the box when installing or updating it. Afterwards each box has its own page to change it, and with two boxes Keep in Sync copies apps, the dock and saved Kodi shows either way. Everything it changes can be put back as it was.",
       "tagline" : "Set up a Mi Box or Android TV box from your Mac: no adverts, your apps, a clean Home screen.",
       "videoURL" : "https://store.explainsims.com/videos/boxroom.mp4"
     },
@@ -1140,7 +1140,8 @@
         }
       ],
       "summary" : "Find live games, follow your teams and plan around local kickoff times. Watch up to four games together or catch up with replays that hide scores in the guide. Broadcast availability varies by provider and region.",
-      "tagline" : "Follow live sport, watch several games at once and catch up on replays."
+      "tagline" : "Follow live sport, watch several games at once and catch up on replays.",
+      "videoURL" : "https://store.explainsims.com/videos/play-ball.mp4"
     },
     {
       "added" : "2026-11-13T23:30:01Z",
@@ -1996,5 +1997,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T04:33:05Z"
+  "updated" : "2026-12-29T04:59:24Z"
 }

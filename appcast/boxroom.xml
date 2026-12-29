@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.4.1</title>
-      <pubDate>Tue, 29 Dec 2026 02:06:25 +0000</pubDate>
-      <sparkle:version>36</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <title>Boxroom 1.4.2</title>
+      <pubDate>Tue, 29 Dec 2026 04:59:24 +0000</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>1.4.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Boxroom no longer installs or updates the retired Play Ball add-on for Kodi. Keep in Sync and Put Back skip that add-on and preserve the original backups. The standalone Play Ball app is separate.</li><li>Manage TV apps and their automatic updates from the Apps tab.</li><li>Requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1-update.zip" length="13238592" type="application/octet-stream" sparkle:edSignature="BIdwDmFBGSF/jeX7ELgKlLOO6bniYJ9xP6cM8R5SG1GysufpiLks6GywjRfd6ocdiNoljopuEDFIM5HFLeNsDQ=="/>
+      <description><![CDATA[<ul><li>Play Ball TV 1.0 is included. Select your box, open Apps, choose Install next to Play Ball, then Apply. For an existing copy, choose Update.</li><li>Play Ball needs Android 8 or later with 32-bit ARM support. Aim for 1 GB free on the box. If Android reports low storage, Boxroom now explains the problem and pauses automatic retries for that version during this session.</li><li>Boxroom requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.2/Boxroom-1.4.2-update.zip" length="108433035" type="application/octet-stream" sparkle:edSignature="wQ5L2bm/BV2LRWoX8aFplU8rcmhi0DR8So3m3MtCKxN9sg9vH2BGn3MeGy/Tt8ALlJbn4wtYqk+flnBCSUv0Dw=="/>
     </item>
   </channel>
 </rss>
