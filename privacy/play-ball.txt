@@ -1,0 +1,7 @@
+Play Ball 1.0 for Mac
+
+Play Ball stores favourites, reminder choices, recent selections, feed performance, bookmarks and replay positions on your Mac. The guide searches its downloaded listings locally. The app has no Play Ball account.
+
+Refreshing the guide contacts third-party sports schedules, channel listings and video publishers, including YouTube, even before you start a game. Playing a feed can load a third-party web player. Those services receive network requests, including your IP address and identifiers for the events or videos requested. Their own privacy policies apply. Some players may use peer-assisted delivery, which can share your IP address and upload bandwidth with other viewers.
+
+The Mac app uses Sparkle to check for updates from store.explainsims.com. Update checks and downloads send ordinary network requests to the store and its hosting providers. Play Ball does not send your favourites or viewing history to the update service.

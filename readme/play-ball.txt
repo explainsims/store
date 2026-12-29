@@ -1,0 +1,21 @@
+Play Ball 1.0
+For Apple silicon Macs running macOS 14 or later
+
+Drag Play Ball to Applications and open it. To check for a new version, choose Check for Updates… from the Play Ball menu.
+
+Find a game
+Open Live Now and choose a sport. Use Hide schedule-only games to see just the games with a listed feed. A TV channel may show another programme. If it does, use the feed selector to try another source. Availability depends on the broadcaster, your location and the time of the game.
+
+Plan your evening
+Upcoming uses the Mac’s local time. The sidebar lists games in time order. Browse by sport in the main window, then use the star to follow a team, league or sport. In My Games you can turn on five-minute reminders while the app is open.
+
+Watch together
+Choose + Multiview on two to four live tiles, then Start multiview. Select the game you want to hear. Use picture in picture to keep a game visible while you work. Command–J returns to your previous available game.
+
+Catch up later
+In Replays, choose a sport or series. Use the bookmark to save a game for later. Continue Watching resumes supported recordings. Play Ball hides common score patterns, but titles and broadcasts can still give away a result.
+
+Sources
+Play Ball is an independent guide and player. It does not supply a subscription or grant viewing rights. Use broadcasts you are entitled to watch. Third-party services control availability and can change without notice. Player messages and broadcast ads may appear.
+
+For help or to report an incorrect listing, use the feedback link in Storefront. Include your macOS version, game, provider and the time you tried it. Leave out private viewing links and account details.

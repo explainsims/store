@@ -1093,6 +1093,56 @@
       "videoURL" : "https://store.explainsims.com/videos/pigeonhole.mp4"
     },
     {
+      "added" : "2026-12-29T04:33:05Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.playball",
+      "icon" : "https://store.explainsims.com/icons/play-ball.png",
+      "id" : "play-ball",
+      "kind" : "tools",
+      "name" : "Play Ball",
+      "privacyURL" : "https://store.explainsims.com/privacy/play-ball.txt",
+      "readmeURL" : "https://store.explainsims.com/readme/play-ball.txt",
+      "release" : {
+        "build" : "100",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-29T04:33:05Z",
+        "minimumSystemVersion" : "14.0",
+        "notarized" : true,
+        "notes" : [
+          "Follow teams in local time, watch up to four games together, and return to a replay where you left off."
+        ],
+        "update" : {
+          "edSignature" : "ApN1QSAzgSVhqkdxuHZcOE06cdNxJ7ASvEQizC+cj6pstMJj2HXgyD/XMmsYmFYQ5ofLfm04vqmiY5gr43JQBg==",
+          "length" : 1293518,
+          "url" : "https://github.com/explainsims/store/releases/download/play-ball-1.0/Play-Ball-1.0-update.zip"
+        },
+        "version" : "1.0",
+        "zip" : {
+          "edSignature" : "yKtoaalC3v7q6jk+MsiBt2tG6OvtYRSW1lCy3aUXSzybPI9HwZiB9qq89pZTlHR0rStnL/WZVVgzcfEhjA9fBg==",
+          "length" : 1298932,
+          "url" : "https://github.com/explainsims/store/releases/download/play-ball-1.0/Play-Ball-1.0.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "light" : "https://store.explainsims.com/shots/play-ball/1-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/play-ball/2-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/play-ball/3-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/play-ball/4-light.jpg"
+        }
+      ],
+      "summary" : "Find live games, follow your teams and plan around local kickoff times. Watch up to four games together or catch up with replays that hide scores in the guide. Broadcast availability varies by provider and region.",
+      "tagline" : "Follow live sport, watch several games at once and catch up on replays."
+    },
+    {
       "added" : "2026-11-13T23:30:01Z",
       "alternativeTo" : "Find Any File",
       "audience" : "everyone",
@@ -1946,5 +1996,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T02:14:35Z"
+  "updated" : "2026-12-29T04:33:05Z"
 }

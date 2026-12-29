@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Play Ball</title>
+    <item>
+      <title>Play Ball 1.0</title>
+      <pubDate>Tue, 29 Dec 2026 04:33:05 +0000</pubDate>
+      <sparkle:version>100</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>Follow teams in local time, watch up to four games together, and return to a replay where you left off.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/play-ball-1.0/Play-Ball-1.0-update.zip" length="1293518" type="application/octet-stream" sparkle:edSignature="ApN1QSAzgSVhqkdxuHZcOE06cdNxJ7ASvEQizC+cj6pstMJj2HXgyD/XMmsYmFYQ5ofLfm04vqmiY5gr43JQBg=="/>
+    </item>
+  </channel>
+</rss>
