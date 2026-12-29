@@ -1,4 +1,4 @@
-Pigeonhole 1.8.0
+Pigeonhole 1.8.1
 Spaces of tabs for Chrome and Edge. Give each project or class its own
 space: switch a window to it and its tabs come back just as you left them.
 Everything is saved as you browse, and your spaces follow you to your other
@@ -14,7 +14,7 @@ WHAT'S IN THIS FOLDER
 
 BEFORE YOU START
 
-  • An Apple Silicon Mac (M1 or later) running macOS 14 or later. It was made and tested
+  • An Apple Silicon Mac (M1 or later) running macOS 26 or later. It was made and tested
     on macOS 27.
   • Google Chrome or Microsoft Edge (or both).
   • Coming from Workona's tab manager? Leave Workona on for now. See
