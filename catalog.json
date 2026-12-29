@@ -61,27 +61,28 @@
       "needs" : "A Mi Box, Google TV box or Android TV on the same Wi-Fi as this Mac, with debugging turned on (Boxroom shows how, with the remote). Google's Android tools, which Boxroom downloads the first time (about 15 MB)",
       "readmeURL" : "https://store.explainsims.com/readme/boxroom.txt",
       "release" : {
-        "build" : "34",
+        "build" : "36",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-10T01:29:08Z",
-        "minimumSystemVersion" : "14.0",
+        "date" : "2026-12-29T02:06:25Z",
+        "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.",
-          "Browse providers is now last, and the Mad Titan Live Sports menu link is fixed."
+          "Boxroom no longer installs or updates Play Ball. Keep in Sync and Put Back leave it out of copied setups and keep the original backups intact.",
+          "Manage TV apps and their automatic updates from the Apps tab.",
+          "Requires macOS 26 or later on Apple silicon."
         ],
         "update" : {
-          "edSignature" : "NIt8DfhHF3R8s0NMBQx0csyqjCueSxMovUtR9SgCKHzWvHJqzi9sGAY13I+tU91R3qYxfHehsPY6M2T0H9FJBA==",
-          "length" : 13185604,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.11/Boxroom-1.3.11-update.zip"
+          "edSignature" : "BIdwDmFBGSF/jeX7ELgKlLOO6bniYJ9xP6cM8R5SG1GysufpiLks6GywjRfd6ocdiNoljopuEDFIM5HFLeNsDQ==",
+          "length" : 13238592,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1-update.zip"
         },
-        "version" : "1.3.11",
+        "version" : "1.4.1",
         "zip" : {
-          "edSignature" : "fKRBxB6qSxu8VrrijErzOVWiIaSUbUPrI2dvN6T20Jhh3gOAbiNgdv6mGUswXRJrgDXHCDiUnYw1DXNIzes1BQ==",
-          "length" : 13257068,
-          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.3.11/Boxroom-1.3.11.zip"
+          "edSignature" : "LSnhbCqiTpNlS/58fH08XO5RwArobCoQGggAZZP9LCmxyibQ9xGmoper2NFYOnJ5WAoW59ngHzEiIKE5TVu1Ag==",
+          "length" : 54,
+          "url" : "https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1.zip"
         }
       },
       "screenshots" : [
@@ -1948,5 +1949,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T02:06:17Z"
+  "updated" : "2026-12-29T02:06:25Z"
 }

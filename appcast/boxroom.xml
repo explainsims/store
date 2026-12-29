@@ -3,14 +3,14 @@
   <channel>
     <title>Boxroom</title>
     <item>
-      <title>Boxroom 1.3.11</title>
-      <pubDate>Thu, 10 Dec 2026 01:29:08 +0000</pubDate>
-      <sparkle:version>34</sparkle:version>
-      <sparkle:shortVersionString>1.3.11</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <title>Boxroom 1.4.1</title>
+      <pubDate>Tue, 29 Dec 2026 02:06:25 +0000</pubDate>
+      <sparkle:version>36</sparkle:version>
+      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Play Ball 3.0.3 puts current games in one Live list with orange markers and shows the available sources for each game.</li><li>Browse providers is now last, and the Mad Titan Live Sports menu link is fixed.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.3.11/Boxroom-1.3.11-update.zip" length="13185604" type="application/octet-stream" sparkle:edSignature="NIt8DfhHF3R8s0NMBQx0csyqjCueSxMovUtR9SgCKHzWvHJqzi9sGAY13I+tU91R3qYxfHehsPY6M2T0H9FJBA=="/>
+      <description><![CDATA[<ul><li>Boxroom no longer installs or updates Play Ball. Keep in Sync and Put Back leave it out of copied setups and keep the original backups intact.</li><li>Manage TV apps and their automatic updates from the Apps tab.</li><li>Requires macOS 26 or later on Apple silicon.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/boxroom-1.4.1/Boxroom-1.4.1-update.zip" length="13238592" type="application/octet-stream" sparkle:edSignature="BIdwDmFBGSF/jeX7ELgKlLOO6bniYJ9xP6cM8R5SG1GysufpiLks6GywjRfd6ocdiNoljopuEDFIM5HFLeNsDQ=="/>
     </item>
   </channel>
 </rss>
