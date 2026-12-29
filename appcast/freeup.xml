@@ -3,14 +3,14 @@
   <channel>
     <title>FreeUp</title>
     <item>
-      <title>FreeUp 2.5.0</title>
-      <pubDate>Tue, 15 Dec 2026 03:03:40 +0000</pubDate>
-      <sparkle:version>22</sparkle:version>
-      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+      <title>FreeUp 2.5.1</title>
+      <pubDate>Tue, 29 Dec 2026 06:56:12 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>Build Folders finds packages and build output (node_modules, target and others) in code projects you haven't changed for a while, and says how each comes back. Recently Removed lists what FreeUp moved to the Trash in the last 90 days, with Put Back. Downloaded AI models never start ticked. FreeUp now needs macOS 26, and is signed by its developer with Apple. If you gave it Full Disk Access, macOS needs it allowed again: in System Settings › Privacy &amp; Security › Full Disk Access, select FreeUp and click −, then click + and choose FreeUp in Applications. Switching it off and on isn't enough.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.5.0/FreeUp-2.5.0-update.zip" length="2419505" type="application/octet-stream" sparkle:edSignature="zTRuLO899mc+9Du9z2y33dHID1LYZWGNBcEcnoRkbGv749r1VuKwPZ8QcDxHtoMC2+6FtQABuXPqmTmyGQm8Dg=="/>
+      <description><![CDATA[<ul><li>Uninstalling an app when you have two copies of it: files the other copy uses start unticked and say Shared with, so its settings and documents stay.</li><li>A beta's files are no longer listed when you uninstall the main app.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/freeup-2.5.1/FreeUp-2.5.1-update.zip" length="2428579" type="application/octet-stream" sparkle:edSignature="tZSz4OSAISqORiRC13cIOPiN3QbOA5wlDLEq8w7pCuMBDxb8cZD3RL/qv1YAdxjXygV+QleFP19XlD+R7mRJCg=="/>
     </item>
   </channel>
 </rss>

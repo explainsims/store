@@ -473,26 +473,27 @@
       "name" : "FreeUp",
       "readmeURL" : "https://store.explainsims.com/readme/freeup.txt",
       "release" : {
-        "build" : "22",
+        "build" : "23",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-15T03:03:40Z",
+        "date" : "2026-12-29T06:56:12Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "Build Folders finds packages and build output (node_modules, target and others) in code projects you haven't changed for a while, and says how each comes back. Recently Removed lists what FreeUp moved to the Trash in the last 90 days, with Put Back. Downloaded AI models never start ticked. FreeUp now needs macOS 26, and is signed by its developer with Apple. If you gave it Full Disk Access, macOS needs it allowed again: in System Settings › Privacy & Security › Full Disk Access, select FreeUp and click −, then click + and choose FreeUp in Applications. Switching it off and on isn't enough."
+          "Uninstalling an app when you have two copies of it: files the other copy uses start unticked and say Shared with, so its settings and documents stay.",
+          "A beta's files are no longer listed when you uninstall the main app."
         ],
         "update" : {
-          "edSignature" : "zTRuLO899mc+9Du9z2y33dHID1LYZWGNBcEcnoRkbGv749r1VuKwPZ8QcDxHtoMC2+6FtQABuXPqmTmyGQm8Dg==",
-          "length" : 2419505,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.0/FreeUp-2.5.0-update.zip"
+          "edSignature" : "tZSz4OSAISqORiRC13cIOPiN3QbOA5wlDLEq8w7pCuMBDxb8cZD3RL/qv1YAdxjXygV+QleFP19XlD+R7mRJCg==",
+          "length" : 2428579,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.1/FreeUp-2.5.1-update.zip"
         },
-        "version" : "2.5.0",
+        "version" : "2.5.1",
         "zip" : {
-          "edSignature" : "ByzTvTJGZeIOZ4JJJxPLld3ufrJXAsdp6yDw1JtFQAJvCs2DTPKCCDeWfbANuDLKcmd3giUQoKebW0ODz1xRBA==",
-          "length" : 2423591,
-          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.0/FreeUp-2.5.0.zip"
+          "edSignature" : "lTD6FiwRlv/cVfP1NiFaFNt51XQBYYt6fIHahWCtzVbzgixf5q5UNEYv3jMbqvXxJM9NJFYDo3mUey+/6hcjCg==",
+          "length" : 2432665,
+          "url" : "https://github.com/explainsims/store/releases/download/freeup-2.5.1/FreeUp-2.5.1.zip"
         }
       },
       "screenshots" : [
@@ -1998,5 +1999,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T06:55:29Z"
+  "updated" : "2026-12-29T06:56:12Z"
 }
