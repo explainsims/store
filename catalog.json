@@ -1246,26 +1246,26 @@
       "name" : "Scrawl",
       "readmeURL" : "https://store.explainsims.com/readme/scrawl.txt",
       "release" : {
-        "build" : "33",
+        "build" : "35",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-27T16:35:15Z",
+        "date" : "2026-12-30T16:24:28Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "GIFs of your screen recordings are smaller: a little on a plain screen, about half the size when a video or photos are in the picture. They take a bit longer to make. Scrawl now needs macOS 26 or later."
+          "A recording that's cut short is kept: when you use the Mac's own Stop button, when Scrawl quits or crashes, or when the disk fills up. A crash can lose the last couple of seconds.\nIf the library can't take a finished recording, Scrawl keeps it and tells you where it is.\nA picture dragged out of the Library no longer carries what a filled rectangle covers. Saving an editable picture or a PDF now warns you that it does."
         ],
         "update" : {
-          "edSignature" : "WKWZqv/YM5i549QUslbTbsxYF5RJDGAztSWYn6ocm62hMa5wNmZvJmPZi6sB9yDeu3iLIb15Hd6p4MGfZZGwCw==",
-          "length" : 2420293,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.0/Scrawl-1.5.0-update.zip"
+          "edSignature" : "YtRvB4Yz6hTeda43RTUtb25RqCMYul0r6dO+PhogMWSqtYqFnEyO0ooIWPKkaayMtsd51GywGFp3JxYoVGt7DQ==",
+          "length" : 2483456,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.1/Scrawl-1.5.1-update.zip"
         },
-        "version" : "1.5.0",
+        "version" : "1.5.1",
         "zip" : {
-          "edSignature" : "obiCTFbkr7aieSJ/IrJIMwjdnoe1BXZeb2isQoCZ2YMVteI3kkUsRXVOHnJv07DIf6Bjb3ezpz2KkI0+6EdWBg==",
-          "length" : 2425510,
-          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.0/Scrawl-1.5.0.zip"
+          "edSignature" : "3rTzG5JmbXnXo1ixg2IIES/it6puSnJOIgoYx8RZQkX6dkUyey8eBb9MeF2pKcB0CPTe62MKLzVYql74tJyhAQ==",
+          "length" : 2488890,
+          "url" : "https://github.com/explainsims/store/releases/download/scrawl-1.5.1/Scrawl-1.5.1.zip"
         }
       },
       "screenshots" : [
@@ -2002,5 +2002,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-29T15:25:21Z"
+  "updated" : "2026-12-30T16:24:28Z"
 }

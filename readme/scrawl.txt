@@ -1,4 +1,4 @@
-Scrawl 1.5.0
+Scrawl 1.5.1
 Take a snapshot of any part of your screen, or a whole long page as one
 tall picture, mark it up with arrows, numbered steps, text, shapes and
 highlights, then copy or save it. Copy the words out of any picture.
@@ -89,6 +89,10 @@ USING Scrawl
   the sound levels. Nothing changes until you export: Export MP4 (plays
   everywhere), GIF, Copy (to paste into a message or a folder) or Share.
 
+  If a recording is cut short (the Mac's own Stop button, a full disk, a
+  power cut), Scrawl keeps what was recorded up to then and puts it in
+  the library, the next time it starts if need be.
+
   The first time you record with a microphone, macOS asks to let Scrawl
   use it. Showing keys needs Accessibility (System Settings → Privacy &
   Security → Accessibility). Only shortcuts are shown, never letters you
@@ -101,10 +105,16 @@ USING Scrawl
 
   Marking it up. Pick a tool in the side panel: arrow, text, step
   numbers, rectangle,
-  filled rectangle (to hide something), rounded rectangle, ellipse, line,
+  filled rectangle (to cover something), rounded rectangle, ellipse, line,
   marker, highlighter, pixelate (to blur something) or crop. Then pick a
   colour and one of five sizes. Click anything you've drawn to move,
   change or delete it. ⌘Z undoes.
+
+  Sending a picture with something covered. Use Share, Copy, or Export
+  as a PNG or JPEG, or drag the picture out of the Library window: the
+  other person gets only what you see. Don't send the file itself from
+  Pictures → Scrawl, one you saved with ⌘S, or a PDF. Those still hold
+  the picture underneath, so what you covered can be uncovered.
 
   Step numbers. With the Step tool (the circled 1, or ⌥⌘P), each click
   adds the next number: 1, 2, 3… Drag instead of clicking to give it a

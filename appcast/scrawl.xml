@@ -3,14 +3,16 @@
   <channel>
     <title>Scrawl</title>
     <item>
-      <title>Scrawl 1.5.0</title>
-      <pubDate>Sun, 27 Dec 2026 16:35:15 +0000</pubDate>
-      <sparkle:version>33</sparkle:version>
-      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <title>Scrawl 1.5.1</title>
+      <pubDate>Wed, 30 Dec 2026 16:24:28 +0000</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>GIFs of your screen recordings are smaller: a little on a plain screen, about half the size when a video or photos are in the picture. They take a bit longer to make. Scrawl now needs macOS 26 or later.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.5.0/Scrawl-1.5.0-update.zip" length="2420293" type="application/octet-stream" sparkle:edSignature="WKWZqv/YM5i549QUslbTbsxYF5RJDGAztSWYn6ocm62hMa5wNmZvJmPZi6sB9yDeu3iLIb15Hd6p4MGfZZGwCw=="/>
+      <description><![CDATA[<ul><li>A recording that's cut short is kept: when you use the Mac's own Stop button, when Scrawl quits or crashes, or when the disk fills up. A crash can lose the last couple of seconds.
+If the library can't take a finished recording, Scrawl keeps it and tells you where it is.
+A picture dragged out of the Library no longer carries what a filled rectangle covers. Saving an editable picture or a PDF now warns you that it does.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/scrawl-1.5.1/Scrawl-1.5.1-update.zip" length="2483456" type="application/octet-stream" sparkle:edSignature="YtRvB4Yz6hTeda43RTUtb25RqCMYul0r6dO+PhogMWSqtYqFnEyO0ooIWPKkaayMtsd51GywGFp3JxYoVGt7DQ=="/>
     </item>
   </channel>
 </rss>
