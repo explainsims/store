@@ -982,29 +982,26 @@
       "needs" : "macOS 26 or later. A projector, TV or second screen for the hall, and speakers (it also works in a window on the Mac alone)",
       "readmeURL" : "https://store.explainsims.com/readme/pensdown.txt",
       "release" : {
-        "build" : "3",
+        "build" : "4",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-22T13:28:38Z",
+        "date" : "2026-12-30T16:24:49Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "A Home button during an exam: look at your other exams while it keeps running, then go back to it.",
-          "Finish… is now a button at the top of the window.",
-          "Closing the window during an exam asks what you want to do, and no longer just quits.",
-          "A practice exam goes back to Home when it ends."
+          "If the speakers you chose for the hall aren't connected, a red warning says so and the Mac speaks instead. Pens Down looks for them before every announcement, so they're used as soon as they're plugged in.\nIf the speakers are pulled out half-way through an announcement, it's said again."
         ],
         "update" : {
-          "edSignature" : "sGcFGz7axwe58le7rPr1LmqhlBPDTtrKPC3T6yZiuRxkdJTE+yF0lM6HbElXAUSnE/XvbCDsQa3QMx5PD6OmAg==",
-          "length" : 1459939,
-          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.1/Pens-Down-1.0.1-update.zip"
+          "edSignature" : "M8eZtm40IB01OgfCTF0RL91HvkWkmWXnntGXV31hfEexWAKFunGl6hbIGMAeBKcHrPJY6tpJ2OLSY0mobcG+AA==",
+          "length" : 1468853,
+          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.2/Pens-Down-1.0.2-update.zip"
         },
-        "version" : "1.0.1",
+        "version" : "1.0.2",
         "zip" : {
-          "edSignature" : "ptASY2KeUkPHH8cB3Rzg/ClGdAZwRDocuhCMWfjBzupmyKw/MTNosHC0la9A+RaHhKWmhRWv9CE6YnIM+WCgDg==",
-          "length" : 1464929,
-          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.1/Pens-Down-1.0.1.zip"
+          "edSignature" : "OLGvy42DxFWy5bmZzigBwXhYg408eES3hkKmAItRIvD4o+XJ0/2/KydAD1aTuuV8Qyl5dS92Xvdv+xEFMu0YAA==",
+          "length" : 1473879,
+          "url" : "https://github.com/explainsims/store/releases/download/pensdown-1.0.2/Pens-Down-1.0.2.zip"
         }
       },
       "screenshots" : [
@@ -2002,5 +1999,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-30T16:24:28Z"
+  "updated" : "2026-12-30T16:24:49Z"
 }

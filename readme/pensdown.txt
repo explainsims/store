@@ -1,4 +1,4 @@
-Pens Down 1.0.1
+Pens Down 1.0.2
 A clock and announcer for exam halls. It shows the time and when each
 paper finishes on the hall's screen, and says the announcements for you.
 
@@ -31,7 +31,8 @@ BEFORE YOUR FIRST EXAM
   • Connect the hall's screen and set it to extend, not mirror. If the hall
     shows a copy of your Mac's screen, Pens Down offers to stop mirroring.
   • In Settings, Voice, choose the hall's speakers and click Hear It from
-    the back of the room.
+    the back of the room. If they aren't connected on the day, Pens Down
+    says so and uses the Mac's own sound until they are.
 
 
 USING Pens Down

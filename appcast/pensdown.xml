@@ -3,14 +3,15 @@
   <channel>
     <title>Pens Down</title>
     <item>
-      <title>Pens Down 1.0.1</title>
-      <pubDate>Tue, 22 Dec 2026 13:28:38 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <title>Pens Down 1.0.2</title>
+      <pubDate>Wed, 30 Dec 2026 16:24:49 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>A Home button during an exam: look at your other exams while it keeps running, then go back to it.</li><li>Finish… is now a button at the top of the window.</li><li>Closing the window during an exam asks what you want to do, and no longer just quits.</li><li>A practice exam goes back to Home when it ends.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/pensdown-1.0.1/Pens-Down-1.0.1-update.zip" length="1459939" type="application/octet-stream" sparkle:edSignature="sGcFGz7axwe58le7rPr1LmqhlBPDTtrKPC3T6yZiuRxkdJTE+yF0lM6HbElXAUSnE/XvbCDsQa3QMx5PD6OmAg=="/>
+      <description><![CDATA[<ul><li>If the speakers you chose for the hall aren't connected, a red warning says so and the Mac speaks instead. Pens Down looks for them before every announcement, so they're used as soon as they're plugged in.
+If the speakers are pulled out half-way through an announcement, it's said again.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/pensdown-1.0.2/Pens-Down-1.0.2-update.zip" length="1468853" type="application/octet-stream" sparkle:edSignature="M8eZtm40IB01OgfCTF0RL91HvkWkmWXnntGXV31hfEexWAKFunGl6hbIGMAeBKcHrPJY6tpJ2OLSY0mobcG+AA=="/>
     </item>
   </channel>
 </rss>
