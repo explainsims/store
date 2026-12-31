@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Game Night</title>
+    <item>
+      <title>Game Night 0.9.1</title>
+      <pubDate>Thu, 31 Dec 2026 07:28:09 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>The first public release. Six party games on the TV, with everyone's phone as the controller. In Drawing Chain, the drawing voted best comes alive in clay.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/gamenight-0.9.1/Game-Night-0.9.1-update.zip" length="1248742" type="application/octet-stream" sparkle:edSignature="YaXhG0Azzp7gQiUWCN16yhms01Ca3FEiPJJWOOV0tmO9r6FF3gxbpbIhqkoUwC14K/qeOQToPRFQ7FSyOHHjCg=="/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,75 @@
+Game Night 0.9.1
+Party games on the TV, with everyone's phone as the controller. People
+scan a code to join. There's nothing to install on the phones.
+
+
+WHAT'S IN THIS FOLDER
+
+  • Game Night.app: the app
+  • Read Me.txt: this file
+
+
+BEFORE YOU START
+
+  • An Apple Silicon Mac (M1 or later) running macOS 26 or later.
+  • A TV or projector connected to the Mac, by cable or AirPlay. The Mac's
+    own screen works too.
+  • 1 to 8 people, each with a phone on the same Wi-Fi as the Mac.
+
+
+INSTALL
+
+  1. If you already have Game Night, quit it. Then drag Game Night into your
+     Applications folder, replacing the old copy.
+  2. Open Game Night from Applications. If macOS says it was downloaded from
+     the Internet, click Open.
+  3. If macOS asks about finding devices on your local network, or about
+     accepting incoming connections, click Allow. That's how the phones
+     reach the Mac.
+
+
+PLAYING
+
+  1. In the Party menu, choose Show on the TV.
+  2. Everyone points their phone's camera at the square code, opens the
+     link and types a name.
+  3. The first person in chooses the game. After each game, someone else
+     chooses.
+
+
+THE GAMES
+
+  • Drawing Chain (3 to 8 people): draw a sentence, the next person says
+    what it is, and someone draws that. The drawing voted best comes alive
+    in clay.
+  • Closest Guess (1 to 8): slide to a number, or find a place on the map.
+  • Think Alike (2 to 8): pick what you think the others will pick.
+  • Find the Impostor (4 to 8): everyone knows the secret word but one.
+  • Who's Got the Case? (3 to 8): tell the customs officer what's in your
+    bag, true or not.
+  • Movie Quiz (1 to 8): five kinds of round about The Big Lebowski.
+
+
+GOOD TO KNOW
+
+  • Movie Quiz swears, like the film. For a clean version, choose Clean
+    under Swearing before you press Start.
+
+  • If a phone can't join: check it's on the same Wi-Fi. Guest Wi-Fi and
+    many school and office networks stop phones reaching the Mac.
+
+  • If a phone locks or drops out, it comes back as the same player with
+    its score.
+
+  • The Party menu can start a game, move on, stop it or remove a player.
+
+  • Names, drawings and answers stay between the phones and this Mac.
+    Game Night uses the internet only to check for updates.
+
+  • To update: choose Check for Updates… in the Game Night menu.
+
+  • To uninstall: quit Game Night and drag it from Applications to the Trash.
+
+  • Game Night is free and open source. It isn't from the App Store, but Apple
+    has checked it for harmful software (notarized it). It isn't connected
+    with The Big Lebowski, its makers or its studio.

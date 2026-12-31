@@ -514,6 +514,65 @@
       "videoURL" : "https://store.explainsims.com/videos/freeup.mp4"
     },
     {
+      "added" : "2026-12-31T07:28:09Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.gamenight",
+      "icon" : "https://store.explainsims.com/icons/gamenight.png",
+      "id" : "gamenight",
+      "internet" : "Only to check for updates. Names, drawings and answers stay on your Wi-Fi",
+      "kind" : "tools",
+      "licence" : "MIT",
+      "name" : "Game Night",
+      "needs" : "macOS 26 or later, a TV or projector (or just the Mac's screen), and a phone for each person on the same Wi-Fi",
+      "readmeURL" : "https://store.explainsims.com/readme/gamenight.txt",
+      "release" : {
+        "build" : "12",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2026-12-31T07:28:09Z",
+        "minimumSystemVersion" : "26.0",
+        "notarized" : true,
+        "notes" : [
+          "The first public release. Six party games on the TV, with everyone's phone as the controller. In Drawing Chain, the drawing voted best comes alive in clay."
+        ],
+        "update" : {
+          "edSignature" : "YaXhG0Azzp7gQiUWCN16yhms01Ca3FEiPJJWOOV0tmO9r6FF3gxbpbIhqkoUwC14K/qeOQToPRFQ7FSyOHHjCg==",
+          "length" : 1248742,
+          "url" : "https://github.com/explainsims/store/releases/download/gamenight-0.9.1/Game-Night-0.9.1-update.zip"
+        },
+        "version" : "0.9.1",
+        "zip" : {
+          "edSignature" : "8wx4SSAghW/LniQUDwvMoIKr/QbNUH4Lc+5WBG+mnVu5+vR+lzbJS+Mx+5R827jmO0YZ8b/wfLBvsk2nGFuOAQ==",
+          "length" : 1253847,
+          "url" : "https://github.com/explainsims/store/releases/download/gamenight-0.9.1/Game-Night-0.9.1.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/1-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/2-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/3-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/4-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/5-light.jpg"
+        },
+        {
+          "light" : "https://store.explainsims.com/shots/gamenight/6-light.jpg"
+        }
+      ],
+      "summary" : "Put it on the TV, and everyone joins by pointing their phone's camera at the code. There's nothing to install on the phones. Six games for up to 8 people: Drawing Chain, where a sentence gets drawn and guessed until it goes wrong, and the best drawing comes alive in clay; Closest Guess, with numbers and a world map; Think Alike; Find the Impostor; Who's Got the Case?, where you lie to a customs officer who is a pelican; and Movie Quiz, about The Big Lebowski. One person can play Closest Guess or Movie Quiz, and the others need two to four. Movie Quiz swears, like the film, unless you choose Clean. Game Night isn't connected with the film, its makers or its studio.",
+      "tagline" : "Party games on the TV, with everyone's phone as the controller.",
+      "videoURL" : "https://store.explainsims.com/videos/gamenight.mp4"
+    },
+    {
       "added" : "2026-11-25T01:07:52Z",
       "alternativeTo" : "Downie",
       "audience" : "everyone",
@@ -1997,5 +2056,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-31T07:27:10Z"
+  "updated" : "2026-12-31T07:28:09Z"
 }
