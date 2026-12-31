@@ -109,6 +109,11 @@ USING CITRUS
   • Booklet: print the result double-sided, flipping on the short edge,
     then fold the stack in half.
 
+  • A PDF becomes an Excel file (XLSX) with each table on its own sheet and
+    all the PDF's text on the last one. Check the tables: cells with
+    several lines, and columns set close together, can come out wrong. A
+    scan has no text to read, and Citrus says so.
+
   • JSON becomes a table (CSV or XLSX) when it's a list of records, and a
     table becomes JSON. YAML and JSON convert both ways, keeping the order.
 

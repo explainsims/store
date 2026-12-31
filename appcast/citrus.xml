@@ -3,14 +3,14 @@
   <channel>
     <title>Citrus</title>
     <item>
-      <title>Citrus 1.4.1</title>
-      <pubDate>Tue, 29 Dec 2026 06:55:29 +0000</pubDate>
-      <sparkle:version>10</sparkle:version>
-      <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
+      <title>Citrus 1.5.0</title>
+      <pubDate>Thu, 31 Dec 2026 07:27:10 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>TIFFs with several pages keep every page when you convert, resize, rotate, compress or join them, and Copy text reads them all.</li><li>ZIP and TAR files open with the right file names, accents included, and keep permissions and links. A ZIP with a password says so.</li><li>Safer unpacking: an archive can't write files outside its own folder.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.4.1/Citrus-1.4.1-update.zip" length="24685750" type="application/octet-stream" sparkle:edSignature="IywByM8+UsH0MuEie4tLM3GjlqQONJwIXEnIQFK9Hgy8EgVmoFsY43mawYLXX6JJfkKpnj0F/eLGK5Zn6wM6Cg=="/>
+      <description><![CDATA[<ul><li>PDF to Excel now finds the tables: each one gets its own sheet, numbers stay numbers, and all the PDF's text is on the last sheet. Check the tables, since cells with several lines and columns close together can come out wrong. A scanned PDF now says it has no text instead of giving an empty workbook.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/citrus-1.5.0/Citrus-1.5.0-update.zip" length="24745495" type="application/octet-stream" sparkle:edSignature="oV94hQpPmGSEiyrj0+01ukiGO+xyosh3kUSC6U0ZFh5TAeZeGnET53MrLcvBi9gb7rFoSQi0On5zSvmypwhvBw=="/>
     </item>
   </channel>
 </rss>

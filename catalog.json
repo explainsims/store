@@ -177,28 +177,26 @@
       "needs" : "Free tools for its conversions (ffmpeg, LibreOffice and others): choose Install Tools… from Citrus's lemon menu once",
       "readmeURL" : "https://store.explainsims.com/readme/citrus.txt",
       "release" : {
-        "build" : "10",
+        "build" : "11",
         "chips" : [
           "arm64"
         ],
-        "date" : "2026-12-29T06:55:29Z",
+        "date" : "2026-12-31T07:27:10Z",
         "minimumSystemVersion" : "26.0",
         "notarized" : true,
         "notes" : [
-          "TIFFs with several pages keep every page when you convert, resize, rotate, compress or join them, and Copy text reads them all.",
-          "ZIP and TAR files open with the right file names, accents included, and keep permissions and links. A ZIP with a password says so.",
-          "Safer unpacking: an archive can't write files outside its own folder."
+          "PDF to Excel now finds the tables: each one gets its own sheet, numbers stay numbers, and all the PDF's text is on the last sheet. Check the tables, since cells with several lines and columns close together can come out wrong. A scanned PDF now says it has no text instead of giving an empty workbook."
         ],
         "update" : {
-          "edSignature" : "IywByM8+UsH0MuEie4tLM3GjlqQONJwIXEnIQFK9Hgy8EgVmoFsY43mawYLXX6JJfkKpnj0F/eLGK5Zn6wM6Cg==",
-          "length" : 24685750,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.1/Citrus-1.4.1-update.zip"
+          "edSignature" : "oV94hQpPmGSEiyrj0+01ukiGO+xyosh3kUSC6U0ZFh5TAeZeGnET53MrLcvBi9gb7rFoSQi0On5zSvmypwhvBw==",
+          "length" : 24745495,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.5.0/Citrus-1.5.0-update.zip"
         },
-        "version" : "1.4.1",
+        "version" : "1.5.0",
         "zip" : {
-          "edSignature" : "DdE2ZEl75yflAayXbTn6a+oNjBolj9nRX2kz0UJI3J2SOJxm9WAya+gsAteZy/3gyabd3JjrTuKcSq7qy5eZCg==",
-          "length" : 24691304,
-          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.4.1/Citrus-1.4.1.zip"
+          "edSignature" : "x5BLZ2Y8+03drTp0MY0DIYIcDM0JE7mejqhC8QxX0Hh7//nGjZb1SFeBW0UHP7G5uVoZIogU2psQtqLFC0vTDA==",
+          "length" : 24751203,
+          "url" : "https://github.com/explainsims/store/releases/download/citrus-1.5.0/Citrus-1.5.0.zip"
         }
       },
       "screenshots" : [
@@ -222,7 +220,7 @@
           "light" : "https://store.explainsims.com/shots/citrus/6-light.jpg"
         }
       ],
-      "summary" : "Drag files with a modifier key held to convert them: images, documents, audio, video, JSON and YAML. Its Tools wheel does the small jobs: straightening a photo or scan of a page, handouts and booklets, PDF passwords, joining pictures, smaller videos, even volume. Install Tools… in its menu adds the free tools it uses.",
+      "summary" : "Drag files with a modifier key held to convert them: images, documents, audio, video, JSON and YAML. Its Tools wheel does the small jobs: straightening a photo or scan of a page, handouts and booklets, PDF passwords, joining pictures, smaller videos, even volume. A PDF turned into an Excel file gets a sheet for each table it finds, with all the text on the last one. Install Tools… in its menu adds the free tools it uses.",
       "tagline" : "Convert files by dragging onto a pop-up wheel.",
       "videoURL" : "https://store.explainsims.com/videos/citrus.mp4"
     },
@@ -1999,5 +1997,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-30T16:25:04Z"
+  "updated" : "2026-12-31T07:27:10Z"
 }
