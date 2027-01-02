@@ -1,0 +1,11 @@
+Slipstream privacy
+
+Slipstream keeps its download queue, settings, saved titles and viewing history on this Mac. Private viewing pauses new viewing history and playback position updates. Your downloads and network activity remain visible.
+
+Search terms go to enabled search providers. Film and TV lookups, trending lists and poster requests contact Cinemeta and artwork providers. Site tests contact the sites being tested. Jackett runs locally and manages site settings. Treat feed keys, site logins and the Slipstream application support folder as private.
+
+BitTorrent transfers, including streams, can upload pieces to other people. Peers and trackers can see your IP address and identify the torrent. Only share files you have permission to distribute.
+
+Slipstream checks for a local Plex server. Adding a file to Plex makes it available according to your Plex library and sharing settings. Cast discovery uses the local network. AirPlay can make a selected video accessible through a temporary network link.
+
+Update checks contact Storefront. Downloads and Jackett updates may contact GitHub. External apps and services handle requests under their own privacy policies.

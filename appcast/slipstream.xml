@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Slipstream</title>
+    <item>
+      <title>Slipstream 1.0.4</title>
+      <pubDate>Sat, 02 Jan 2027 10:52:15 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<ul><li>First Storefront release for Apple silicon Macs. Stream while downloading, manage your queue and save finished videos to Plex.</li><li>Home now shows larger posters and full titles. Choose whether to show speed and progress in the menu bar.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/slipstream-1.0.4/Slipstream-1.0.4-update.zip" length="86569540" type="application/octet-stream" sparkle:edSignature="IbC/fQnIpxlR9HPXGRoSa8/0fLGJACsqBZr7sAW/kN5beOM/SzbEWbcSOVMLO+Bk4SclGIPpPOXeUMuhTlLyAw=="/>
+    </item>
+  </channel>
+</rss>

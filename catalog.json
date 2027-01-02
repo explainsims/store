@@ -1452,6 +1452,61 @@
       "videoURL" : "https://store.explainsims.com/videos/signpost.mp4"
     },
     {
+      "added" : "2027-01-02T10:52:15Z",
+      "audience" : "everyone",
+      "bundleID" : "com.lennoxmeldrum.slipstream",
+      "icon" : "https://store.explainsims.com/icons/slipstream.png",
+      "id" : "slipstream",
+      "internet" : "Search, listings, artwork, peer-to-peer transfers and update checks. Peers can see your IP address and receive file pieces.",
+      "kind" : "tools",
+      "licence" : "MIT with LGPL libraries and a separate GPL Jackett helper",
+      "licenceURL" : "https://github.com/explainsims/store/releases/download/slipstream-library-sources-1.0.4/Slipstream-library-sources.tar.gz",
+      "name" : "Slipstream",
+      "needs" : "No extra software for search, downloads or playback on your Mac. Plex is optional for your TV library. Cast to TV uses VLC. Transmission is an optional external downloader.",
+      "privacyURL" : "https://store.explainsims.com/privacy/slipstream.txt",
+      "readmeURL" : "https://store.explainsims.com/readme/slipstream.txt",
+      "release" : {
+        "build" : "16",
+        "chips" : [
+          "arm64"
+        ],
+        "date" : "2027-01-02T10:52:15Z",
+        "minimumSystemVersion" : "27.2",
+        "notarized" : true,
+        "notes" : [
+          "First Storefront release for Apple silicon Macs. Stream while downloading, manage your queue and save finished videos to Plex.",
+          "Home now shows larger posters and full titles. Choose whether to show speed and progress in the menu bar."
+        ],
+        "update" : {
+          "edSignature" : "IbC/fQnIpxlR9HPXGRoSa8/0fLGJACsqBZr7sAW/kN5beOM/SzbEWbcSOVMLO+Bk4SclGIPpPOXeUMuhTlLyAw==",
+          "length" : 86569540,
+          "url" : "https://github.com/explainsims/store/releases/download/slipstream-1.0.4/Slipstream-1.0.4-update.zip"
+        },
+        "version" : "1.0.4",
+        "zip" : {
+          "edSignature" : "PcCBe11hy8o/YhHlUiOEuCcvgDY+jLpPZXj0D0u/BTWg7bfDVZKvOOZUEktzcuuktfXnkdNyHgA5zGZ6D8KhAQ==",
+          "length" : 86600327,
+          "url" : "https://github.com/explainsims/store/releases/download/slipstream-1.0.4/Slipstream-1.0.4.zip"
+        }
+      },
+      "screenshots" : [
+        {
+          "dark" : "https://store.explainsims.com/shots/slipstream/1-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/slipstream/1-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/slipstream/2-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/slipstream/2-light.jpg"
+        },
+        {
+          "dark" : "https://store.explainsims.com/shots/slipstream/3-dark.jpg",
+          "light" : "https://store.explainsims.com/shots/slipstream/3-light.jpg"
+        }
+      ],
+      "summary" : "Open a magnet link or torrent file, choose what to download and start watching while the rest arrives. Search across sources you choose, manage transfers from the menu bar and save finished videos to Plex for your TV. No media is included. Use files you have permission to share.",
+      "tagline" : "Stream videos and manage BitTorrent downloads on your Mac."
+    },
+    {
       "added" : "2026-11-08T01:40:56Z",
       "alternativeTo" : "CheatSheet",
       "audience" : "everyone",
@@ -2056,5 +2111,5 @@
   ],
   "format" : 1,
   "name" : "ExplAIn Sims · Mac apps",
-  "updated" : "2026-12-31T07:28:09Z"
+  "updated" : "2027-01-02T10:52:15Z"
 }

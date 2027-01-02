@@ -1,0 +1,14 @@
+Slipstream 1.0.4
+For Apple silicon Macs running macOS 27.2 or later
+
+Drag Slipstream into Applications and open it from there. If you are upgrading, quit the older copy first.
+
+Start with a magnet link or a .torrent file for something you have permission to share. Choose Downloads → Add, select the files you want and confirm. To find a video, open Search → Torrents. Choose Play to start watching once enough data has arrived, or use the download arrow to keep a copy. Speeds depend on the available peers.
+
+Downloads continue when you close the window. Quit Slipstream to stop transfers. Options lets you set bandwidth limits, adjust seeding and change what appears in the menu bar.
+
+You can play videos and download files without installing anything else. For TV playback, the Plex tab includes a setup guide. Cast to TV uses VLC. Choose Play in VLC or Download in Transmission only if you have installed those apps.
+
+BitTorrent can upload pieces while you download or stream. Other peers can see your IP address. Use only files you have permission to download and share. You choose which search providers to enable under Sources. No media is included.
+
+Choose Slipstream → Check for Updates to get the latest signed release.
