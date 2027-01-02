@@ -1,14 +1,18 @@
-Slipstream 1.0.4
+Slipstream 1.1.4
 For Apple silicon Macs running macOS 27.2 or later
 
 Drag Slipstream into Applications and open it from there. If you are upgrading, quit the older copy first.
+
+Open Streaming to browse films and TV shows on LookMovie. Search by title, then choose Load More for up to 35 additional matches. Select a series to choose a season and episode. Streaming and Smart Play send searches to LookMovie. Direct playback connects to the media host. You can also use Open Link for a public HTTPS MP4 or HLS video. Use media you have permission to watch.
 
 Start with a magnet link or a .torrent file for something you have permission to share. Choose Downloads → Add, select the files you want and confirm. To find a video, open Search → Torrents. Choose Play to start watching once enough data has arrived, or use the download arrow to keep a copy. Speeds depend on the available peers.
 
 Downloads continue when you close the window. Quit Slipstream to stop transfers. Options lets you set bandwidth limits, adjust seeding and change what appears in the menu bar.
 
-You can play videos and download files without installing anything else. For TV playback, the Plex tab includes a setup guide. Cast to TV uses VLC. Choose Play in VLC or Download in Transmission only if you have installed those apps.
+You can play videos and download files without installing anything else. For TV playback, the Plex tab includes a setup guide. For Google Cast, use More → Cast to TV and choose a receiver on your network. Keep the Mac awake and Slipstream open. Use Now Playing to control the TV. No separate player is required. Choose Play in VLC or Download in Transmission only if you have installed those apps.
 
-BitTorrent can upload pieces while you download or stream. Other peers can see your IP address. Use only files you have permission to download and share. You choose which search providers to enable under Sources. No media is included.
+For AirPlay, open the screen icon menu beside the full-screen button, choose AirPlay and select your device. For local MKV files, wait for Slipstream to prepare a temporary copy. Back to Player removes that copy and keeps your place. To watch with subtitles or if the format is incompatible, use Control Centre → Screen Mirroring while playing it in Slipstream.
+
+BitTorrent can upload pieces while you download or stream. Other peers can see your IP address. Use only files you have permission to download and share. You choose which torrent sites to enable under Sources. No media is included.
 
 Choose Slipstream → Check for Updates to get the latest signed release.

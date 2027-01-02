@@ -3,14 +3,14 @@
   <channel>
     <title>Slipstream</title>
     <item>
-      <title>Slipstream 1.0.4</title>
-      <pubDate>Sat, 02 Jan 2027 10:52:15 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+      <title>Slipstream 1.1.4</title>
+      <pubDate>Sat, 02 Jan 2027 14:04:25 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<ul><li>First Storefront release for Apple silicon Macs. Stream while downloading, manage your queue and save finished videos to Plex.</li><li>Home now shows larger posters and full titles. Choose whether to show speed and progress in the menu bar.</li></ul>]]></description>
-      <enclosure url="https://github.com/explainsims/store/releases/download/slipstream-1.0.4/Slipstream-1.0.4-update.zip" length="86569540" type="application/octet-stream" sparkle:edSignature="IbC/fQnIpxlR9HPXGRoSa8/0fLGJACsqBZr7sAW/kN5beOM/SzbEWbcSOVMLO+Bk4SclGIPpPOXeUMuhTlLyAw=="/>
+      <description><![CDATA[<ul><li>Browse films and TV shows on LookMovie. Each search box now names the category, and Load More adds up to 35 matches at a time.</li><li>Use Google Cast or AirPlay from Slipstream without installing VLC. Smart Play checks downloads, Plex and LookMovie before searching torrents.</li></ul>]]></description>
+      <enclosure url="https://github.com/explainsims/store/releases/download/slipstream-1.1.4/Slipstream-1.1.4-update.zip" length="87157229" type="application/octet-stream" sparkle:edSignature="wuZd8b6Nl3NBOQ075RLe/Vf+TIYGapnqkHlDSsCadgte1wf1WGyeKWu8G9ImI7jEZXDTyuln61n2/TlWpTh+AA=="/>
     </item>
   </channel>
 </rss>
