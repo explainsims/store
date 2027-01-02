@@ -1504,7 +1504,8 @@
         }
       ],
       "summary" : "Open a magnet link or torrent file, choose what to download and start watching while the rest arrives. Search across sources you choose, manage transfers from the menu bar and save finished videos to Plex for your TV. No media is included. Use files you have permission to share.",
-      "tagline" : "Stream videos and manage BitTorrent downloads on your Mac."
+      "tagline" : "Stream videos and manage BitTorrent downloads on your Mac.",
+      "videoURL" : "https://store.explainsims.com/videos/slipstream.mp4"
     },
     {
       "added" : "2026-11-08T01:40:56Z",
